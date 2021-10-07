@@ -1,4 +1,4 @@
-![Daffodil Debug](https://github.com/apache/daffodil-vscode/raw/master/images/daffodil.jpg)
+![Daffodil Debug](https://raw.githubusercontent.com/apache/daffodil-vscode/main/images/daffodil.jpg)
 
 
 # VS Code Daffodil Debug
