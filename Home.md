@@ -1,20 +1,20 @@
 ![Daffodil Debug](https://raw.githubusercontent.com/apache/daffodil-vscode/main/images/daffodil.jpg)
 
 
-# VS Code Daffodil Debug
+# Apache Daffodil VSCode Extension
 
-This is a VS Code extension which enables the interactive debugging of DFDL schema parsing using [Apache Daffodil](https://daffodil.apache.org/).
+This is a VSCode extension which enables the interactive debugging of DFDL schema parsing using [Apache Daffodil](https://daffodil.apache.org/).
 
 ## Prerequisites
 
-This guide assumes you have Visual Studio Code (VS Code) and a Java Runtime Environment installed.
-- [Install VS Code](https://code.visualstudio.com/download)
+This guide assumes you have Visual Studio Code (VSCode) and a Java Runtime Environment installed.
+- [Install VSCode](https://code.visualstudio.com/download)
 - [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
 
 ## Installing the Daffodil Debugger extension
 
-Until the extension is available in the [VS Code Extension Marketplace](https://marketplace.visualstudio.com/vscode), please download the latest `.vsix` file from the [releases page](https://github.com/apache/daffodil-vscode/releases). Then install it by either:
-  * using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `vsix` file; or
+Until the extension is available in the [VSCode Extension Marketplace](https://marketplace.visualstudio.com/vscode), please download the latest `.vsix` file from the [releases page](https://github.com/apache/daffodil-vscode/releases). Then install it by either:
+  * using the "Extensions: Install from VSIX" command from within VSCode by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `vsix` file; or
   * on the command-line via `code --install-extension <path-to-downloaded-vsix>`.
 
 ![](https://user-images.githubusercontent.com/1545372/130599778-03228007-df80-4593-8504-e1bf69943c68.gif)
@@ -28,7 +28,7 @@ Debugging a schema needs both the schema to use and a data file to parse. Curren
 ![]( https://user-images.githubusercontent.com/1545372/130598508-ed4ac8df-ec93-4f45-8ef8-d2668234aff6.gif)
 
 Alternatively, to create the launch profile you may be able to
-1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. You may have existing `configurations`, or it may be empty.
+1. Select `Run -> Open Configurations` from the VSCode menubar. This will load a `launch.json` file into the editor. You may have existing `configurations`, or it may be empty.
 2. Press `Add Configuration...` and select the `Daffodil Debug - Launch` option.
 
 
@@ -94,7 +94,7 @@ Build info:
 05:49:31.031 [io-compute-0] INFO org.apache.daffodil.debugger.dap.DAPodil - waiting at tcp://0.0.0.0:4711
 ```
 
-Your schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. You can then control the debugger using the available VS Code debugger controls.
+Your schema file will also be loaded in VSCode and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. You can then control the debugger using the available VSCode debugger controls.
 
 ### Other options for launching a debugging session
 * Option 1:
@@ -132,7 +132,6 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 On MacOS, using Homebrew:
 ```
 brew install java11
-
 ```
 Add change `JAVA_HOME` in your ~/.zshrc or equivalant:
 ```
