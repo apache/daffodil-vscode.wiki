@@ -138,7 +138,7 @@ The DFDL Schema and Document files shall also be file names only.
  * These file names shall be relative to the workspace directory. It will be the user’s responsibility to organize everything when creating a TDML file and to package the files up for distribution.
  * The name of the TDML file shall be the name of the DFDL schema used with ‘.tdml’ appended to the end.
 
-**8.6 The extension shall provide an item in the command palette (ctrl + shift + p) for ‘Add Test Case to TDML File’.**
+**8.5 The extension shall provide an item in the command palette (ctrl + shift + p) for ‘Add Test Case to TDML File’.**
 
 Selecting this command shall bring up menus allowing the user to select the following:
 
@@ -151,7 +151,7 @@ Selecting this command shall bring up menus allowing the user to select the foll
 This selection shall work in the same way as the DFDL debugger where if you select the command from a DFDL Schema, it will automatically use that in place of a selection.
 
 
-**8.7 The extension shall provide an item in the command palette (ctrl + shift + p) for ‘Run Test Case in TDML File’.**
+**8.6 The extension shall provide an item in the command palette (ctrl + shift + p) for ‘Run Test Case in TDML File’.**
 
 Selecting this command shall bring up menus allowing the user to select the following:
 
