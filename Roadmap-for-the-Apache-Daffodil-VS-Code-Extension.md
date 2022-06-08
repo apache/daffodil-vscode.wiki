@@ -13,7 +13,7 @@ While stepping through the debugger, the schema, the XML infoset, and the data v
 
 ## Desired Features of the Input Data Editor
 
-For organizational purposes, the desired features are broken into 7 functional areas.
+For organizational purposes, the desired features are broken down into 8 functional areas.
 
 ### 1. File Type Support (FTS)
 
@@ -113,6 +113,56 @@ In this section a “block” is defined as a range that has been selected by th
 
 **7.13 The data editor should support applying a bit mask to a block of bytes.**  The editor may provide function to apply a mask to a selection of bytes in the file.
 
+### 8. Test Data Markup Language integration (TDML)
+
+**8.1 All external files needed by the TDML file shall be incorporated as relative paths into the TDML file.**
+
+**8.2 Test Data Markup Language features shall be as modular as possible.**  Modularization allows for their future removal from the DFDL extension’s repository and addition to a library that can be shared by the DFDL repository.
+
+**8.3 Test Data Markup Language features shall be written in Scala and shall read/write XML by using XML bindings (e.g., Jaxb/scalaxb).**
+
+**8.4 The extension shall provide an item in the command palette (ctrl + shift + p) for ‘Generate TDML File’.**
+
+Selecting this command shall bring up menus allowing the user to select the following:
+
+ * TDML File Name
+ * Name for the test case
+ * Description for the test case
+ * DFDL Schema
+ * Data Document
+
+This selection shall work in the same way as the DFDL debugger where if you select the command from a DFDL Schema, it will automatically use that in place of a selection.
+The TDML File shall be created in the workspace directory.
+The DFDL Schema and Document files shall also be file names only.
+
+ * These file names shall be relative to the workspace directory. It will be the user’s responsibility to organize everything when creating a TDML file and to package the files up for distribution.
+ * The name of the TDML file shall be the name of the DFDL schema used with ‘.tdml’ appended to the end.
+
+**8.6 The extension shall provide an item in the command palette (ctrl + shift + p) for ‘Add Test Case to TDML File’.**
+
+Selecting this command shall bring up menus allowing the user to select the following:
+
+ * TDML File Name
+ * Name for the test case
+ * Description for the test case
+ * DFDL Schema
+ * Data Document
+
+This selection shall work in the same way as the DFDL debugger where if you select the command from a DFDL Schema, it will automatically use that in place of a selection.
+
+
+**8.7 The extension shall provide an item in the command palette (ctrl + shift + p) for ‘Run Test Case in TDML File’.**
+
+Selecting this command shall bring up menus allowing the user to select the following:
+
+ *   TDML File Name
+ *   Test Case to run (This list shall be populated with data in the selected TDML File)
+
+This command shall start the Daffodil process in run mode.
+This command should provide an option to start the Daffodil process in debug mode.
+The location of the DFDL Schema shall be expected to be relative to the location of the TDML File.
+It shall be the user who created the TDML file’s responsibility to ensure that packaging of their TDML file is correct.
+
 ***
 
 ## UI Mockups
@@ -144,8 +194,8 @@ The release numbering is also subject to change.
 | 1.1.0 <br /> Target: June, 2022      | UI wireframes showing a vision of the data editor has been posted for discussion and feedback. The main editing viewport now has support for the delete and insert editing primitives in addition to overwrite. Support for multiple viewports, being able to undo and redo changes, cut and paste, and file saving are implemented. |
 | 1.2.0 <br /> Target: July, 2022      | Search and replace is implemented. Wireframe adjustments based on feedback have been made. |
 | 1.3.0 <br /> Target: July, 2022      | Editing is permitted in any of several viewports. Each viewport is capable of displaying data in different formats (e.g, binary, hex, ascii, big and little endian integers). Support for a properties view component. |
-| 1.4.0 <br /> Target: August, 2022    | Support for transformations of a byte range and checkpoints. |
+| 1.4.0 <br /> Target: August, 2022    | Support for transformations of a byte range and checkpoints.  Initial "MVP" integration of TDML. |
 | 1.5.0 <br /> Target: August, 2022    | Initial DFDL Debugger integration and DFDL language support. |
-| 1.6.0 <br /> Target: September, 2022 | Breakpoints can be set at data offsets and debugging can start and stop at specified offsets. |
+| 1.6.0 <br /> Target: September, 2022 | Breakpoints can be set at data offsets and debugging can start and stop at specified offsets.   Additional TDML support and refinements. |
 | 1.7.0 <br /> Target: October, 2022   | Test coverage, user testing, packaging, documentation, CI release process, 2.0.0 release candidates / technical previews. |
 | 2.0.0 <br /> Target: November, 2022   | Outstanding blockers are done, documentation published, release vote is approved, version 2.0.0 released and the extension is published to the marketplace. |
