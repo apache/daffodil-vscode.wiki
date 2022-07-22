@@ -74,27 +74,6 @@ After watch runs, fix any problems in the Problems tab
 Run the extension in debug mode
 ![StartDebugMode](https://user-images.githubusercontent.com/98881959/152995881-982a321a-6926-460f-aa37-e4c3a5fa7dff.gif)
 
-## Package the Extension
-
-In a VS Code terminal window, run:
-npm install -g vsce
-
-After the vsce install completes, run:
-vsce package
-
-to the three warnings type 'y'.
-
-The package vscode-dfdl-0.0.1.vsix should be in the project director.
-
-## Install the Extension
-
-Close VS Code if it is open. From an OS Command line, run:
-code --install-extension "path to vsix file"\vscode-dfdl-0.0.1.vsix
-
-Re-open VS Code, open the pallet (ctrl+shift+P)
-select or type 'Change Language Mode'
-choose 'dfdl'
-
 ## Extension Settings
 
 None
@@ -104,10 +83,5 @@ None
 The extension uses a clunky method to auto complete curly braces within quotes. Hopefully this can be
 better addressed in the future. The auto complete method blocks auto completion suggestions while typing between the beginning qoute, opening curly brace and the closing curly brace, ending quote.
 
-Syntax and semantic colorization isn't implemented.
-
-## Release Notes
-
-First beta release. Feedback is appreciated.
 
 ---
