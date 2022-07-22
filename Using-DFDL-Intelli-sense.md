@@ -1,5 +1,3 @@
-The "vscode-dfdl"extension.provides auto completion for Data Format Description Language (DFDL) schemas.
-
 ## Set the editor to dfdl mode
 
 ![TurnOnDfdlMode](https://user-images.githubusercontent.com/98881959/152995118-e2da5835-027e-4ff7-90f9-baf36a7e04bb.gif)
