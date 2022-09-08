@@ -20,3 +20,12 @@ The local extension downloads and caches the Daffodil debugger corresponding to 
     ```
     This will start the debug adapter and await a connection from the extension (usually on port 4711); and
 * debug your schema file, as long as it has the `useExistingServer` setting above.
+
+## Running the automated test suite
+
+The extension comes with an automated test suite.  Run it as follows:
+
+```
+npm install
+npm run test
+```
