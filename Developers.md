@@ -29,3 +29,17 @@ The extension comes with an automated test suite.  Run it as follows:
 npm install
 npm run test
 ```
+
+## Reviewing and verifying dependency bot updates
+
+For GitHub CI action updates, make sure the affected workflows still operate as expected.
+
+If the updates are not GitHub CI action updates, then additional scrutiny is required.  When reviewing and verifying dependency bot updates that are part the software supply chain being distributed, please use the following checklist:
+
+- [ ] **Do all automated continuous integration checks pass?**
+- [ ] **Is the update a patch, minor, or major update?**
+- [ ] **Is the license still compatible with ASF License Policy?**
+- [ ] **Have any changes been made to LICENSE/NOTICE files that need to be incorporated?**
+- [ ] **Have any transitive dependencies been added or changed?**
+
+
