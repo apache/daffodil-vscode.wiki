@@ -192,7 +192,7 @@ The release numbering is also subject to change.
 | Release | Description |
 | :------ | :---------- |
 | 1.1.0 <br /> Target: July, 2022      | UI wireframes showing a vision of the data editor has been posted for discussion and feedback. The main editing viewport now has support for the delete and insert editing primitives in addition to overwrite. Support for multiple viewports, being able to undo and redo changes, cut and paste, and file saving are implemented. |
-| 1.2.0 <br /> Target: September, 2022 | Search and replace is implemented. |
+| 1.2.0 <br /> Target: September, 2022 | Search and replace is implemented. Full-stack testing is in place. |
 | 1.3.0 <br /> Target: October, 2022   | Improvements to DFDL auto-completion (AKA, "intellisense").  Basic support for TDML. Editing is permitted in any of several viewports. Each viewport is capable of displaying data in different formats (e.g, binary, hex, ascii, big and little endian integers). |
 | 2.0.0 <br /> Target: November, 2022  | Breakpoints can be set at data offsets and debugging can start and stop at specified offsets. Test coverage, dependencies, user testing, packaging, documentation updates, CI release process, 2.0.0 release candidates, voting, approval, release, publication, and advertising. |
 
