@@ -32,7 +32,7 @@ npm run test
 
 ## Reviewing and verifying dependency bot updates
 
-For GitHub CI action updates, make sure the affected workflows still operate as expected.
+For GitHub CI action updates, make sure the affected workflows still operate as expected.  GitHub CI actions are part of the CI infrastructure and not a code dependency.
 
 If the updates are not GitHub CI action updates, then additional scrutiny is required.  When reviewing and verifying dependency bot updates that are part the software supply chain being distributed, please use the following checklist:
 
