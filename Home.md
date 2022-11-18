@@ -161,3 +161,7 @@ With `JAVA_HOME` set to the Java 11 install, run `code` in your shell terminal.
 ## Reporting problems and requesting new features
 
 If problems are encountered or new features are desired, create tickets [here](https://github.com/apache/daffodil-vscode/issues).
+
+## Getting help
+
+If you need help or guidance on using Daffodil and its tooling, please engage with our community on our [mailing lists](https://daffodil.apache.org/community/) or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
