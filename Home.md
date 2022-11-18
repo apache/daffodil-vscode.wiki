@@ -27,6 +27,9 @@ The integrated data editor is a new experimental feature that is under heavy dev
 This guide assumes you have Visual Studio Code (VS Code) and a Java Runtime Environment installed.
 * [Install VS Code](https://code.visualstudio.com/download)
 * [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
+* [Install SBT 0.13.8 or higher](https://www.scala-sbt.org/1.x/docs/Setup.html)
+* [Install Node 10 or higher](https://nodejs.org/en/download/)
+* [Install Yarn](https://yarnpkg.com/getting-started/install)
 
 ## Installing the Daffodil extension
 
