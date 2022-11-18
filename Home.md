@@ -1,17 +1,34 @@
 ![Daffodil Debug](https://raw.githubusercontent.com/apache/daffodil-vscode/main/images/daffodil.jpg)
 
-
 # Apache Daffodil VS Code Extension
 
-This is a VS Code extension which enables the interactive debugging of DFDL schema parsing using [Apache Daffodil](https://daffodil.apache.org/).
+This is a Visual Studio Code (VS Code) extension which enables the interactive debugging of Data Format Description Language (DFDL) schema parsing using [Apache Daffodil](https://daffodil.apache.org/).  DFDL, also known as Daffodil, is a data modeling language used to describe file formats.  The DFDL modeling language is a subset of XML Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL schemas can be a huge challenge, requiring a lot of iterative development, and testing.  The purpose of these tools are to ease the burden on DFDL schema developers, enabling them to develop high quality, high resolution DFDL schemas, in less time.  Developing the tools for Visual Studio Code (VS Code) seems the natural choice as VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.
+
+## Current tools bundled in the extension
+
+* Daffodil Syntax Highlighting
+
+The DFDL modeling language is rich and complex.  Developers using modern IDEs expect some degree of built-in language support for the language they are developing in, and DFDL should be no different.  The tools provide syntax highlighting to improve the readability and context of the text in addition to feedback to the developer indicating at least the structure and code appear syntactically correct.
+
+* Daffodil Schema Code Completion
+
+Code completion, also known as “Intellisense”, offers context-aware code segment predictions that can speed up schema development by reducing keyboard input, reduce memorization by the developer, and reduce typos.
+
+* Daffodil Data Parse Debugger
+
+The debugger allows the developer to carefully control the execution of a Daffodil file parse.  Given a DFDL schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined line, known as a break point, in the schema.  What is particularly helpful is that the developer can watch the parsed output, known as the infoset, as it’s being created by the parser.  This enables the developer to quickly discover and correct issues, improving the development and testing cycles.
+
+* Daffodil Data Editor
+
+The integrated data editor is a new experimental feature that is under heavy development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed from scratch to handle virtually any sized file, well beyond the limits of Visual Studio Code’s standard text editor, and of course it can handle non-text data just as well as text data.  It will have support for setting Daffodil debugger breakpoints on offsets in the data file in addition to line positions in the DFDL schema.  It will handle non-standard byte sizes and non-aligned bytes.  The least significant byte can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool can evolve quickly to address the specific needs of the Daffodil community.
 
 ## Prerequisites
 
 This guide assumes you have Visual Studio Code (VS Code) and a Java Runtime Environment installed.
-- [Install VS Code](https://code.visualstudio.com/download)
-- [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
+* [Install VS Code](https://code.visualstudio.com/download)
+* [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
 
-## Installing the Daffodil Debugger extension
+## Installing the Daffodil extension
 
 Until the extension is available in the [VS Code Extension Marketplace](https://marketplace.visualstudio.com/vscode), please download the latest `.vsix` file from the [releases page](https://github.com/apache/daffodil-vscode/releases). Then install it by either:
   * using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `vsix` file; or
@@ -30,7 +47,6 @@ Debugging a schema needs both the schema to use and a data file to parse. Curren
 Alternatively, to create the launch profile you may be able to
 1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. You may have existing `configurations`, or it may be empty.
 2. Press `Add Configuration...` and select the `Daffodil Debug - Launch` option.
-
 
 Once the launch.json has been created it will look something like this
 
@@ -54,7 +70,7 @@ This default configuration will prompt you to select the schema and data files. 
 
 Note the use of `${workspaceFolder}` for files in the VS Code workspace and the absolute paths for files outside of it.
 
-```
+```json
 {
   "type": "dfdl",
   "request": "launch",
@@ -69,7 +85,6 @@ Note the use of `${workspaceFolder}` for files in the VS Code workspace and the 
   "debugServer": 4711
 }
 ```
-
 
 ### Launch a debugging session
 
@@ -97,18 +112,19 @@ Build info:
 Your schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. You can then control the debugger using the available VS Code debugger controls.
 
 ### Other options for launching a debugging session
+
 * Option 1:
   * Open up the schema file you wish to debug
   * From inside the file open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
   * Once the command Palette is opened start typing `Daffodil Debug:`
     * Option 1 = `Daffodil Debug: Debug File` - This will allow for the user to fully step through the schema (WIP), once fully completed will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
     * Option 2 = `Daffodil Debug: Run File` - This will just run the schema through producing the infoset to a file named `SCHEMA-infoset.xml`.
+
 * Option 2:
   * Open up the schema file you wish to debug
   * Click the play button in the top right, you will get two options:
     * Option 1 = `Debug File` - This will allow for the user to fully step through the schema (WIP), once fully completed will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
     * Option 2 = `Run File` - This will just run the schema through producing the infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
-
 
 ## Custom views
 
@@ -125,7 +141,7 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 
 ![hex-view](https://user-images.githubusercontent.com/1545372/130602743-14b9a29e-6c1e-44d9-b1d6-80ccacaca6e3.gif)
 
-## Common Errors
+## Common errors and solutions
 
 1. Wrong JDK.  Be sure you're running Java 11.
 
@@ -141,3 +157,7 @@ export JAVA_HOME=/usr/local/Cellar/openjdk@11/11.0.12
 Be sure `code` is in your `PATH` by following the instructions [here](https://code.visualstudio.com/docs/setup/mac).
 
 With `JAVA_HOME` set to the Java 11 install, run `code` in your shell terminal.
+
+## Reporting problems and requesting new features
+
+If problems are encountered or new features are desired, create tickets [here](https://github.com/apache/daffodil-vscode/issues).
