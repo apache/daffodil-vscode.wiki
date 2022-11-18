@@ -26,8 +26,7 @@ The local extension downloads and caches the Daffodil debugger corresponding to 
 The extension comes with an automated test suite.  Run it as follows:
 
 ```
-npm install
-npm run test
+yarn test
 ```
 
 ## Reviewing and verifying dependency bot updates
