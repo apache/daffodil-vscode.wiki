@@ -182,6 +182,6 @@ If you need help or guidance on using Daffodil and its tooling, please engage wi
 
 ## Additional resources
 
-[Daffodil VS Code Extension Wiki](https://github.com/apache/daffodil-vscode/wiki)
-[Daffodil VS Code Extension Roadmap](https://github.com/apache/daffodil-vscode/wiki/Roadmap-for-the-Apache-Daffodil-VS-Code-Extension)
-[Apache Daffodil Repository](https://github.com/apache/daffodil)
+* [Daffodil VS Code Extension Wiki](https://github.com/apache/daffodil-vscode/wiki)
+* [Daffodil VS Code Extension Roadmap](https://github.com/apache/daffodil-vscode/wiki/Roadmap-for-the-Apache-Daffodil-VS-Code-Extension)
+* [Apache Daffodil Repository](https://github.com/apache/daffodil)
