@@ -2,7 +2,7 @@
 
 # Roadmap for the Apache Daffodil VS Code extension
 
-Now that the Apache Daffodil VS Code Extension version 1.0.0 has been released and published to the Microsoft® VS Code Marketplace, it is time to consider features and improvements for the next releases.
+Now that the Apache Daffodil VS Code Extension version 1.0.0 has been released and published to the Microsoft® VS Code Marketplace, it is time to consider features and improvements for the next major releases.
 
 ***
 
@@ -10,8 +10,8 @@ Now that the Apache Daffodil VS Code Extension version 1.0.0 has been released a
 
 While v1.0.0 focused on the schema and the XML infoset, the theme of the next version will place additional emphasis on the input data.
 The input data could be any kind of file, so having a robust hex editing capability is important.
-It is also important to have the ability to set breakpoints not only in the schema, but also in the data, and allow for manipulating the data and watch it affect the parse.  In other words, what happens to the parse when I change the data in some way.
-While stepping through the debugger, the schema, the XML infoset, and the data views need to all be kept in sync.
+It is also important to have the ability to set breakpoints not only in the schema, but also in the data, and allow for manipulating the data and watch it affect the parse.  In other words, what happens to the parse when the data changes in some way.
+While stepping through the debugger, the schema, the XML infoset, and the data views need to be kept in sync.
 
 ***
 
@@ -136,9 +136,9 @@ Selecting this command shall bring up menus allowing the user to select the foll
  * Data Document
 
 This selection shall work in the same way as the DFDL debugger where if you select the command from a DFDL Schema, it will automatically use that in place of a selection.
-The TDML File shall be created in the workspace directory.
-The DFDL Schema and Document files shall also be file names only.
 
+ * The TDML File shall be created in the workspace directory.
+ * The DFDL Schema and Document files shall also be file names only.
  * These file names shall be relative to the workspace directory. It will be the user’s responsibility to organize everything when creating a TDML file and to package the files up for distribution.
  * The name of the TDML file shall be the name of the DFDL schema used with ‘.tdml’ appended to the end.
 
