@@ -147,7 +147,7 @@ To enable the Daffodil VS Code extension experimental features, from the command
 
 After selecting a file to edit, a Data Editor tab will appear.
 
-<img width="1045" alt="OmegaEdit" src="https://user-images.githubusercontent.com/2205472/203115409-4bf09a3b-0fda-4c73-9ea3-ba8219f5ef0b.png">
+<img width="1680" alt="OmegaEdit" src="https://user-images.githubusercontent.com/2205472/203124466-f8fa1772-e915-482b-b0a2-6d621da15334.png">
 
 As of v1.2.0, this experimental feature is far from functional, but will be improving over time.
 
