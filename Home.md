@@ -133,6 +133,24 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 
 ![hex-view](https://user-images.githubusercontent.com/1545372/130602743-14b9a29e-6c1e-44d9-b1d6-80ccacaca6e3.gif)
 
+## Enable experimental features
+
+To enable the Daffodil VS Code extension experimental features, from the command menu start typing 'daffodil', then select `Daffodil Debug: Enable Experimental Features`, then select 'Yes'.
+
+![enable-experimental](https://user-images.githubusercontent.com/2205472/203111897-241aa221-91f7-41e2-951c-6006a5e82815.gif)
+
+### Data Editor
+
+Ωedit is being integrated as the experimental data editor.  Once experimental features are enabled, find it in the command menu by typing 'omega', then select `OmegaEdit: Data Editor`.
+
+<img width="725" alt="DataEditor" src="https://user-images.githubusercontent.com/2205472/203114858-a256a21e-0400-414f-b2ad-9fe9bf6580e5.png">
+
+After selecting a file to edit, a Data Editor tab will appear.
+
+<img width="1045" alt="OmegaEdit" src="https://user-images.githubusercontent.com/2205472/203115409-4bf09a3b-0fda-4c73-9ea3-ba8219f5ef0b.png">
+
+As of v1.2.0, this experimental feature is far from functional.
+
 ## Common errors and solutions
 
 1. Wrong JDK.  Be sure you're running Java 11.
