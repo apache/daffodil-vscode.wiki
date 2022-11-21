@@ -26,47 +26,58 @@ Completing a DFDL Format Block.
 
 ![DfdlFormat](https://user-images.githubusercontent.com/98881959/152995321-ef0b2d45-32e6-4e3a-b5aa-859aa937cc3a.gif)
 
-The '>' or '/' characters are used to close and XML tag.
+The `>` or `/` characters are used to close and XML tag.
 Typing the initial characters and one or more unique characters will further limit the results.
-Use the Tab to select an item from the drop down and to exit double quotes
+Use `tab` to select an item from the drop down and to exit double quotes.
+
 ![TabToExitQuotesAndEndTag](https://user-images.githubusercontent.com/98881959/152995446-77a33620-7277-4d9a-8dd7-f88349299ec9.gif)
 
-Creating self define dfdl:complextypes and dfdl:simpleTypes.
+Creating self define `dfdl:complextypes` and `dfdl:simpleTypes`.
+
 ![SelfDefinedTypes](https://user-images.githubusercontent.com/98881959/152995652-e56bc55d-78ba-46f6-a26c-6d7bd4440e96.gif)
 
-The tab key can be used to complete an auto-complete item within an XML tag.
-After auto complete is triggered, typing the initial character or characters will limit the suggestion results.
-Inside an XML tag a space or carriage return will trigger a list of context sensitive attribute suggestions.
+The `tab` key can be used to complete an auto-complete item within an XML tag.
+After auto-complete is triggered, typing the initial character or characters will limit the suggestion results.
+Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions.
+
 ![AttributeSuggestions](https://user-images.githubusercontent.com/98881959/152995682-466be4bb-7f3f-4dcc-84bc-09792bc26adc.gif)
 
 Using self defined types.
+
 ![UsingSelfDefinedTypes](https://user-images.githubusercontent.com/98881959/152995737-2f31e4e8-525d-4cb5-a5d7-a0413a087a54.gif)
 
-Using xs:choice and dfdl:Discriminator.
+Using `xs:choice` and `dfdl:Discriminator`.
+
 ![ChoiceDiscriminator](https://user-images.githubusercontent.com/98881959/152995769-b6afda2b-dd77-4f7a-ad18-b3e1f28087f6.gif)
 
-Using hidden references and dfdl:inputValueCalc
+Using hidden references and `dfdl:inputValueCalc`.
+
 ![HiddenRefGroupAndInputValueCalc](https://user-images.githubusercontent.com/98881959/153010643-9d1c8361-b55d-45e4-a7a4-907ec876de76.gif)
 
-Using dfdl:OutputValueCalc
+Using `dfdl:OutputValueCalc`.
+
 ![OutputValueCalc](https://user-images.githubusercontent.com/98881959/153051326-2b9d03ce-3e3a-420a-abba-408b25a2c3d2.gif)
 
-More examples of using user defined types
+More examples of using user defined types.
+
 ![MoreUsingUserDefinedTypes](https://user-images.githubusercontent.com/98881959/153051453-e76250e2-96f6-4f07-8e9a-0a77f9ece5fe.gif)
 
-Using the dfdl:Length attribute with XPath values
+Using the `dfdl:Length` attribute with XPath values.
+
 ![DfdlLengthWithXPaths](https://user-images.githubusercontent.com/98881959/153051544-78372145-98aa-4b56-84f4-8b3a3bca4d9f.gif)
 
-Using dfdl:assert blocks
+Using `dfdl:assert` blocks.
+
 ![AssertBlock](https://user-images.githubusercontent.com/98881959/153051732-fb948f86-3485-4606-9e92-8325f1d5052d.gif)
 
-Miscellaneous examples
+Other miscellaneous examples.
+
 ![MoreExamples](https://user-images.githubusercontent.com/98881959/153051821-abc47704-878f-4c01-8a29-c0d3911940d0.gif)
 
 ## Requirements
 
-Node.js (https://nodejs.org/en/download/)
-VS Code (https://code.visualstudio.com/download)
+[Node.js](https://nodejs.org/en/download/)
+[VS Code](https://code.visualstudio.com/download)
 
 Open a terminal window in VS Code. Run:
 
@@ -76,7 +87,7 @@ npm install typescript
 
 ## Suggestions
 
-After TypeScript is installed. Run:
+After `TypeScript` is installed. Run:
 
 ```shell
 npm run watch
@@ -84,7 +95,8 @@ npm run watch
 
 Watch will automatically recompile code when it changes.  After watch runs, fix any problems in the `Problems tab`.
 
-Run the extension in debug mode
+Run the extension in debug mode.
+
 ![StartDebugMode](https://user-images.githubusercontent.com/98881959/152995881-982a321a-6926-460f-aa37-e4c3a5fa7dff.gif)
 
 ## Extension Settings
