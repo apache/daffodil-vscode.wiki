@@ -1,3 +1,7 @@
+![Daffodil Logo](https://daffodil.apache.org/assets/themes/apache/img/apache-daffodil-logo.png)
+
+# Roadmap for the Apache Daffodil VS Code extension
+
 Now that the Apache Daffodil VS Code Extension version 1.0.0 has been released and published to the Microsoft® VS Code Marketplace, it is time to consider features and improvements for the next releases.
 
 ***
