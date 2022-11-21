@@ -1,4 +1,4 @@
-![Daffodil Debug](https://raw.githubusercontent.com/apache/daffodil-vscode/main/images/daffodil.jpg)
+![Daffodil Logo](https://daffodil.apache.org/assets/themes/apache/img/apache-daffodil-logo.png)
 
 # Apache Daffodil VS Code Extension
 
