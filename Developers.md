@@ -1,3 +1,7 @@
+![Daffodil Logo](https://daffodil.apache.org/assets/themes/apache/img/apache-daffodil-logo.png)
+
+# Daffodil VS Code extension development
+
 ## Build and run as a developer 
 
 * Clone the project [https://github.com/apache/daffodil-vscode.git](https://github.com/apache/daffodil-vscode.git)
