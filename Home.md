@@ -31,9 +31,12 @@ This guide assumes you have Visual Studio Code (VS Code) and a Java Runtime Envi
 * [Install Node 10 or higher](https://nodejs.org/en/download/)
 * [Install Yarn](https://yarnpkg.com/getting-started/install)
 
-## Installing the Daffodil extension
+## Installing the Daffodil VS Code extension
 
-Until the extension is available in the [VS Code Extension Marketplace](https://marketplace.visualstudio.com/vscode), please download the latest `.vsix` file from the [releases page](https://github.com/apache/daffodil-vscode/releases). Then install it by either:
+The extension is available in the [VS Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
+
+The latest `.vsix` file can Aldo be downloaded from the [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
+
   * using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `vsix` file; or
   * on the command-line via `code --install-extension <path-to-downloaded-vsix>`.
 
@@ -43,12 +46,14 @@ Until the extension is available in the [VS Code Extension Marketplace](https://
 
 ### Debug configuration
 
-Debugging a schema needs both the schema to use and a data file to parse. Currently the selection of these two components is quite manual--you need to create a "launch configuration", which is a JSON description of the debugging session.
+Debugging a schema needs both the schema to use and a data file to parse. Instead of having to select the schema and the data file each time from a file picker, a "launch configuration" can be created, which is a JSON description of the debugging session.
 
 ![]( https://user-images.githubusercontent.com/1545372/130598508-ed4ac8df-ec93-4f45-8ef8-d2668234aff6.gif)
 
-Alternatively, to create the launch profile you may be able to
+To create the launch profile:
+
 1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. You may have existing `configurations`, or it may be empty.
+
 2. Press `Add Configuration...` and select the `Daffodil Debug - Launch` option.
 
 Once the launch.json has been created it will look something like this
@@ -95,22 +100,7 @@ Using the launch profile above you'd see a `DFDL parse: My Data` menu item at th
 
 ![launch-debug](https://user-images.githubusercontent.com/1545372/130599643-cb4b7aba-7dda-46de-8166-762c79336d58.gif)
 
-In the Terminal you'll see log output from the debugger backend:
-
-```plain
-05:49:31.015 [io-compute-0] INFO org.apache.daffodil.debugger.dap.DAPodil - 
-******************************************************
-A DAP server for debugging Daffodil schema processors.
-
-Build info:
-  version: 0.0.10
-  daffodilVersion: 3.1.0
-  scalaVersion: 2.12.13
-  sbtVersion: 1.5.1
-******************************************************
-05:49:31.018 [io-compute-0] INFO org.apache.daffodil.debugger.dap.DAPodil - launched with options listenPort: 4711, listenTimeout: 10 seconds
-05:49:31.031 [io-compute-0] INFO org.apache.daffodil.debugger.dap.DAPodil - waiting at tcp://0.0.0.0:4711
-```
+In the Terminal you'll see log output from the debugger backend.
 
 Your schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. You can then control the debugger using the available VS Code debugger controls.
 
@@ -137,7 +127,6 @@ Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Lin
 
 ![infoset-tools](https://user-images.githubusercontent.com/1545372/130602144-29df81f1-b397-48be-be01-dc7eeaf1eccc.gif)
 
-
 ### Inputstream Hex Viewer
 
 Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
@@ -149,11 +138,15 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 1. Wrong JDK.  Be sure you're running Java 11.
 
 On MacOS, using Homebrew:
-```
+
+```shell
+# Install Java 11 from a macOS terminal
 brew install java11
 ```
+
 Add change `JAVA_HOME` in your ~/.zshrc or equivalant:
-```
+
+```shell
 # Java 11
 export JAVA_HOME=/usr/local/Cellar/openjdk@11/11.0.12
 ```
