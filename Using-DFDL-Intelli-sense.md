@@ -1,19 +1,29 @@
-## Set the editor to dfdl mode
+![Daffodil Logo](https://daffodil.apache.org/assets/themes/apache/img/apache-daffodil-logo.png)
+
+# Daffodil Schema Authoring using DFDL Code Completion
+
+## Set the editor to "dfdl" mode
 
 ![TurnOnDfdlMode](https://user-images.githubusercontent.com/98881959/152995118-e2da5835-027e-4ff7-90f9-baf36a7e04bb.gif)
 
 ## Features
 
 Auto suggest is triggered using control space or typing the beginning characters of an item.
+
+📝 **NOTE:** Intellisense is *context aware*, so there is no need to begin a block with `<`, just start typing the tag name and code completion will automatically handle it for you.
+
 ![CtrlSpaceTrigger](https://user-images.githubusercontent.com/98881959/152995218-65d5b5b6-b610-495d-af31-69dd81be58c1.gif)
 
 Typing one or more unique characters will further limit the results.
+
 ![CharacterTrigger](https://user-images.githubusercontent.com/98881959/152995254-1de6d39e-a482-4cb5-b7f3-7444932d056f.gif)
 
 Add the schema block
+
 ![SchemaBlock](https://user-images.githubusercontent.com/98881959/152995294-7d70b7c6-186b-41e1-8a48-81ebfc3e04bc.gif)
 
 Completing a DFDL Format Block.
+
 ![DfdlFormat](https://user-images.githubusercontent.com/98881959/152995321-ef0b2d45-32e6-4e3a-b5aa-859aa937cc3a.gif)
 
 The '>' or '/' characters are used to close and XML tag.
@@ -59,27 +69,31 @@ Node.js (https://nodejs.org/en/download/)
 VS Code (https://code.visualstudio.com/download)
 
 Open a terminal window in VS Code. Run:
+
+```shell
 npm install typescript
+```
 
 ## Suggestions
 
 After TypeScript is installed. Run:
-npm run watch
 
-Watch will automatically compile code when it changes
-After watch runs, fix any problems in the Problems tab
+```shell
+npm run watch
+```
+
+Watch will automatically recompile code when it changes.  After watch runs, fix any problems in the `Problems tab`.
 
 Run the extension in debug mode
 ![StartDebugMode](https://user-images.githubusercontent.com/98881959/152995881-982a321a-6926-460f-aa37-e4c3a5fa7dff.gif)
 
 ## Extension Settings
 
-None
+Currently there are no settings.
 
 ## Known Issues
 
 The extension uses a clunky method to auto complete curly braces within quotes. Hopefully this can be
 better addressed in the future. The auto complete method blocks auto completion suggestions while typing between the beginning qoute, opening curly brace and the closing curly brace, ending quote.
-
 
 ---
