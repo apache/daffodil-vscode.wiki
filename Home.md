@@ -106,7 +106,7 @@ Using the launch profile above you'd see a `DFDL parse: My Data` menu item at th
 
 In the Terminal you'll see log output from the debugger backend.  If something isn't working as expected, check the output in this Terminal window.
 
-The schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. Control the debugger using the available VS Code debugger controls.
+The schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. Control the debugger using the available VS Code debugger controls such as `setting breakpoints`, `removing breakpoints`, `continue`, `step over`, `step into`, and `step out`.
 
 ### Other options for launching a debugging session
 
@@ -182,7 +182,7 @@ If problems are encountered or new features are desired, create tickets [here](h
 
 ## Getting help
 
-If you need help or guidance on using Daffodil and its tooling, please engage with our community on our [mailing lists](https://daffodil.apache.org/community/) or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
+If you need additional help or guidance on using Daffodil and its tooling, please engage with our community on our [mailing lists](https://daffodil.apache.org/community/) and/or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
 
 ## Additional resources
 
