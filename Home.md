@@ -35,7 +35,7 @@ This guide assumes you have Visual Studio Code (VS Code) and a Java Runtime Envi
 
 The extension is available in the [VS Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
 
-The latest `.vsix` file can Aldo be downloaded from the [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
+The latest `.vsix` file can also be downloaded from the [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
 
   * using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `vsix` file; or
   * on the command-line via `code --install-extension <path-to-downloaded-vsix>`.
@@ -100,9 +100,9 @@ Using the launch profile above you'd see a `DFDL parse: My Data` menu item at th
 
 ![launch-debug](https://user-images.githubusercontent.com/1545372/130599643-cb4b7aba-7dda-46de-8166-762c79336d58.gif)
 
-In the Terminal you'll see log output from the debugger backend.
+In the Terminal you'll see log output from the debugger backend.  If something isn't working as expected, check the output in this Terminal window.
 
-Your schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. You can then control the debugger using the available VS Code debugger controls.
+The schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. Control the debugger using the available VS Code debugger controls.
 
 ### Other options for launching a debugging session
 
@@ -179,3 +179,9 @@ If problems are encountered or new features are desired, create tickets [here](h
 ## Getting help
 
 If you need help or guidance on using Daffodil and its tooling, please engage with our community on our [mailing lists](https://daffodil.apache.org/community/) or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
+
+## Additional resources
+
+[Daffodil VS Code Extension Wiki](https://github.com/apache/daffodil-vscode/wiki)
+[Daffodil VS Code Extension Roadmap](https://github.com/apache/daffodil-vscode/wiki/Roadmap-for-the-Apache-Daffodil-VS-Code-Extension)
+[Apache Daffodil Repository](https://github.com/apache/daffodil)
