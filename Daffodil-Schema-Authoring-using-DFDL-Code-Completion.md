@@ -8,7 +8,7 @@ Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), we need 
 
 ![](https://user-images.githubusercontent.com/98881959/152995118-e2da5835-027e-4ff7-90f9-baf36a7e04bb.gif)
 
-## Schema Authoring Features
+## DFDL Schema Authoring Features
 
 Auto suggest is triggered using control space or typing the beginning characters of an item.
 
