@@ -11,6 +11,7 @@ For *development*, there are some additional prerequisites that are required for
 * [Install SBT 0.13.8 or higher](https://www.scala-sbt.org/1.x/docs/Setup.html)
 * [Install Node 10 or higher](https://nodejs.org/en/download/)
 * [Install Yarn](https://yarnpkg.com/getting-started/install)
+* [Install pandoc](https://pandoc.org/installing.html)
 
 Open a terminal window in VS Code. Run:
 
@@ -61,6 +62,14 @@ The Apache Daffodil VS Code Extension comes with an automated test suite.  Run i
 
 ```shell
 yarn test
+```
+
+## Building the documentation
+
+To build `docx` (Word formatted) documentation, from the top of the cloned repository, run:
+
+```shell
+cd docs && make all
 ```
 
 ## Reviewing and verifying dependency bot updates
