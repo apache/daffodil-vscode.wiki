@@ -149,7 +149,7 @@ After selecting a file to edit, a Data Editor tab will appear.
 
 As of v1.2.0, this experimental feature is far from functional, but will be improving over time.
 
-## Common errors and solutions
+# Common errors and solutions
 
 1. Wrong JDK.  Be sure you're running Java 11.
 
@@ -171,15 +171,15 @@ Be sure `code` is in your `PATH` by following the instructions [here](https://co
 
 With `JAVA_HOME` set to the Java 11 install, run `code` in your shell terminal.
 
-## Reporting problems and requesting new features
+# Reporting problems and requesting new features
 
 If problems are encountered or new features are desired, create tickets [here](https://github.com/apache/daffodil-vscode/issues).
 
-## Getting help
+# Getting help
 
 If you need additional help or guidance on using Daffodil and its tooling, please engage with our community on our [mailing lists](https://daffodil.apache.org/community/) and/or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
 
-## Additional resources
+# Additional resources
 
 * [Daffodil VS Code Extension Wiki](https://github.com/apache/daffodil-vscode/wiki)
 * [Daffodil VS Code Extension Roadmap](https://github.com/apache/daffodil-vscode/wiki/Roadmap-for-the-Apache-Daffodil-VS-Code-Extension)
