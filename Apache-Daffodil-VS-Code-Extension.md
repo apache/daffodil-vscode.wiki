@@ -22,14 +22,14 @@ The Apache Daffodil VS Code Extension provides a Daffodil parse debugger which e
 
 The Apache Daffodil VS Code Extension provides an integrated data editor as a new experimental feature that is currently under heavy development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed from scratch to handle virtually any sized file, well beyond the limits of VS Code’s standard text editor, and of course it can handle non-text data just as well as text data.  It will have support for setting Daffodil debugger breakpoints on offsets *in the data file* in addition to the line positions in the DFDL schema.  It will handle non-standard byte sizes, non-aligned bytes, and the Least Significant Byte (LSB) can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool can evolve quickly to address the specific needs of the Daffodil community.
 
-## Prerequisites
+# Prerequisites
 
 This guide assumes you have VS Code and a Java Runtime Environment (Java 11 or greater) installed.
 
 * [Install VS Code](https://code.visualstudio.com/download)
 * [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
 
-## Installing the Apache Daffodil VS Code Extension
+# Installing the Apache Daffodil VS Code Extension
 
 The Apache Daffodil VS Code Extension is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
 
@@ -40,9 +40,9 @@ The latest `.vsix` (the file extension used for VS Code extensions) file can als
 
 ![](https://user-images.githubusercontent.com/1545372/130599778-03228007-df80-4593-8504-e1bf69943c68.gif)
 
-## Debugging a DFDL schema using the Apache Daffodil VS Code Extension's bundled Daffodil Data Parse Debugger
+# Debugging a DFDL schema using the Apache Daffodil VS Code Extension's bundled Daffodil Data Parse Debugger
 
-### Debug configuration
+## Debug configuration
 
 Debugging a schema needs both the schema to use and a data file to parse. Instead of having to select the schema and the data file each time from a file picker, a "launch configuration" can be created, which is a JSON description of the debugging session.
 
@@ -92,7 +92,7 @@ This default configuration will prompt you to select the DFDL schema and data fi
 }
 ```
 
-### Launch a DFDL Parse debugging session
+## Launch a DFDL Parse debugging session
 
 Using the launch profile above you'll see a `DFDL parse: My Data` menu item at the top of the `Run and Debug` pane (Command-Shift-D). Then press the `play` button to start the debugging session.
 
@@ -102,7 +102,7 @@ In the Terminal you'll see log output from the DFDL debugger backend service.  I
 
 The schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. Control the debugger using the available VS Code debugger controls such as `setting breakpoints`, `removing breakpoints`, `continue`, `step over`, `step into`, and `step out`.
 
-### Other options for launching a DFDL Parse debugging session
+## Other options for launching a DFDL Parse debugging session
 
 * **Option 1:**
   * Open up the schema file you wish to debug
@@ -137,7 +137,9 @@ To enable the Apache Daffodil VS Code Extension experimental features, from the 
 
 ![](https://user-images.githubusercontent.com/2205472/203111897-241aa221-91f7-41e2-951c-6006a5e82815.gif)
 
-### Data Editor
+# Data Editor
+
+🧪 **Warning:** Experimental.
 
 Ωedit is being integrated as the experimental data editor in the Apache Daffodil VS Code Extension.  Once experimental features are enabled, find the Data Editor in the command menu by typing 'omega', then select `OmegaEdit: Data Editor`.
 
