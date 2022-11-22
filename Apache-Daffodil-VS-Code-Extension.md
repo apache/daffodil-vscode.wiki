@@ -6,19 +6,19 @@ This is a Visual Studio Code (VS Code) extension which enables the interactive d
 
 ## Current tools bundled in the extension
 
-* Daffodil Syntax Highlighting
+### Daffodil Syntax Highlighting
 
 The DFDL modeling language is rich and complex.  Developers using modern IDEs expect some degree of built-in language support for the language they are developing in, and DFDL should be no different.  The tools provide syntax highlighting to improve the readability and context of the text in addition to feedback to the developer indicating at least the structure and code appear syntactically correct.
 
-* Daffodil Schema Code Completion
+### Daffodil Schema Code Completion
 
 Code completion, also known as “Intellisense”, offers context-aware code segment predictions that can speed up schema development by reducing keyboard input, reduce memorization by the developer, and reduce typos.
 
-* Daffodil Data Parse Debugger
+### Daffodil Data Parse Debugger
 
 The debugger allows the developer to carefully control the execution of a Daffodil file parse.  Given a DFDL schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined line, known as a break point, in the schema.  What is particularly helpful is that the developer can watch the parsed output, known as the infoset, as it’s being created by the parser.  This enables the developer to quickly discover and correct issues, improving the development and testing cycles.
 
-* Daffodil Data Editor
+### Daffodil Data Editor
 
 The integrated data editor is a new experimental feature that is under heavy development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed from scratch to handle virtually any sized file, well beyond the limits of Visual Studio Code’s standard text editor, and of course it can handle non-text data just as well as text data.  It will have support for setting Daffodil debugger breakpoints on offsets in the data file in addition to line positions in the DFDL schema.  It will handle non-standard byte sizes and non-aligned bytes.  The least significant byte can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool can evolve quickly to address the specific needs of the Daffodil community.
 
