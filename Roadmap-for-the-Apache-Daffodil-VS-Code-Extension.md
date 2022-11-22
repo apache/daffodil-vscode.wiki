@@ -1,8 +1,8 @@
-![Daffodil Logo](https://daffodil.apache.org/assets/themes/apache/img/apache-daffodil-logo.png)
+![](https://daffodil.apache.org/assets/themes/apache/img/apache-daffodil-logo.png)
 
 # Roadmap for the Apache Daffodil VS Code extension
 
-Now that the Apache Daffodil VS Code Extension version 1.0.0 has been released and published to the Microsoft® VS Code Marketplace, it is time to consider features and improvements for the next major releases.
+Now that the Apache Daffodil VS Code Extension version 1.0.0 has been released and published to the [Microsoft® VS Code Marketplace](https://marketplace.visualstudio.com/vscode), it is time to consider features and improvements for the next major releases.
 
 ***
 
@@ -17,7 +17,7 @@ While stepping through the debugger, the schema, the XML infoset, and the data v
 
 ## Desired Features of the Input Data Editor
 
-For organizational purposes, the desired features are broken down into 8 functional areas.
+For organizational purposes, the desired features for the Apache Daffodil VS Code Extension are broken down into 8 functional areas.
 
 ### 1. File Type Support (FTS)
 
@@ -169,7 +169,7 @@ It shall be the user who created the TDML file’s responsibility to ensure that
 
 ***
 
-## UI Mockups
+## Apache Daffodil VS Code Extension UI Mockups
 
 ### Initial UI wireframes
 
@@ -189,7 +189,7 @@ It shall be the user who created the TDML file’s responsibility to ensure that
 
 ## Release Plan (Proposed)
 
-The goal is to get these VS Code extension capabilities released, and published to the Marketplace, by 4Q2022.
+The goal is to get these Apache Daffodil VS Code Extension capabilities released, and published to the Marketplace, optimistically by 4Q2022.
 
 The table below should be updated as new releases come out, or the themes/emphasis of a release change.
 
@@ -208,6 +208,7 @@ The release numbering is also subject to change.
 
 1. Support for a properties view component.
 2. Support for transformations of a byte range and checkpoints.
-3. Support for additional encodings.
+3. Support for additional encodings in the data editor.
+4. More to come...
 
 ---
