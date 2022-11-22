@@ -172,7 +172,9 @@ It shall be the user who created the TDML file’s responsibility to ensure that
 ### Initial UI wireframes
 
 ![Schema Editor](https://user-images.githubusercontent.com/2205472/171438468-10790fee-6bbf-4009-be6a-aa38972027d4.png)
+
 ![Live Infoset](https://user-images.githubusercontent.com/2205472/171438488-d822318c-2a4e-4236-830f-42531af804d8.png)
+
 ![Data Editor](https://user-images.githubusercontent.com/2205472/171438502-c63b53f4-0db2-4e8e-b492-15cd151dc2dd.png)
 
 ### Initial Data Editor UI mockup in HTML
