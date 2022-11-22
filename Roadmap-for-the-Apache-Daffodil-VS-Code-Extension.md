@@ -209,6 +209,7 @@ The release numbering is also subject to change.
 1. Support for a properties view component.
 2. Support for transformations of a byte range and checkpoints.
 3. Support for additional encodings in the data editor.
-4. More to come...
+
+More to come...
 
 ---
