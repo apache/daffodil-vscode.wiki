@@ -8,10 +8,8 @@ Now that the Apache Daffodil VS Code Extension version 1.0.0 has been released a
 
 ## Important ideas on the future of the Apache Daffodil VS Code Extension
 
-While v1.0.0 focused on the schema and the XML infoset, the theme of the next version will place additional emphasis on the input data.
-The input data could be any kind of file, so having a robust hex editing capability is important.
-It is also important to have the ability to set breakpoints not only in the schema, but also in the data, and allow for manipulating the data and watch it affect the parse.  In other words, what happens to the parse when the data changes in some way.
-While stepping through the debugger, the schema, the XML infoset, and the data views need to be kept in sync.
+While v1.0.0 of the Apache Daffodil VS Code Extension focused on the schema and the XML infoset, the theme of the next version will place additional emphasis on the input data.  The input data could be any kind of file, so having a robust hex editing capability is important.
+It is also important to have the ability to set breakpoints not only in the schema, but also *in the data*, and allow for manipulating the data and watch it affect the parse.  In other words, what happens to the parse when the data changes in some way.  While stepping through the debugger, the schema, the XML infoset, and the data views need to be kept in sync.
 
 ***
 
