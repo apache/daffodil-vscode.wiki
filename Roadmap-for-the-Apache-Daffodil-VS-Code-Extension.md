@@ -177,11 +177,11 @@ It shall be the user who created the TDML file’s responsibility to ensure that
 
 ### Initial Data Editor UI mockup in HTML
 
-<img width="1465" alt="Initial UI in HTML" src="https://user-images.githubusercontent.com/2205472/203120707-52088630-f1bc-41d4-a26e-23585a14991a.png">
+![Data Editor in HTML](https://user-images.githubusercontent.com/2205472/203120707-52088630-f1bc-41d4-a26e-23585a14991a.png)
 
 ### Initial Data Editor UI mockup in VS Code
 
-<img width="1904" alt="DFDL-hex-mockup" src="https://user-images.githubusercontent.com/2205472/171438710-72b44304-86fb-445d-8fe9-36911f15a7f5.png">
+![Data Editor in VS Code](https://user-images.githubusercontent.com/2205472/171438710-72b44304-86fb-445d-8fe9-36911f15a7f5.png)
 
 ***
 
