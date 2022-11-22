@@ -29,12 +29,6 @@ This guide assumes you have VS Code and a Java Runtime Environment (Java 11 or g
 * [Install VS Code](https://code.visualstudio.com/download)
 * [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
 
-For *development*, there are some additional prerequisites that are required for building the Apache Daffodil VS Code Extension:
-
-* [Install SBT 0.13.8 or higher](https://www.scala-sbt.org/1.x/docs/Setup.html)
-* [Install Node 10 or higher](https://nodejs.org/en/download/)
-* [Install Yarn](https://yarnpkg.com/getting-started/install)
-
 ## Installing the Apache Daffodil VS Code Extension
 
 The Apache Daffodil VS Code Extension is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
