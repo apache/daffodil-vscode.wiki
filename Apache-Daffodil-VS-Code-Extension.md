@@ -131,13 +131,13 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 
 ![hex-view](https://user-images.githubusercontent.com/1545372/130602743-14b9a29e-6c1e-44d9-b1d6-80ccacaca6e3.gif)
 
-## Enable experimental features in the Apache Daffodil VS Code Extension
+# Enable experimental features in the Apache Daffodil VS Code Extension
 
 To enable the Apache Daffodil VS Code Extension experimental features, from the command menu start typing 'daffodil', then select `Daffodil Debug: Enable Experimental Features`, then select `Yes`.
 
 ![](https://user-images.githubusercontent.com/2205472/203111897-241aa221-91f7-41e2-951c-6006a5e82815.gif)
 
-# Data Editor
+## Data Editor
 
 🧪 **Warning:** Experimental.
 
