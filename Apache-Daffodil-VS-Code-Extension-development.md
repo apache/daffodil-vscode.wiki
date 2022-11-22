@@ -2,6 +2,36 @@
 
 # Apache Daffodil VS Code Extension development
 
+## Prerequisites
+
+## Requirements
+
+For *development*, there are some additional prerequisites that are required for building the Apache Daffodil VS Code Extension:
+
+* [Install SBT 0.13.8 or higher](https://www.scala-sbt.org/1.x/docs/Setup.html)
+* [Install Node 10 or higher](https://nodejs.org/en/download/)
+* [Install Yarn](https://yarnpkg.com/getting-started/install)
+
+Open a terminal window in VS Code. Run:
+
+```shell
+npm install typescript
+```
+
+## Suggestions
+
+1. After `TypeScript` is installed, to automatically recompile code when it changes, run:
+
+```shell
+npm run watch
+```
+
+As `watch` runs, fix any problems that arise in the `Problems tab`.
+
+2. Run the Apache Daffodil VS Code Extension in debug mode.
+
+![StartDebugMode](https://user-images.githubusercontent.com/98881959/152995881-982a321a-6926-460f-aa37-e4c3a5fa7dff.gif)
+
 ## Build and run as a developer 
 
 * Clone the project [https://github.com/apache/daffodil-vscode.git](https://github.com/apache/daffodil-vscode.git)
