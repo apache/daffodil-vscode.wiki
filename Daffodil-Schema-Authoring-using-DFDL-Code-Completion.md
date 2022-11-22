@@ -8,7 +8,7 @@ Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), we need 
 
 ![](https://user-images.githubusercontent.com/98881959/152995118-e2da5835-027e-4ff7-90f9-baf36a7e04bb.gif)
 
-## Features
+## Schema Authoring Features
 
 Auto suggest is triggered using control space or typing the beginning characters of an item.
 
@@ -20,7 +20,7 @@ Typing one or more unique characters will further limit the results.
 
 ![](https://user-images.githubusercontent.com/98881959/152995254-1de6d39e-a482-4cb5-b7f3-7444932d056f.gif)
 
-Add the schema block
+Add the schema block.
 
 ![](https://user-images.githubusercontent.com/98881959/152995294-7d70b7c6-186b-41e1-8a48-81ebfc3e04bc.gif)
 
@@ -32,7 +32,7 @@ The `>` or `/` characters are used to close and XML tag. Typing the initial char
 
 ![](https://user-images.githubusercontent.com/98881959/152995446-77a33620-7277-4d9a-8dd7-f88349299ec9.gif)
 
-Creating self define `dfdl:complextypes` and `dfdl:simpleTypes`.
+Creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`.
 
 ![](https://user-images.githubusercontent.com/98881959/152995652-e56bc55d-78ba-46f6-a26c-6d7bd4440e96.gif)
 
@@ -40,7 +40,7 @@ The `tab` key can be used to complete an auto-complete item within an XML tag. A
 
 ![](https://user-images.githubusercontent.com/98881959/152995682-466be4bb-7f3f-4dcc-84bc-09792bc26adc.gif)
 
-Using self defined types.
+Using self-defined types.
 
 ![](https://user-images.githubusercontent.com/98881959/152995737-2f31e4e8-525d-4cb5-a5d7-a0413a087a54.gif)
 
@@ -56,7 +56,7 @@ Using `dfdl:OutputValueCalc`.
 
 ![](https://user-images.githubusercontent.com/98881959/153051326-2b9d03ce-3e3a-420a-abba-408b25a2c3d2.gif)
 
-More examples of using user defined types.
+More examples of using user-defined types.
 
 ![](https://user-images.githubusercontent.com/98881959/153051453-e76250e2-96f6-4f07-8e9a-0a77f9ece5fe.gif)
 
@@ -80,5 +80,3 @@ Currently there are no settings.
 
 The extension uses a clunky method to auto complete curly braces within quotes. Hopefully this can be
 better addressed in the future. The auto complete method blocks auto completion suggestions while typing between the beginning qoute, opening curly brace and the closing curly brace, ending quote.
-
----
