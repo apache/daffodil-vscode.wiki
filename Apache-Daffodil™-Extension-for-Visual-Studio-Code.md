@@ -2,11 +2,11 @@
 
 # Apache Daffodil™ Extension for Visual Studio Code
 
-The Apache Daffodil™ Extension for Visual Studio Code is an extension to the Microsoft® Visual Studio Code (VS Code) editor which enables Data Format Description Language (DFDL) syntax highlighting, code completion, and the interactive debugging of DFDL schema parsing operations using [Apache Daffodil™](https://daffodil.apache.org/).
+The Apache Daffodil™ Extension for Visual Studio Code is an extension to the Microsoft® Visual Studio Code (VS Code) editor which enables Data Format Description Language (DFDL) syntax highlighting, code completion, and the interactive debugging of DFDL Schema parsing operations using [Apache Daffodil™](https://daffodil.apache.org/).
 
-DFDL is a data modeling language used to describe file formats.  The DFDL language is a subset of eXtensible Markup Language (XML) Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL schemas can be challenging, requiring a lot of iterative development, and testing.
+DFDL is a data modeling language used to describe file formats.  The DFDL language is a subset of eXtensible Markup Language (XML) Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL Schemas can be challenging, requiring a lot of iterative development, and testing.
 
-The purpose of Apache Daffodil™ Extension for Visual Studio is to ease the burden on DFDL schema developers, enabling them to develop high quality, DFDL schemas, in less time.  VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.  These attributes align well with the Apache Daffodil™ project and the Apache Daffodil™ Extension for Visual Studio Code.
+The purpose of Apache Daffodil™ Extension for Visual Studio is to ease the burden on DFDL Schema developers, enabling them to develop high quality, DFDL Schemas, in less time.  VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.  These attributes align well with the Apache Daffodil™ project and the Apache Daffodil™ Extension for Visual Studio Code.
 
 ## Bundled tools in the Apache Daffodil™ Extension for Visual Studio Code
 
@@ -16,15 +16,15 @@ DFDL is rich and complex.  Developers using modern code editors expect some degr
 
 ### DFDL Schema Code Completion
 
-The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up schema development by reducing keyboard input, memorization by the developer, and typos.
+The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up DFDL Schema development by reducing keyboard input, memorization by the developer, and typos.
 
 ### Daffodil Data Parse Debugger
 
-The Apache Daffodil VS Code Extension provides a Daffodil parse debugger which enables the developer to carefully control the execution of Daffodil parse operations.  Given a DFDL schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined location, known as a break point, in the schema.  What is particularly helpful is that the developer can watch the parsed output, known as the "infoset", as it’s being created by the parser, and see where the parser is parsing in the data file.  This enables the developer to quickly discover and correct issues, improving DFDL schema development and testing cycles.
+The Apache Daffodil VS Code Extension provides a Daffodil parse debugger which enables the developer to carefully control the execution of Daffodil parse operations.  Given a DFDL Schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined location, known as a break point, in the DFDL Schema.  What is particularly helpful is that the developer can watch the parsed output, known as the "infoset", as it’s being created by the parser, and see where the parser is parsing in the data file.  This enables the developer to quickly discover and correct issues, improving DFDL Schema development and testing cycles.
 
 ### Data Editor
 
-The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor as a new *experimental* feature that is currently under development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed to support virtually any sized file, well beyond the limits of the standard text editor in VS Code, and it can handle non-text data just as well as text data.  It has support for setting Daffodil debugger breakpoints on offset positions *in the data file* in addition to the positions in the DFDL schema.  It handles non-standard byte sizes, non-aligned bytes, and byte ordering where the Least Significant Byte (LSB) can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
+The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor as a new *experimental* feature that is currently under development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed to support virtually any sized file, well beyond the limits of the standard text editor in VS Code, and it can handle non-text data just as well as text data.  It has support for setting Daffodil debugger breakpoints on offset positions *in the data file* in addition to the positions in the DFDL Schema.  It handles non-standard byte sizes, non-aligned bytes, and byte ordering where the Least Significant Byte (LSB) can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
 
 # Prerequisites
 
@@ -50,7 +50,7 @@ The latest `.vsix` (the file extension used for VS Code extensions) file can als
 
 ![](https://user-images.githubusercontent.com/1545372/130599778-03228007-df80-4593-8504-e1bf69943c68.gif)
 
-# Daffodil Schema Authoring using DFDL Code Completion
+# DFDL Schema Authoring using Code Completion
 
 ## Set the editor to "dfdl" mode
 
@@ -126,11 +126,11 @@ The following animation demonstrates another couple of examples of `dfdl:assert`
 
 1. The Apache Daffodil™ Extension for Visual Studio Code uses a clunky method to auto complete curly braces within quotes. It is anticipated that this will be better addressed in the future. The auto complete method blocks suggestions while typing between the beginning quote, opening curly brace and the closing curly brace, ending quote.
 
-# Debugging a DFDL schema using the Apache Daffodil™ Extension for Visual Studio Code's bundled Daffodil Data Parse Debugger
+# Debugging a DFDL Schema using the Apache Daffodil™ Extension for Visual Studio Code's bundled Daffodil Data Parse Debugger
 
 ## Debug configuration
 
-Debugging a schema needs both the schema to use and a data file to parse. Instead of having to select the schema and the data file each time from a file picker, a "launch configuration" can be created, which is a JSON description of the debugging session.
+Debugging a DFDL Schema needs both the DFDL Schema to use and a data file to parse. Instead of having to select the DFDL Schema and the data file each time from a file picker, a "launch configuration" can be created, which is a JSON description of the debugging session.
 
 ![]( https://user-images.githubusercontent.com/1545372/130598508-ed4ac8df-ec93-4f45-8ef8-d2668234aff6.gif)
 
@@ -158,7 +158,7 @@ Once the `launch.json` file has been created it will look something like this
 }
 ```
 
-This default configuration will prompt the user to select the DFDL schema and data files.  If desired, the "program" and "data" elements can be mapped specifically to the user's files to avoid being prompted each time.
+This default configuration will prompt the user to select the DFDL Schema and data files.  If desired, the "program" and "data" elements can be mapped specifically to the user's files to avoid being prompted each time.
 
 📝 Note: Use `${workspaceFolder}` for files in the VS Code workspace and use absolute paths for files outside of the workspace.
 
@@ -186,22 +186,22 @@ Using the launch profile above a `DFDL parse: My Data` menu item at the top of t
 
 In the Terminal, log output from the DFDL debugger backend service will display.  If something is not working as expected, check the output in this Terminal window for hints.
 
-The schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. Control the debugger using the available VS Code debugger controls such as `setting breakpoints`, `removing breakpoints`, `continue`, `step over`, `step into`, and `step out`.
+The DFDL Schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. Control the debugger using the available VS Code debugger controls such as `setting breakpoints`, `removing breakpoints`, `continue`, `step over`, `step into`, and `step out`.
 
 ## Other options for launching a DFDL Parse debugging session
 
 * **Option 1:**
-  * Open the schema file to debug
+  * Open the DFDL Schema file to debug
   * From inside the file open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
   * Once the command Palette is opened start typing `Daffodil Debug:`
-    * Option 1 = `Daffodil Debug: Debug File` - This will allow for the user to fully step through the schema (WIP).  Once fully completed, it will produce an infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
-    * Option 2 = `Daffodil Debug: Run File` - This will just run the schema through producing the infoset to a file named `SCHEMA-infoset.xml`.
+    * Option 1 = `Daffodil Debug: Debug File` - This will allow for the user to fully step through the DFDL Schema.  Once fully completed, it will produce an infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
+    * Option 2 = `Daffodil Debug: Run File` - This will run the DFDL Schema, producing the infoset to a file named `SCHEMA-infoset.xml`.
 
 * **Option 2:**
   * Open the schema file to debug
   * Click the play button in the top right, two options will be provided:
     * Option 1 = `Debug File` - This will allow for the user to fully step through the schema (WIP).  Once fully completed, it will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
-    * Option 2 = `Run File` - This will just run the schema through producing the infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
+    * Option 2 = `Run File` - This will run the DFDL Schema, producing the infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
 
 ## Custom DFDL Debugger views
 
