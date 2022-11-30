@@ -41,8 +41,8 @@ The Apache Daffodil™ Extension for Visual Studio Code is available in the [Vis
 
 The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the Apache Daffodil™ Extension for Visual Studio Code [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
 
-  * using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file; or
-  * on the command-line via `code --install-extension <path-to-downloaded-vsix-file>`.
+  * on the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
+  * using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file, as seen in the animation below.
 
 ![](https://user-images.githubusercontent.com/1545372/130599778-03228007-df80-4593-8504-e1bf69943c68.gif)
 
