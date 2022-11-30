@@ -170,7 +170,7 @@ It shall be the user who created the TDML file’s responsibility to ensure that
 
 ## Apache Daffodil VS Code Extension UI Mockups
 
-### Initial UI wireframes
+### Initial UI Wireframes
 
 ![Schema Editor](https://user-images.githubusercontent.com/2205472/171438468-10790fee-6bbf-4009-be6a-aa38972027d4.png)
 
