@@ -31,7 +31,13 @@ This guide assumes you have VS Code and a Java Runtime Environment (Java 11 or g
 
 # Installing the Apache Daffodil™ Extension for Visual Studio Code
 
+The Apache Daffodil™ Extension for Visual Studio Code can be installed using one of 2 methods.
+
+## Option 1: Install the Apache Daffodil™ Extension for Visual Studio Code from the Visual Studio Code Extension Marketplace
+
 The Apache Daffodil™ Extension for Visual Studio Code is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
+
+## Option 2: Install the latest .vsix file from the Apache Daffodil™ Extension for Visual Studio Code release page
 
 The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the Apache Daffodil™ Extension for Visual Studio Code [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
 
