@@ -1,6 +1,6 @@
-![](https://daffodil.apache.org/assets/themes/apache/img/apache-daffodil-logo.png)
+![](https://user-images.githubusercontent.com/2205472/204811782-b41dfc94-28c3-4b50-ae3b-a506452b5dce.svg)
 
-# Apache Daffodil VS Code Extension
+# Apache Daffodil™ VS Code Extension
 
 This is a Visual Studio Code (VS Code) extension which enables the interactive debugging of Data Format Description Language (DFDL) schema parsing using [Apache Daffodil](https://daffodil.apache.org/).  DFDL, also known as Daffodil, is a data modeling language used to describe file formats.  The DFDL modeling language is a subset of XML Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL schemas can be a huge challenge, requiring a lot of iterative development, and testing.  The purpose of these tools are to ease the burden on DFDL schema developers, enabling them to develop high quality, high resolution DFDL schemas, in less time.  Developing the tools for VS Code seems the natural choice as VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.
 
