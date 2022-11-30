@@ -1,21 +1,22 @@
 ![](https://user-images.githubusercontent.com/2205472/204811782-b41dfc94-28c3-4b50-ae3b-a506452b5dce.svg)
 
-# Roadmap for the Apache Daffodil VS Code extension
+# Roadmap for the Apache Daffodil™ Extension for Visual Studio Code
 
-Now that the Apache Daffodil VS Code Extension version 1.0.0 has been released and published to the [Microsoft® VS Code Marketplace](https://marketplace.visualstudio.com/vscode), it is time to consider features and improvements for the next major releases.
+Now that the Apache Daffodil™ Extension for Visual Studio Code version 1.0.0 has been released and published to the [Microsoft® VS Code Marketplace](https://marketplace.visualstudio.com/vscode), it is time to consider features and improvements for the next major releases.
 
 ***
 
-## Important ideas on the future of the Apache Daffodil VS Code Extension
+## Important ideas on the future of the Apache Daffodil™ Extension for Visual Studio Code
 
-While v1.0.0 of the Apache Daffodil VS Code Extension focused on the schema and the XML infoset, the theme of the next version will place additional emphasis on the input data.  The input data could be any kind of file, so having a robust hex editing capability is important.
-It is also important to have the ability to set breakpoints not only in the schema, but also *in the data*, and allow for manipulating the data and watch it affect the parse.  In other words, what happens to the parse when the data changes in some way.  While stepping through the debugger, the schema, the XML infoset, and the data views need to be kept in sync.
+While version 1.0.0 of the Apache Daffodil™ Extension for Visual Studio Code focused on the schema and the infoset, the theme of the next version will place additional emphasis on the input data.  The input data could be any kind of file, with different byte sizes, byte ordering, and alignments, so having robust hex editing capabilities is important.
+
+It is also important to have the ability to set breakpoints not only in the schema, but also *in the data*, and allow for manipulating the data and watch it affect the parse outcome.  In other words, what happens to the parse when the data changes in some way.  While stepping through the debugger, the schema, the infoset, and the data views need to be kept in sync.
 
 ***
 
 ## Desired Features of the Input Data Editor
 
-For organizational purposes, the desired features for the Apache Daffodil VS Code Extension are broken down into 8 functional areas.
+For organizational purposes, the desired features for the Apache Daffodil™ Extension for Visual Studio Code are broken down into 8 functional areas.
 
 ### 1. File Type Support (FTS)
 
