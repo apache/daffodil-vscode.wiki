@@ -50,7 +50,7 @@ The latest `.vsix` (the file extension used for VS Code extensions) file can als
 
 ## Set the editor to "dfdl" mode
 
-Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), we need to inform the editor specifically that DFDL mode is desired over the more general XML mode, the animation below shows how to set the desired mode for DFDL.
+Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), we need to inform the editor specifically that DFDL mode is desired over the more general XML mode, the animation below demonstrates how to set the desired mode for DFDL.
 
 ![](https://user-images.githubusercontent.com/98881959/152995118-e2da5835-027e-4ff7-90f9-baf36a7e04bb.gif)
 
@@ -86,35 +86,35 @@ The `tab` key can be used to complete an auto-complete item within an XML tag. A
 
 ![](https://user-images.githubusercontent.com/98881959/152995682-466be4bb-7f3f-4dcc-84bc-09792bc26adc.gif)
 
-The animation below shows how code completion can be used to efficiently help create self-defined types.
+The animation below demonstrates how code completion can be used to efficiently help create self-defined types.
 
 ![](https://user-images.githubusercontent.com/98881959/152995737-2f31e4e8-525d-4cb5-a5d7-a0413a087a54.gif)
 
-The animation below shows how code completion can be use to efficiently create `xs:choice`s and `dfdl:discriminator`s.
+The animation below demonstrates how code completion can be use to efficiently create `xs:choice`s and `dfdl:discriminator`s.
 
 ![](https://user-images.githubusercontent.com/98881959/152995769-b6afda2b-dd77-4f7a-ad18-b3e1f28087f6.gif)
 
-The animation below shows how code completion can help authors use hidden references and `dfdl:inputValueCalc`.
+The animation below demonstrates how code completion can help authors use hidden references and `dfdl:inputValueCalc`.
 
 ![](https://user-images.githubusercontent.com/98881959/153010643-9d1c8361-b55d-45e4-a7a4-907ec876de76.gif)
 
-The animation below shows how code completion can help with creating elements using `dfdl:outputValueCalc`.
+The animation below demonstrates how code completion can help with creating elements using `dfdl:outputValueCalc`.
 
 ![](https://user-images.githubusercontent.com/98881959/153051326-2b9d03ce-3e3a-420a-abba-408b25a2c3d2.gif)
 
-The animation below shows examples of code completion assisting in the creation of more user-defined types.
+The animation below demonstrates examples of code completion assisting in the creation of more user-defined types.
 
 ![](https://user-images.githubusercontent.com/98881959/153051453-e76250e2-96f6-4f07-8e9a-0a77f9ece5fe.gif)
 
-XPath expressions can be code completed.  The animation below shows how the Path expressions are completed when calculating `dfdl:Length` values.
+XPath expressions can be code completed.  The animation below demonstrates how the Path expressions are completed when calculating `dfdl:Length` values.
 
 ![](https://user-images.githubusercontent.com/98881959/153051544-78372145-98aa-4b56-84f4-8b3a3bca4d9f.gif)
 
-The animation below shows how code completion can be used to help create `dfdl:assert` blocks.
+The animation below demonstrates how code completion can be used to help create `dfdl:assert` blocks.
 
 ![](https://user-images.githubusercontent.com/98881959/153051732-fb948f86-3485-4606-9e92-8325f1d5052d.gif)
 
-The animation below shows another couple of examples of `dfdl:assert` block creation using code completion.
+The animation below demonstrates another couple of examples of `dfdl:assert` block creation using code completion.
 
 ![](https://user-images.githubusercontent.com/98881959/153051821-abc47704-878f-4c01-8a29-c0d3911940d0.gif)
 
