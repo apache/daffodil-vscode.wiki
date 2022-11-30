@@ -4,19 +4,19 @@
 
 The Apache Daffodil™ Extension for Visual Studio Code is an extension to the Microsoft® Visual Studio Code (VS Code) editor which enables Data Format Description Language (DFDL) syntax highlighting, code completion, and the interactive debugging of DFDL schema parsing operations using [Apache Daffodil™](https://daffodil.apache.org/).
 
-DFDL is a data modeling language used to describe file formats.  The DFDL language is a subset of XML Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL schemas can be challenging, requiring a lot of iterative development, and testing.
+DFDL is a data modeling language used to describe file formats.  The DFDL language is a subset of eXtensible Markup Language (XML) Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL schemas can be challenging, requiring a lot of iterative development, and testing.
 
 The purpose of Apache Daffodil™ Extension for Visual Studio is to ease the burden on DFDL schema developers, enabling them to develop high quality, DFDL schemas, in less time.  VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.  These attributes align well with the Apache Daffodil™ project and the Apache Daffodil™ Extension for Visual Studio Code.
 
-## Tools bundled in the Apache Daffodil™ Extension for Visual Studio Code
+## Bundled tools in the Apache Daffodil™ Extension for Visual Studio Code
 
 ### DFDL Syntax Highlighting
 
-The DFDL language is rich and complex.  Developers using modern code editors expect some degree of built-in language support for the language they are developing in, and DFDL should be no different.  The Apache Daffodil™ Extension for Visual Studio Code provides syntax highlighting to improve the readability and context of the text in addition to feedback to the developer indicating the structure and code appear syntactically correct.
+DFDL is rich and complex.  Developers using modern code editors expect some degree of built-in language support for the language in which they are developing, and DFDL should be no different.  The Apache Daffodil™ Extension for Visual Studio Code provides syntax highlighting to improve the readability and context of the text.  In addition, the syntax highlighting provides feedback to the developer indicating the structure and code appear syntactically correct.
 
 ### DFDL Schema Code Completion
 
-The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up schema development by reducing keyboard input, reduce memorization by the developer, and reduce typos.
+The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up schema development by reducing keyboard input, memorization by the developer, and typos.
 
 ### Daffodil Data Parse Debugger
 
@@ -24,11 +24,11 @@ The Apache Daffodil VS Code Extension provides a Daffodil parse debugger which e
 
 ### Data Editor
 
-The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor as a new *experimental* feature that is currently under development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed to support virtually any sized file, well beyond the limits of VS Code’s standard text editor, and it can handle non-text data just as well as text data.  It has support for setting Daffodil debugger breakpoints on offset positions *in the data file* in addition to the positions in the DFDL schema.  It handles non-standard byte sizes, non-aligned bytes, and byte ordering where the Least Significant Byte (LSB) can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
+The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor as a new *experimental* feature that is currently under development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed to support virtually any sized file, well beyond the limits of the standard text editor in VS Code, and it can handle non-text data just as well as text data.  It has support for setting Daffodil debugger breakpoints on offset positions *in the data file* in addition to the positions in the DFDL schema.  It handles non-standard byte sizes, non-aligned bytes, and byte ordering where the Least Significant Byte (LSB) can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
 
 # Prerequisites
 
-This guide assumes you have VS Code and a Java Runtime Environment (Java 11 or greater) installed.
+This guide assumes VS Code and a Java Runtime Environment (Java 11 or greater) are installed.
 
 * [Install VS Code](https://code.visualstudio.com/download)
 * [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
@@ -45,8 +45,8 @@ The Apache Daffodil™ Extension for Visual Studio Code is available in the [Vis
 
 The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the Apache Daffodil™ Extension for Visual Studio Code [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
 
-  * using the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
-  * using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file, as demonstrated in the animation below.
+  * Using the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
+  * Using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file, as demonstrated in the following animation.
 
 ![](https://user-images.githubusercontent.com/1545372/130599778-03228007-df80-4593-8504-e1bf69943c68.gif)
 
@@ -54,77 +54,77 @@ The latest `.vsix` (the file extension used for VS Code extensions) file can als
 
 ## Set the editor to "dfdl" mode
 
-Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), we need to inform the editor specifically that DFDL mode is desired over the more general XML mode, the animation below demonstrates how to set the desired mode for DFDL.
+Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), the editor needs to be informed specifically that DFDL mode is desired over the more general XML mode, the following animation demonstrates how to set the desired mode for DFDL.
 
 ![](https://user-images.githubusercontent.com/98881959/152995118-e2da5835-027e-4ff7-90f9-baf36a7e04bb.gif)
 
 ## DFDL Schema Authoring Features
 
-Auto suggest is triggered using control space or typing the beginning characters of an item, as demonstrated in the animation below.
+Auto suggest is triggered using control space or typing the beginning characters of an item, as demonstrated in the following animation.
 
 ![](https://user-images.githubusercontent.com/98881959/152995218-65d5b5b6-b610-495d-af31-69dd81be58c1.gif)
 
-📝 **NOTE:** Intellisense is *context aware*, so there is no need to begin a block with `<`, just start typing the tag name and code completion will automatically handle it for you.
+📝 **NOTE:** Intellisense is *context aware*, so there is no need to begin a block with `<`, just start typing the tag name and code completion will automatically handle it as appropriate.
 
-Typing one or more unique characters will further limit the results, as demonstrated in the animation below.
+Typing one or more unique characters will further limit the results, as demonstrated in the following animation.
 
 ![](https://user-images.githubusercontent.com/98881959/152995254-1de6d39e-a482-4cb5-b7f3-7444932d056f.gif)
 
-Code completion can be used to add the schema block, with just a couple of keystrokes, as demonstrated in the animation below.
+Code completion can be used to add the schema block, with just a couple of keystrokes, as demonstrated in the following animation.
 
 ![](https://user-images.githubusercontent.com/98881959/152995294-7d70b7c6-186b-41e1-8a48-81ebfc3e04bc.gif)
 
-Code completion can make short work out of completing a DFDL Format Block, offering context-sensitive suggestions for the format attribute values, as demonstrated in the animation below.
+Code completion can make short work out of completing a DFDL Format Block, offering context-sensitive suggestions for the format attribute values, as demonstrated in the following animation.
 
 ![](https://user-images.githubusercontent.com/98881959/152995321-ef0b2d45-32e6-4e3a-b5aa-859aa937cc3a.gif)
 
-The `>` or `/` characters are used to close XML tags. Typing the initial tag characters and one or more unique characters will further limit the results. Use `tab` to select an item from the drop down and to exit double quotes, as demonstrated in the animation below.
+The `>` or `/` characters are used to close XML tags.  Use `tab` to select an item from the drop down and to exit double quotes, as demonstrated in the following animation.
 
 ![](https://user-images.githubusercontent.com/98881959/152995446-77a33620-7277-4d9a-8dd7-f88349299ec9.gif)
 
-Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`, as demonstrated in the animation below.
+Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`, as demonstrated in the following animation.
 
 ![](https://user-images.githubusercontent.com/98881959/152995652-e56bc55d-78ba-46f6-a26c-6d7bd4440e96.gif)
 
-The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions, as demonstrated in the animation below.
+The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions, as demonstrated in the following animation.
 
 ![](https://user-images.githubusercontent.com/98881959/152995682-466be4bb-7f3f-4dcc-84bc-09792bc26adc.gif)
 
-The animation below demonstrates how code completion can be used to efficiently help create self-defined types.
+The following animation demonstrates how code completion can be used to efficiently help create self-defined types.
 
 ![](https://user-images.githubusercontent.com/98881959/152995737-2f31e4e8-525d-4cb5-a5d7-a0413a087a54.gif)
 
-The animation below demonstrates how code completion can be use to efficiently create `xs:choice`s and `dfdl:discriminator`s.
+The following animation demonstrates how code completion can be use to efficiently create `xs:choice`s and `dfdl:discriminator`s.
 
 ![](https://user-images.githubusercontent.com/98881959/152995769-b6afda2b-dd77-4f7a-ad18-b3e1f28087f6.gif)
 
-The animation below demonstrates how code completion can help authors use hidden references and `dfdl:inputValueCalc`.
+The following animation demonstrates how code completion can help authors use hidden references and `dfdl:inputValueCalc`.
 
 ![](https://user-images.githubusercontent.com/98881959/153010643-9d1c8361-b55d-45e4-a7a4-907ec876de76.gif)
 
-The animation below demonstrates how code completion can help with creating elements using `dfdl:outputValueCalc`.
+The following animation demonstrates how code completion can help with creating elements using `dfdl:outputValueCalc`.
 
 ![](https://user-images.githubusercontent.com/98881959/153051326-2b9d03ce-3e3a-420a-abba-408b25a2c3d2.gif)
 
-The animation below demonstrates examples of code completion assisting in the creation of more user-defined types.
+The following animation demonstrates examples of code completion assisting in the creation of more user-defined types.
 
 ![](https://user-images.githubusercontent.com/98881959/153051453-e76250e2-96f6-4f07-8e9a-0a77f9ece5fe.gif)
 
-XPath expressions can be code completed.  The animation below demonstrates how the Path expressions are completed when calculating `dfdl:Length` values.
+XPath expressions can be code completed.  The following animation demonstrates how the Path expressions are completed when calculating `dfdl:Length` values.
 
 ![](https://user-images.githubusercontent.com/98881959/153051544-78372145-98aa-4b56-84f4-8b3a3bca4d9f.gif)
 
-The animation below demonstrates how code completion can be used to help create `dfdl:assert` blocks.
+The following animation demonstrates how code completion can be used to help create `dfdl:assert` blocks.
 
 ![](https://user-images.githubusercontent.com/98881959/153051732-fb948f86-3485-4606-9e92-8325f1d5052d.gif)
 
-The animation below demonstrates another couple of examples of `dfdl:assert` block creation using code completion.
+The following animation demonstrates another couple of examples of `dfdl:assert` block creation using code completion.
 
 ![](https://user-images.githubusercontent.com/98881959/153051821-abc47704-878f-4c01-8a29-c0d3911940d0.gif)
 
 ## Known Issues With Code Completion
 
-1. The Apache Daffodil™ Extension for Visual Studio Code uses a clunky method to auto complete curly braces within quotes. Hopefully this can be better addressed in the future. The auto complete method blocks suggestions while typing between the beginning quote, opening curly brace and the closing curly brace, ending quote.
+1. The Apache Daffodil™ Extension for Visual Studio Code uses a clunky method to auto complete curly braces within quotes. It is anticipated that this will be better addressed in the future. The auto complete method blocks suggestions while typing between the beginning quote, opening curly brace and the closing curly brace, ending quote.
 
 # Debugging a DFDL schema using the Apache Daffodil™ Extension for Visual Studio Code's bundled Daffodil Data Parse Debugger
 
@@ -136,7 +136,7 @@ Debugging a schema needs both the schema to use and a data file to parse. Instea
 
 To create the launch profile:
 
-1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. You may have existing `configurations`, or it may be empty.
+1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. There may be existing `configurations`, or it may be empty.
 
 2. Press `Add Configuration...` and select the `Daffodil Debug - Launch` option.
 
@@ -158,7 +158,7 @@ Once the `launch.json` file has been created it will look something like this
 }
 ```
 
-This default configuration will prompt you to select the DFDL schema and data files.  If desired, the "program" and "data" elements can be mapped specifically to your files to avoid being prompted each time.
+This default configuration will prompt the user to select the DFDL schema and data files.  If desired, the "program" and "data" elements can be mapped specifically to the user's files to avoid being prompted each time.
 
 📝 Note: Use `${workspaceFolder}` for files in the VS Code workspace and use absolute paths for files outside of the workspace.
 
@@ -180,28 +180,28 @@ This default configuration will prompt you to select the DFDL schema and data fi
 
 ## Launch a DFDL Parse debugging session
 
-Using the launch profile above you'll see a `DFDL parse: My Data` menu item at the top of the `Run and Debug` pane (Command-Shift-D). Then press the `play` button to start the debugging session.
+Using the launch profile above a `DFDL parse: My Data` menu item at the top of the `Run and Debug` pane (Command-Shift-D) will display. Then press the `play` button to start the debugging session.
 
 ![](https://user-images.githubusercontent.com/1545372/130599643-cb4b7aba-7dda-46de-8166-762c79336d58.gif)
 
-In the Terminal you'll see log output from the DFDL debugger backend service.  If something isn't working as expected, check the output in this Terminal window for hints.
+In the Terminal, log output from the DFDL debugger backend service will display.  If something is not working as expected, check the output in this Terminal window for hints.
 
 The schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. Control the debugger using the available VS Code debugger controls such as `setting breakpoints`, `removing breakpoints`, `continue`, `step over`, `step into`, and `step out`.
 
 ## Other options for launching a DFDL Parse debugging session
 
 * **Option 1:**
-  * Open up the schema file you wish to debug
+  * Open the schema file to debug
   * From inside the file open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
   * Once the command Palette is opened start typing `Daffodil Debug:`
-    * Option 1 = `Daffodil Debug: Debug File` - This will allow for the user to fully step through the schema (WIP), once fully completed will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
+    * Option 1 = `Daffodil Debug: Debug File` - This will allow for the user to fully step through the schema (WIP).  Once fully completed, it will produce an infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
     * Option 2 = `Daffodil Debug: Run File` - This will just run the schema through producing the infoset to a file named `SCHEMA-infoset.xml`.
 
 * **Option 2:**
-  * Open up the schema file you wish to debug
-  * Click the play button in the top right, you will get two options:
-    * Option 1 = `Debug File` - This will allow for the user to fully step through the schema (WIP), once fully completed will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
-    * Option 2 = `Run File` - This will just run the schema through producing the infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
+  * Open the schema file to debug
+  * Click the play button in the top right, two options will be provided:
+    * Option 1 = `Debug File` - This will allow for the user to fully step through the schema (WIP).  Once fully completed, it will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
+    * Option 2 = `Run File` - This will just run the schema through producing the infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
 
 ## Custom DFDL Debugger views
 
@@ -239,7 +239,7 @@ As of v1.2.0, this experimental feature is far from functional, but will be impr
 
 # Common errors and solutions
 
-1. Wrong JDK.  Be sure you're running Java 11.
+1. Wrong Java Development Kit (JDK).  Be sure Java 11+ is running.
 
 On MacOS, using Homebrew:
 
@@ -248,16 +248,16 @@ On MacOS, using Homebrew:
 brew install java11
 ```
 
-Add change `JAVA_HOME` in your ~/.zshrc or equivalant:
+Add change `JAVA_HOME` in the ~/.zshrc file (or equivalent):
 
 ```shell
 # Java 11
 export JAVA_HOME=/usr/local/Cellar/openjdk@11/11.0.12
 ```
 
-Be sure `code` is in your `PATH` by following the instructions [here](https://code.visualstudio.com/docs/setup/mac).
+Be sure `code` is in the `PATH` by following the instructions [here](https://code.visualstudio.com/docs/setup/mac).
 
-With `JAVA_HOME` set to the Java 11 install, run `code` in your shell terminal.
+With `JAVA_HOME` set to the Java 11 install, run `code` in the terminal.
 
 # Reporting problems and requesting new features
 
@@ -265,7 +265,7 @@ If problems are encountered or new features are desired, create tickets [here](h
 
 # Getting help
 
-If you need additional help or guidance on using Daffodil and its tooling, please engage with our community on our [mailing lists](https://daffodil.apache.org/community/) and/or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
+If additional help or guidance on using Daffodil and its tooling is needed, please engage with the community on [mailing lists](https://daffodil.apache.org/community/) and/or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
 
 # Additional resources
 
