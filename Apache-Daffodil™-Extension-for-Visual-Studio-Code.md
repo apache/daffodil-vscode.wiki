@@ -2,7 +2,11 @@
 
 # Apache Daffodil™ Extension for Visual Studio Code
 
-The Apache Daffodil™ Extension for Visual Studio Code is an extension to the Microsoft® Visual Studio Code (VS Code) editor which enables the interactive debugging of Data Format Description Language (DFDL) schema parsing using [Apache Daffodil™](https://daffodil.apache.org/).  DFDL is a data modeling language used to describe file formats.  The DFDL language is a subset of XML Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL schemas can be challenging, requiring a lot of iterative development, and testing.  The purpose of Apache Daffodil™ Extension for Visual Studio is to ease the burden on DFDL schema developers, enabling them to develop high quality, DFDL schemas, in less time.  VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.  These attributes align well with the Apache Daffodil™ project and the Apache Daffodil™ Extension for Visual Studio Code.
+The Apache Daffodil™ Extension for Visual Studio Code is an extension to the Microsoft® Visual Studio Code (VS Code) editor which enables Data Format Description Language (DFDL) syntax highlighting, code completion, and the interactive debugging of DFDL schema parsing operations using [Apache Daffodil™](https://daffodil.apache.org/).
+
+DFDL is a data modeling language used to describe file formats.  The DFDL language is a subset of XML Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL schemas can be challenging, requiring a lot of iterative development, and testing.
+
+The purpose of Apache Daffodil™ Extension for Visual Studio is to ease the burden on DFDL schema developers, enabling them to develop high quality, DFDL schemas, in less time.  VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.  These attributes align well with the Apache Daffodil™ project and the Apache Daffodil™ Extension for Visual Studio Code.
 
 ## Tools bundled in the Apache Daffodil™ Extension for Visual Studio Code
 
