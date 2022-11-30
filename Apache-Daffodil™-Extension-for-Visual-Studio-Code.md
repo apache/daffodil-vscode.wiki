@@ -42,7 +42,7 @@ The Apache Daffodil™ Extension for Visual Studio Code is available in the [Vis
 The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the Apache Daffodil™ Extension for Visual Studio Code [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
 
   * using the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
-  * using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file, as seen in the animation below.
+  * using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file, as demonstrated in the animation below.
 
 ![](https://user-images.githubusercontent.com/1545372/130599778-03228007-df80-4593-8504-e1bf69943c68.gif)
 
@@ -56,33 +56,33 @@ Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), we need 
 
 ## DFDL Schema Authoring Features
 
-Auto suggest is triggered using control space or typing the beginning characters of an item, as seen in the animation below.
+Auto suggest is triggered using control space or typing the beginning characters of an item, as demonstrated in the animation below.
 
 ![](https://user-images.githubusercontent.com/98881959/152995218-65d5b5b6-b610-495d-af31-69dd81be58c1.gif)
 
 📝 **NOTE:** Intellisense is *context aware*, so there is no need to begin a block with `<`, just start typing the tag name and code completion will automatically handle it for you.
 
-Typing one or more unique characters will further limit the results, as seen in the animation below.
+Typing one or more unique characters will further limit the results, as demonstrated in the animation below.
 
 ![](https://user-images.githubusercontent.com/98881959/152995254-1de6d39e-a482-4cb5-b7f3-7444932d056f.gif)
 
-Code completion can be used to add the schema block, with just a couple of keystrokes, as seen in the animation below.
+Code completion can be used to add the schema block, with just a couple of keystrokes, as demonstrated in the animation below.
 
 ![](https://user-images.githubusercontent.com/98881959/152995294-7d70b7c6-186b-41e1-8a48-81ebfc3e04bc.gif)
 
-Code completion can make short work out of completing a DFDL Format Block, offering context-sensitive suggestions for the format attribute values, as seen in the animation below.
+Code completion can make short work out of completing a DFDL Format Block, offering context-sensitive suggestions for the format attribute values, as demonstrated in the animation below.
 
 ![](https://user-images.githubusercontent.com/98881959/152995321-ef0b2d45-32e6-4e3a-b5aa-859aa937cc3a.gif)
 
-The `>` or `/` characters are used to close XML tags. Typing the initial tag characters and one or more unique characters will further limit the results. Use `tab` to select an item from the drop down and to exit double quotes, as seen in the animation below.
+The `>` or `/` characters are used to close XML tags. Typing the initial tag characters and one or more unique characters will further limit the results. Use `tab` to select an item from the drop down and to exit double quotes, as demonstrated in the animation below.
 
 ![](https://user-images.githubusercontent.com/98881959/152995446-77a33620-7277-4d9a-8dd7-f88349299ec9.gif)
 
-Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`, as seen in the animation below.
+Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`, as demonstrated in the animation below.
 
 ![](https://user-images.githubusercontent.com/98881959/152995652-e56bc55d-78ba-46f6-a26c-6d7bd4440e96.gif)
 
-The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions, as seen in the animation below.
+The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions, as demonstrated in the animation below.
 
 ![](https://user-images.githubusercontent.com/98881959/152995682-466be4bb-7f3f-4dcc-84bc-09792bc26adc.gif)
 
