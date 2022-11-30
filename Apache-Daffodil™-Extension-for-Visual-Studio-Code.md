@@ -1,18 +1,18 @@
 ![](https://user-images.githubusercontent.com/2205472/204811782-b41dfc94-28c3-4b50-ae3b-a506452b5dce.svg)
 
-# Apache Daffodil™ VS Code Extension
+# Apache Daffodil™ Extension for Visual Studio Code
 
-This is a Visual Studio Code (VS Code) extension which enables the interactive debugging of Data Format Description Language (DFDL) schema parsing using [Apache Daffodil](https://daffodil.apache.org/).  DFDL, also known as Daffodil, is a data modeling language used to describe file formats.  The DFDL modeling language is a subset of XML Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL schemas can be a huge challenge, requiring a lot of iterative development, and testing.  The purpose of these tools are to ease the burden on DFDL schema developers, enabling them to develop high quality, high resolution DFDL schemas, in less time.  Developing the tools for VS Code seems the natural choice as VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.
+The Apache Daffodil™ Extension for Visual Studio Code is a Visual Studio Code (VS Code) extension which enables the interactive debugging of Data Format Description Language (DFDL) schema parsing using [Apache Daffodil™](https://daffodil.apache.org/).  DFDL, also known as Daffodil, is a data modeling language used to describe file formats.  The DFDL modeling language is a subset of XML Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL schemas can be a huge challenge, requiring a lot of iterative development, and testing.  The purpose of these tools are to ease the burden on DFDL schema developers, enabling them to develop high quality, high resolution DFDL schemas, in less time.  Developing the tools for VS Code seems the natural choice as VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.
 
-## Current tools bundled in the Apache Daffodil VS Code Extension
+## Current tools bundled in the Apache Daffodil™ Extension for Visual Studio Code
 
 ### Daffodil Syntax Highlighting
 
-The DFDL modeling language is rich and complex.  Developers using modern IDEs expect some degree of built-in language support for the language they are developing in, and DFDL should be no different.  The Apache Daffodil VS Code Extension provides syntax highlighting to improve the readability and context of the text in addition to feedback to the developer indicating at least the structure and code appear syntactically correct.
+The DFDL modeling language is rich and complex.  Developers using modern IDEs expect some degree of built-in language support for the language they are developing in, and DFDL should be no different.  The Apache Daffodil™ Extension for Visual Studio Code provides syntax highlighting to improve the readability and context of the text in addition to feedback to the developer indicating at least the structure and code appear syntactically correct.
 
 ### Daffodil Schema Code Completion
 
-The Apache Daffodil VS Code Extension provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up schema development by reducing keyboard input, reduce memorization by the developer, and reduce typos.
+The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up schema development by reducing keyboard input, reduce memorization by the developer, and reduce typos.
 
 ### Daffodil Data Parse Debugger
 
@@ -20,7 +20,7 @@ The Apache Daffodil VS Code Extension provides a Daffodil parse debugger which e
 
 ### Daffodil Data Editor
 
-The Apache Daffodil VS Code Extension provides an integrated data editor as a new experimental feature that is currently under heavy development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed from scratch to handle virtually any sized file, well beyond the limits of VS Code’s standard text editor, and of course it can handle non-text data just as well as text data.  It will have support for setting Daffodil debugger breakpoints on offsets *in the data file* in addition to the line positions in the DFDL schema.  It will handle non-standard byte sizes, non-aligned bytes, and the Least Significant Byte (LSB) can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool can evolve quickly to address the specific needs of the Daffodil community.
+The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor as a new experimental feature that is currently under heavy development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed from scratch to handle virtually any sized file, well beyond the limits of VS Code’s standard text editor, and of course it can handle non-text data just as well as text data.  It will have support for setting Daffodil debugger breakpoints on offsets *in the data file* in addition to the line positions in the DFDL schema.  It will handle non-standard byte sizes, non-aligned bytes, and the Least Significant Byte (LSB) can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool can evolve quickly to address the specific needs of the Daffodil community.
 
 # Prerequisites
 
@@ -29,9 +29,9 @@ This guide assumes you have VS Code and a Java Runtime Environment (Java 11 or g
 * [Install VS Code](https://code.visualstudio.com/download)
 * [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
 
-# Installing the Apache Daffodil VS Code Extension
+# Installing the Apache Daffodil™ Extension for Visual Studio Code
 
-The Apache Daffodil VS Code Extension is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
+The Apache Daffodil™ Extension for Visual Studio Code is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
 
 The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
 
@@ -114,10 +114,9 @@ Other miscellaneous examples.
 
 ## Known Issues
 
-The extension uses a clunky method to auto complete curly braces within quotes. Hopefully this can be
-better addressed in the future. The auto complete method blocks auto completion suggestions while typing between the beginning qoute, opening curly brace and the closing curly brace, ending quote.
+The Apache Daffodil™ Extension for Visual Studio Code uses a clunky method to auto complete curly braces within quotes. Hopefully this can be better addressed in the future. The auto complete method blocks suggestions while typing between the beginning quote, opening curly brace and the closing curly brace, ending quote.
 
-# Debugging a DFDL schema using the Apache Daffodil VS Code Extension's bundled Daffodil Data Parse Debugger
+# Debugging a DFDL schema using the Apache Daffodil™ Extension for Visual Studio Code's bundled Daffodil Data Parse Debugger
 
 ## Debug configuration
 
@@ -208,9 +207,9 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 
 ![hex-view](https://user-images.githubusercontent.com/1545372/130602743-14b9a29e-6c1e-44d9-b1d6-80ccacaca6e3.gif)
 
-# Enable experimental features in the Apache Daffodil VS Code Extension
+# Enable experimental features in the Apache Daffodil™ Extension for Visual Studio Code
 
-To enable the Apache Daffodil VS Code Extension experimental features, from the command menu start typing 'daffodil', then select `Daffodil Debug: Enable Experimental Features`, then select `Yes`.
+To enable the Apache Daffodil™ Extension for Visual Studio Code experimental features, from the command menu start typing 'daffodil', then select `Daffodil Debug: Enable Experimental Features`, then select `Yes`.
 
 ![](https://user-images.githubusercontent.com/2205472/203111897-241aa221-91f7-41e2-951c-6006a5e82815.gif)
 
@@ -218,7 +217,7 @@ To enable the Apache Daffodil VS Code Extension experimental features, from the 
 
 🧪 **Warning:** Experimental.
 
-Ωedit is being integrated as the experimental data editor in the Apache Daffodil VS Code Extension.  Once experimental features are enabled, find the Data Editor in the command menu by typing 'omega', then select `OmegaEdit: Data Editor`.
+Ωedit is being integrated as the experimental data editor in the Apache Daffodil™ Extension for Visual Studio Code.  Once experimental features are enabled, find the Data Editor in the command menu by typing 'omega', then select `OmegaEdit: Data Editor`.
 
 ![](https://user-images.githubusercontent.com/2205472/203114858-a256a21e-0400-414f-b2ad-9fe9bf6580e5.png)
 
@@ -260,8 +259,7 @@ If you need additional help or guidance on using Daffodil and its tooling, pleas
 
 # Additional resources
 
-* [Daffodil VS Code Extension Wiki](https://github.com/apache/daffodil-vscode/wiki)
-* [Daffodil VS Code Extension Roadmap](https://github.com/apache/daffodil-vscode/wiki/Roadmap-for-the-Apache-Daffodil-VS-Code-Extension)
+* [Apache Daffodil™ Extension for Visual Studio Code Wiki](https://github.com/apache/daffodil-vscode/wiki)
 * [Apache Daffodil Repository](https://github.com/apache/daffodil)
 
 ---
