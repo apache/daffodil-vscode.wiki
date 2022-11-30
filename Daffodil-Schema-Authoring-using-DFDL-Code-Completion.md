@@ -1,4 +1,4 @@
-![](https://daffodil.apache.org/assets/themes/apache/img/apache-daffodil-logo.png)
+![](https://user-images.githubusercontent.com/2205472/204811782-b41dfc94-28c3-4b50-ae3b-a506452b5dce.svg)
 
 # Daffodil Schema Authoring using DFDL Code Completion
 
