@@ -1,12 +1,12 @@
 ![](https://user-images.githubusercontent.com/2205472/204811782-b41dfc94-28c3-4b50-ae3b-a506452b5dce.svg)
 
-# Roadmap for the Apache Daffodil™ Extension for Visual Studio Code
+# Apache Daffodil™ Extension for Visual Studio Code: Roadmap
 
 Now that the Apache Daffodil™ Extension for Visual Studio Code version 1.0.0 has been released and published on the [Microsoft® VS Code Marketplace](https://marketplace.visualstudio.com/vscode), it is time to consider features and improvements for the next major releases.
 
 ***
 
-## Important ideas on the future of the Apache Daffodil™ Extension for Visual Studio Code
+## Important Ideas on the Future of the Apache Daffodil™ Extension for Visual Studio Code
 
 While version 1.0.0 of the Apache Daffodil™ Extension for Visual Studio Code focused on the schema and the infoset, the theme of the next version will place additional emphasis on the input data.  The input data could be any kind of file, with different byte sizes, byte ordering, and alignments, so having robust hex editing capabilities is important.
 
@@ -178,11 +178,11 @@ It shall be the user who created the TDML file’s responsibility to ensure that
 
 ![Data Editor](https://user-images.githubusercontent.com/2205472/171438502-c63b53f4-0db2-4e8e-b492-15cd151dc2dd.png)
 
-### Initial Data Editor UI mockup in HTML
+### Initial Data Editor UI Mockup in HTML
 
 ![Data Editor in HTML](https://user-images.githubusercontent.com/2205472/203120707-52088630-f1bc-41d4-a26e-23585a14991a.png)
 
-### Initial Data Editor UI mockup in VS Code
+### Initial Data Editor UI Mockup in VS Code
 
 ![Data Editor in VS Code](https://user-images.githubusercontent.com/2205472/171438710-72b44304-86fb-445d-8fe9-36911f15a7f5.png)
 
@@ -190,7 +190,7 @@ It shall be the user who created the TDML file’s responsibility to ensure that
 
 ## Release Plan (Proposed)
 
-The goal is to get these Apache Daffodil VS Code Extension capabilities released, and published to the Marketplace, optimistically by 4Q2022.
+The goal is to get these Apache Daffodil VS Code Extension capabilities released, and published to the Marketplace, optimistically by 2Q2023.
 
 The table below should be updated as new releases come out, or the themes/emphasis of a release change.
 
