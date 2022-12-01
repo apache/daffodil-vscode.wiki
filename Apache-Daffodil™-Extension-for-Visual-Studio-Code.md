@@ -8,7 +8,7 @@ DFDL is a data modeling language used to describe file formats.  The DFDL langua
 
 The purpose of Apache Daffodil™ Extension for Visual Studio is to ease the burden on DFDL Schema developers, enabling them to develop high quality, DFDL Schemas, in less time.  VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.  These attributes align well with the Apache Daffodil™ project and the Apache Daffodil™ Extension for Visual Studio Code.
 
-## Bundled tools in the Apache Daffodil™ Extension for Visual Studio Code
+## Bundled Tools in the Apache Daffodil™ Extension for Visual Studio Code
 
 ### DFDL Syntax Highlighting
 
@@ -37,11 +37,11 @@ This guide assumes VS Code and a Java Runtime Environment (Java 11 or greater) a
 
 The Apache Daffodil™ Extension for Visual Studio Code can be installed using one of two methods.
 
-## Option 1: Install the Apache Daffodil™ Extension for Visual Studio Code from the Visual Studio Code Extension Marketplace
+## Option 1: Install the Apache Daffodil™ Extension for Visual Studio Code From the Visual Studio Code Extension Marketplace
 
 The Apache Daffodil™ Extension for Visual Studio Code is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
 
-## Option 2: Install the latest .vsix file from the Apache Daffodil™ Extension for Visual Studio Code release page
+## Option 2: Install the Latest .Vsix File From the Apache Daffodil™ Extension for Visual Studio Code Release Page
 
 The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the Apache Daffodil™ Extension for Visual Studio Code [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
 
@@ -50,9 +50,9 @@ The latest `.vsix` (the file extension used for VS Code extensions) file can als
 
 ![](https://user-images.githubusercontent.com/1545372/130599778-03228007-df80-4593-8504-e1bf69943c68.gif)
 
-# DFDL Schema Authoring using Code Completion
+# DFDL Schema Authoring Using Code Completion
 
-## Set the editor to "dfdl" mode
+## Set the Editor to "dfdl" mode
 
 Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), the editor needs to be informed specifically that DFDL mode is desired over the more general XML mode, the following animation demonstrates how to set the desired mode for DFDL.
 
@@ -126,9 +126,9 @@ The following animation demonstrates another couple of examples of `dfdl:assert`
 
 1. The Apache Daffodil™ Extension for Visual Studio Code uses a clunky method to auto complete curly braces within quotes. It is anticipated that this will be better addressed in the future. The auto complete method blocks suggestions while typing between the beginning quote, opening curly brace and the closing curly brace, ending quote.
 
-# Debugging a DFDL Schema using the Apache Daffodil™ Extension for Visual Studio Code's bundled Daffodil Data Parse Debugger
+# Debugging a DFDL Schema Using the Apache Daffodil™ Extension for Visual Studio Code’s Bundled Daffodil Data Parse Debugger
 
-## Debug configuration
+## Debug Configuration
 
 Debugging a DFDL Schema needs both the DFDL Schema to use and a data file to parse. Instead of having to select the DFDL Schema and the data file each time from a file picker, a "launch configuration" can be created, which is a JSON description of the debugging session.
 
@@ -178,7 +178,7 @@ This default configuration will prompt the user to select the DFDL Schema and da
 }
 ```
 
-## Launch a DFDL Parse debugging session
+## Launch a DFDL Parse Debugging Session
 
 Using the launch profile above a `DFDL parse: My Data` menu item at the top of the `Run and Debug` pane (Command-Shift-D) will display. Then press the `play` button to start the debugging session.
 
@@ -188,7 +188,7 @@ In the Terminal, log output from the DFDL debugger backend service will display.
 
 The DFDL Schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. Control the debugger using the available VS Code debugger controls such as `setting breakpoints`, `removing breakpoints`, `continue`, `step over`, `step into`, and `step out`.
 
-## Other options for launching a DFDL Parse debugging session
+## Other Options for Launching a DFDL Parse Debugging Session
 
 * **Option 1:**
   * Open the DFDL Schema file to debug
@@ -203,9 +203,9 @@ The DFDL Schema file will also be loaded in VS Code and there should be a visibl
     * Option 1 = `Debug File` - This will allow for the user to fully step through the schema (WIP).  Once fully completed, it will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
     * Option 2 = `Run File` - This will run the DFDL Schema, producing the infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
 
-## Custom DFDL Debugger views
+## Custom DFDL Debugger Views
 
-### Infoset tools
+### Infoset Tools
 
 Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 
@@ -217,7 +217,7 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 
 ![hex-view](https://user-images.githubusercontent.com/1545372/130602743-14b9a29e-6c1e-44d9-b1d6-80ccacaca6e3.gif)
 
-# Enable experimental features in the Apache Daffodil™ Extension for Visual Studio Code
+# Enable Experimental Features in the Apache Daffodil™ Extension for Visual Studio Code
 
 To enable the Apache Daffodil™ Extension for Visual Studio Code experimental features, from the command menu start typing 'daffodil', then select `Daffodil Debug: Enable Experimental Features`, then select `Yes`.
 
@@ -225,7 +225,7 @@ To enable the Apache Daffodil™ Extension for Visual Studio Code experimental f
 
 ## Data Editor
 
-🧪 **Warning:** Experimental.
+🧪 **Warning:** This is currently an experimental feature in development.
 
 Ωedit is being integrated as the experimental data editor in the Apache Daffodil™ Extension for Visual Studio Code.  Once experimental features are enabled, find the Data Editor in the command menu by typing 'omega', then select `OmegaEdit: Data Editor`.
 
@@ -237,7 +237,7 @@ After selecting a file to edit, a Data Editor tab will appear.
 
 As of v1.2.0, this experimental feature is far from functional, but will be improving over time.
 
-# Common errors and solutions
+# Common Errors and Solutions
 
 1. Wrong Java Development Kit (JDK).  Be sure Java 11+ is running.
 
@@ -259,15 +259,15 @@ Be sure `code` is in the `PATH` by following the instructions [here](https://cod
 
 With `JAVA_HOME` set to the Java 11 install, run `code` in the terminal.
 
-# Reporting problems and requesting new features
+# Reporting Problems and Requesting New Features
 
 If problems are encountered or new features are desired, create tickets [here](https://github.com/apache/daffodil-vscode/issues).
 
-# Getting help
+# Getting Help
 
 If additional help or guidance on using Daffodil and its tooling is needed, please engage with the community on [mailing lists](https://daffodil.apache.org/community/) and/or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
 
-# Additional resources
+# Additional Resources
 
 * [Apache Daffodil™ Extension for Visual Studio Code Wiki](https://github.com/apache/daffodil-vscode/wiki)
 * [Apache Daffodil Repository](https://github.com/apache/daffodil)
