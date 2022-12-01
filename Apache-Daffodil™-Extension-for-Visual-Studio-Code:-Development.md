@@ -1,19 +1,19 @@
 ![](https://user-images.githubusercontent.com/2205472/204811782-b41dfc94-28c3-4b50-ae3b-a506452b5dce.svg)
 
-# Apache Daffodil VS Code Extension development
+# Apache Daffodil™ Extension for Visual Studio Code: Development
 
 ## Prerequisites
 
 ## Requirements
 
-For *development*, there are some additional prerequisites that are required for building the Apache Daffodil VS Code Extension:
+For *development*, there are some additional prerequisites that are required for building the Apache Daffodil™ Extension for Visual Studio Code:
 
 * [Install SBT 0.13.8 or higher](https://www.scala-sbt.org/1.x/docs/Setup.html)
 * [Install Node 10 or higher](https://nodejs.org/en/download/)
 * [Install Yarn](https://yarnpkg.com/getting-started/install)
 * [Install pandoc](https://pandoc.org/installing.html)
 
-Open a terminal window in VS Code. Run:
+Open a terminal window in VS Code and run:
 
 ```shell
 npm install typescript
@@ -29,11 +29,11 @@ npm run watch
 
 As `watch` runs, fix any problems that arise in the `Problems tab`.
 
-2. Run the Apache Daffodil VS Code Extension in debug mode.
+2. Run the Apache Daffodil™ Extension for Visual Studio Code in debug mode.
 
 ![StartDebugMode](https://user-images.githubusercontent.com/98881959/152995881-982a321a-6926-460f-aa37-e4c3a5fa7dff.gif)
 
-## Build and run as a developer 
+## Build the Apache Daffodil™ Extension for Visual Studio Code and Run It as a Developer 
 
 * Clone the project [https://github.com/apache/daffodil-vscode.git](https://github.com/apache/daffodil-vscode.git)
 * Open the project folder in VS Code.
@@ -56,7 +56,7 @@ The local Apache Daffodil VS Code Extension downloads and caches the Apache Daff
     This will start the debug adapter and await a connection from the Apache Daffodil VS Code Extension (usually on TCP port 4711); and
 * debug your schema file, as long as it has the `useExistingServer` setting above.
 
-## Running the automated test suite
+## Running the Automated Test Suite
 
 The Apache Daffodil VS Code Extension comes with an automated test suite.  Run it as follows:
 
@@ -64,7 +64,7 @@ The Apache Daffodil VS Code Extension comes with an automated test suite.  Run i
 yarn test
 ```
 
-## Building the documentation
+## Building the Documentation
 
 To build `docx` (Word formatted) documentation, from the top of the cloned repository, run:
 
@@ -72,7 +72,7 @@ To build `docx` (Word formatted) documentation, from the top of the cloned repos
 cd docs && make all
 ```
 
-## Reviewing and verifying dependency bot updates
+## Reviewing and Verifying Dependency Bot Updates
 
 For GitHub CI action updates (pull requests that start with **Bump actions/...**), make sure the affected workflows still operate as expected (they are automatically CI tested).  GitHub CI actions update workflow YAML files, and are part of the CI infrastructure and not a code dependency.  These should be relatively quick and easy to assess compared to code dependencies.
 
