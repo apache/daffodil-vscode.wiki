@@ -2,7 +2,7 @@
 
 # Apache Daffodil™ Extension for Visual Studio Code: Brief
 
-The Apache Daffodil™ Extension for Visual Studio Code is an extension to the Microsoft® Visual Studio Code (VS Code) editor, designed for Data Format Description Language[^1] (DFDL) Schema developers. The purpose of the Apache Daffodil™ Extension for Visual Studio Code is to ease the burden on DFDL Schema developers by enabling rapid development of high-quality DFDL Schemas, with syntax highlighting, code completion, and debugging of DFDL Schema parsing operations using Apache Daffodil™.
+The Apache Daffodil™ Extension for Visual Studio Code is an extension to the Microsoft® Visual Studio Code (VS Code) editor, designed for Data Format Description Language<sup><a href="#footnotes">1</a></sup> (DFDL) Schema developers. The purpose of the Apache Daffodil™ Extension for Visual Studio Code is to ease the burden on DFDL Schema developers by enabling rapid development of high-quality DFDL Schemas, with syntax highlighting, code completion, and debugging of DFDL Schema parsing operations using Apache Daffodil™.
 
 ## DFDL Schema Development
 
@@ -39,4 +39,6 @@ Apache Daffodil™ and the Apache Daffodil™ Extension for Visual Studio Code a
 
 Apache, Apache Daffodil, Daffodil, and the Apache Daffodil logo are trademarks of The Apache Software Foundation.  Visual Studio Code, and VS Code are trademarks of Microsoft® Corporation. All rights reserved.
 
-[^1]: Data Format Description Language (DFDL) is a standard from the Open Grid Forum www.ogf.org,. The standard is available here: https://ogf.org/documents/GFD.240.pdf
+#### Footnotes
+
+<sup>1</sup> Data Format Description Language (DFDL) is a standard from the Open Grid Forum (www.ogf.org), available [here](https://ogf.org/documents/GFD.240.pdf).
