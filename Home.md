@@ -31,8 +31,9 @@ If additional help or guidance on using Apache Daffodil™, Apache Daffodil™ E
 Apache Daffodil™ and the Apache Daffodil™ Extension for Visual Studio Code are Apache Software Foundation (ASF) projects, are free open-source software, and under active development. Feedback and contributions are welcome.
 
 # Additional Resources
+* [Apache Daffodil™ Home Page](https://daffodil.apache.org)
 * [Apache Daffodil™ Extension for Visual Studio Code Wiki](https://github.com/apache/daffodil-vscode/wiki)
-* [Apache Daffodil Repository](https://github.com/apache/daffodil)
+* [Apache Daffodil™ Repository](https://github.com/apache/daffodil)
 
 # Legal
 
