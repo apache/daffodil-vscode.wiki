@@ -6,7 +6,7 @@ The Apache Daffodil™ Extension for Visual Studio Code is an extension to the M
 
 ## DFDL Schema Development
 
-<img width="1000" alt="Screen Shot 2022-12-07 at 11 13 14 AM" src="https://user-images.githubusercontent.com/2205472/206284341-c3d85956-c64e-4619-a678-c73348acf823.png">
+<img width="800" alt="Screen Shot 2022-12-07 at 11 13 14 AM" src="https://user-images.githubusercontent.com/2205472/206284341-c3d85956-c64e-4619-a678-c73348acf823.png">
 
 The Apache Daffodil™ Extension for Visual Studio Code provides syntax highlighting to improve the readability and context of the text and provide instant feedback to the developer indicating the structure and code are syntactically correct.
 
@@ -14,7 +14,7 @@ The Apache Daffodil™ Extension for Visual Studio Code provides code completion
 
 ## Daffodil Data Parse Debugger
 
-<img width="1000" alt="Screenshot 2022-12-07 at 11 52 24" src="https://user-images.githubusercontent.com/2205472/206284620-051735ae-4f35-46ba-b6b8-0ef1fabb2fab.png">
+<img width="800" alt="Screenshot 2022-12-07 at 11 52 24" src="https://user-images.githubusercontent.com/2205472/206284620-051735ae-4f35-46ba-b6b8-0ef1fabb2fab.png">
 
 The Apache Daffodil™ Extension for Visual Studio provides a Daffodil parse debugger enabling the developer to control the execution of Apache Daffodil™ parse operations. Given a DFDL Schema and a target data file, the developer can step through the execution of parse operations line by line, or until the parse reaches some developer-defined location, known as a breakpoint, in the DFDL Schema or the data being parsed. What is particularly helpful is that the developer can watch the parsed output, known as the “Infoset”, as it is being created by the parser, and watch where the parser is parsing in the data file. This enables the developer to quickly discover and correct DFDL Schema issues, making development and testing cycles more efficient.
 
