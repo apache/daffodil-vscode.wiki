@@ -6,7 +6,7 @@ The Apache Daffodil™ Extension for Visual Studio Code is an extension to the M
 
 ## DFDL Schema Development
 
-<img width="800" alt="Screen Shot 2022-12-07 at 11 13 14 AM" src="https://user-images.githubusercontent.com/2205472/206284341-c3d85956-c64e-4619-a678-c73348acf823.png">
+<img width="800" src="https://user-images.githubusercontent.com/2205472/206284341-c3d85956-c64e-4619-a678-c73348acf823.png"/>
 
 The Apache Daffodil™ Extension for Visual Studio Code provides syntax highlighting to improve the readability and context of the text and provide instant feedback to the developer indicating the structure and code are syntactically correct.
 
@@ -14,31 +14,34 @@ The Apache Daffodil™ Extension for Visual Studio Code provides code completion
 
 ## Daffodil Data Parse Debugger
 
-<img width="800" alt="Screenshot 2022-12-07 at 11 52 24" src="https://user-images.githubusercontent.com/2205472/206284620-051735ae-4f35-46ba-b6b8-0ef1fabb2fab.png">
+<img width="800" src="https://user-images.githubusercontent.com/2205472/206284620-051735ae-4f35-46ba-b6b8-0ef1fabb2fab.png"/>
 
-The Apache Daffodil™ Extension for Visual Studio provides a Daffodil parse debugger enabling the developer to control the execution of Apache Daffodil™ parse operations. Given a DFDL Schema and a target data file, the developer can step through the execution of parse operations line by line, or until the parse reaches some developer-defined location, known as a breakpoint, in the DFDL Schema or the data being parsed. What is particularly helpful is that the developer can watch the parsed output, known as the “Infoset”, as it is being created by the parser, and watch where the parser is parsing in the data file. This enables the developer to quickly discover and correct DFDL Schema issues, making development and testing cycles more efficient.
+The Apache Daffodil™ Extension for Visual Studio provides a Daffodil parse debugger enabling the developer to control the execution of Daffodil parse operations. Given a DFDL Schema and a target data file, the developer can step through the execution of parse operations line by line, or until the parse reaches some developer-defined location, known as a breakpoint, in the DFDL Schema or the data being parsed. What is particularly helpful is that the developer can watch the parsed output, known as the “Infoset”, as it is being created by the parser, and watch where the parser is parsing in the data file. This enables the developer to quickly discover and correct DFDL Schema issues, making development and testing cycles more efficient.
 
 ## Data Editor
 
-The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor that is tuned specifically for challenging Daffodil use cases. It is designed to support large files, of any type, that are well beyond the limits of the standard text editor in VS Code. The Data Editor allows for setting Daffodil Data Parse Debugger breakpoints on offset positions in the data file. The Data Editor handles non-standard byte sizes, non-aligned bytes, and byte ordering where the Least Significant Byte (LSB) can be the first or last bit in a byte. Features of the Data Editor will evolve to address the specific needs of the Daffodil community.
+The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor that is tuned specifically for challenging Daffodil use cases. It is designed to support large files, of any type, that are well beyond the limits of the standard text editor in VS Code. The Data Editor allows for setting Data Parse Debugger breakpoints on offset positions in the data file. The Data Editor handles non-standard byte sizes, non-aligned bytes, and byte ordering where the Least Significant Byte (LSB) can be the first or last bit in a byte. Features of the Data Editor will evolve to address the specific needs of the Daffodil community.
 
 # Getting Help
 
-If additional help or guidance on using Apache Daffodil™, Apache Daffodil™ Extension for Visual Studio Code, or DFDL development in general is needed, please engage with the Daffodil user and developer communities on [mailing lists](https://daffodil.apache.org/community/) and/or review the [list archives](https://lists.apache.org/list.html?users@daffodil.apache.org ).
+If additional help or guidance on using Apache Daffodil™, Apache Daffodil™ Extension for Visual Studio Code, or DFDL development in general is needed, please engage with the Daffodil user and developer communities on [mailing lists](https://daffodil.apache.org/community/) (https://daffodil.apache.org/community/) and/or review the [list archives](https://lists.apache.org/list.html?users@daffodil.apache.org) (https://lists.apache.org/list.html?users@daffodil.apache.org).
 
 # Community Feedback
+
+[<img width="200" src="https://www.apache.org/foundation/press/kit/asf_logo_url.svg"/>](https://www.apache.org)
 
 Apache Daffodil™ and the Apache Daffodil™ Extension for Visual Studio Code are Apache Software Foundation (ASF) projects, are free open-source software, and under active development. Feedback and contributions are welcome.
 
 # Additional Resources
-* [Apache Daffodil™ Home Page](https://daffodil.apache.org)
-* [Apache Daffodil™ Extension for Visual Studio Code Wiki](https://github.com/apache/daffodil-vscode/wiki)
-* [Apache Daffodil™ Repository](https://github.com/apache/daffodil)
+* [Apache Daffodil™ Home Page](https://daffodil.apache.org) (https://daffodil.apache.org)
+* [Apache Daffodil™ Extension for Visual Studio Code Repository](https://github.com/apache/daffodil-vscode) (https://github.com/apache/daffodil-vscode)
+* [Apache Daffodil™ Extension for Visual Studio Code Wiki](https://github.com/apache/daffodil-vscode/wiki) (https://github.com/apache/daffodil-vscode/wiki)
+* [Apache Daffodil™ Library Repository](https://github.com/apache/daffodil) (https://github.com/apache/daffodil)
 
 # Legal
 
-Apache, Apache Daffodil, Daffodil, and the Apache Daffodil logo are trademarks of The Apache Software Foundation.  Visual Studio Code, and VS Code are trademarks of Microsoft® Corporation. All rights reserved.
+Apache, Apache Feather Logo, Apache Daffodil, Daffodil, and the Apache Daffodil logo are trademarks of The Apache Software Foundation.  Visual Studio Code, and VS Code are trademarks of Microsoft® Corporation. All rights reserved.
 
 #### Footnotes
 
-<sup>1</sup> Data Format Description Language (DFDL) is a standard from the Open Grid Forum (www.ogf.org), available [here](https://ogf.org/documents/GFD.240.pdf).
+<sup>1</sup> Data Format Description Language (DFDL) is a standard from the Open Grid Forum (www.ogf.org), available [here](https://ogf.org/documents/GFD.240.pdf) (https://ogf.org/documents/GFD.240.pdf).
