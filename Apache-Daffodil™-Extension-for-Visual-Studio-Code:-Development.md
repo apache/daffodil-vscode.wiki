@@ -64,6 +64,22 @@ The Apache Daffodil VS Code Extension comes with an automated test suite.  Run i
 yarn test
 ```
 
+### TLS Certificate Issues
+
+HTTPS TLS certificates are verified by default.  When running the test suite in certain environments (e.g., company VPN that uses endpoint protection), TLS certificate verifications may fail with a self-signed certificate error.  If this is the case, either have node trust the endpoint protection certificate, or use one of these workarounds to disable the certificate verification:
+
+```shell
+NODE_TLS_REJECT_UNAUTHORIZED=0 yarn test
+```
+
+or
+
+```shell
+node ./out/tests/runTest.js --disable_cert_verification
+```
+
+**WARNING:** Do not `export NODE_TLS_REJECT_UNAUTHORIZED=0` into your environment as it will disable TLS certificate verification on _all_ node HTTPS connections done in that shell session.
+
 ## Building the Documentation
 
 To build `docx` (Word formatted) documentation, from the top of the cloned repository, run:
