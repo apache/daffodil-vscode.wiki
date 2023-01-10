@@ -41,7 +41,7 @@ As `watch` runs, fix any problems that arise in the `Problems tab`.
 * Press `F5` (or launch "Extension" under the "Run and Debug" pane) to build and launch the extension in another VS Code window.
 * In that newly loaded window, named "sampleWorkspace", you can then debug schema files using the local version of the extension.
 
-The local Apache Daffodil VS Code Extension downloads and caches the Apache Daffodil Debugger corresponding to the latest extension release. If you want to test a _local_ version of the Apache Daffodil Debugger, you need to:
+The local Apache Daffodil™ Extension for Visual Studio Code downloads and caches the Apache Daffodil™ Debugger corresponding to the latest extension release. If you want to test a _local_ version of the Apache Daffodil Debugger, you need to:
 * add `"useExistingServer": true` to the configuration in your `launch.json` in the sample workspace;
 * launch the backend debugger locally, using a launch configuration like below:
     ```json
@@ -66,11 +66,13 @@ yarn test
 
 ### Testing Against a Specific Version of VS Code
 
-By default, the test suite will use the latest stable release of VS Code on the Internet.  To test against a _specific_ version of VS Code (in this example, VS Code version 1.74.2), execute the test suite as follows, setting `DAFFODIL_TEST_VSCODE_VERSION` to the desired version:
+By default, the test suite will use the earliest supported release of VS Code.  To test against any _specific_ version of VS Code (in this example, VS Code version 1.74.3), execute the test suite as follows, setting `DAFFODIL_TEST_VSCODE_VERSION` to the desired version:
 
 ```shell
-DAFFODIL_TEST_VSCODE_VERSION=1.74.2 yarn test
+DAFFODIL_TEST_VSCODE_VERSION=1.74.3 yarn test
 ```
+
+Set `DAFFODIL_TEST_VSCODE_VERSION` to `stable` to use the latest stable release, or to `insiders` to use the latest (nightly) insiders build. 
 
 ### TLS Certificate Issues
 
