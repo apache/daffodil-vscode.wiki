@@ -64,6 +64,14 @@ The Apache Daffodil VS Code Extension comes with an automated test suite.  Run i
 yarn test
 ```
 
+### Testing Against a Specific Version of VS Code
+
+By default, the test suite will use the latest stable release of VS Code on the Internet.  To test against a _specific_ version of VS Code (in this example, VS Code version 1.74.2), execute the test suite as follows, setting `DAFFODIL_TEST_VSCODE_VERSION` to the desired version:
+
+```shell
+DAFFODIL_TEST_VSCODE_VERSION=1.74.2 yarn test
+```
+
 ### TLS Certificate Issues
 
 HTTPS TLS certificates are verified by default.  When running the test suite in certain environments (e.g., company VPN that uses endpoint protection), TLS certificate verifications may fail with a self-signed certificate error.  If this is the case, either have node trust the endpoint protection certificate, or use one of these workarounds to disable the certificate verification:
