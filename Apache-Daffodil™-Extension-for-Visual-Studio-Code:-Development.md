@@ -2,6 +2,11 @@
 
 # Apache Daffodil™ Extension for Visual Studio Code: Development
 
+## Build Status
+
+[![CI](https://github.com/apache/daffodil-vscode/actions/workflows/CI.yml/badge.svg)](https://github.com/apache/daffodil-vscode/actions/workflows/CI.yml)
+[![nightly tests](https://github.com/apache/daffodil-vscode/actions/workflows/nightly.yml/badge.svg)](https://github.com/apache/daffodil-vscode/actions/workflows/nightly.yml)
+
 ## Prerequisites
 
 ## Requirements
