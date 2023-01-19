@@ -18,18 +18,12 @@ For *development*, there are some additional prerequisites that are required for
 * [Install Yarn](https://yarnpkg.com/getting-started/install)
 * [Install pandoc](https://pandoc.org/installing.html)
 
-Open a terminal window in VS Code and run:
-
-```shell
-npm install typescript
-```
-
 ## Suggestions
 
-1. After `TypeScript` is installed, to automatically recompile code when it changes, run:
+1. To automatically recompile code when it changes, run:
 
 ```shell
-npm run watch
+yarn watch
 ```
 
 As `watch` runs, fix any problems that arise in the `Problems tab`.
