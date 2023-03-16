@@ -162,6 +162,28 @@ Selecting this command will display menus allowing the user to select the follow
 
 This command will start the Daffodil process in run mode.  This command will provide an option to start the Daffodil process in debug mode.  The location of the DFDL Schema is expected to be relative to the location of the TDML File.  It will be the responsibility of the user who created the TDML file to ensure that packaging of their TDML file is correct.
 
+### IntelliSense Auto Completion (INT)
+
+**9.1 The extension needs to provide context sensitive auto completion suggestion (IntelliSense) based on the DFDL language.**
+
+**9.2 The IntelliSense suggestions for attributes needs to supply an appropriate list of choices where applicable.**
+
+**9.3 The IntelliSense for element tags needs to supply attribute appropriate for that specific tag.**
+
+**9.4 The IntelliSense for element tags needs to supply attribute suggestions for newly insert tags as well as editing existing tags.**
+
+**9.5 The IntelliSense needs to supply suggestions based on the contextual cursor position.**
+
+**9.6 The IntelliSense suggestions need to work when multiple tags are on a single line as well as when each tag is on a single line.**
+
+**9.7 IntelliSense needs to supply a closing tag when a closing tag is missing.**
+
+### DFDL Schema Syntax Colorization (SYN)
+
+**10.1 Provide DFDL syntax colorization.**
+
+**10.2 Matching tags within the dfdl schema need to be highlighted.**
+
 ***
 
 ## Apache Daffodil VS Code Extension UI Mockups
