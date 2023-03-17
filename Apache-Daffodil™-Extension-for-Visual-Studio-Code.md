@@ -28,10 +28,11 @@ The Apache Daffodil™ Extension for Visual Studio Code provides an integrated d
 
 # Prerequisites
 
-This guide assumes VS Code and a Java Runtime Environment (Java 11 or greater) are installed.
+This guide assumes VS Code and a Java Runtime Environment (Java 8 or greater) are installed.
 
 * [Install VS Code](https://code.visualstudio.com/download)
-* [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
+* [Install Java Runtime 8 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
+* On Linux, glibc 2.31 or greater is required
 
 # Installing the Apache Daffodil™ Extension for Visual Studio Code
 
