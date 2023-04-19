@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/2205472/204811782-b41dfc94-28c3-4b50-ae3b-a506452b5dce.svg)
+![](images/asf-daffodil-logo.svg)
 
 # Apache Daffodil™ Extension for Visual Studio Code: Roadmap
 

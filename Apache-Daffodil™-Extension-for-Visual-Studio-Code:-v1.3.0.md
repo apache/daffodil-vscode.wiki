@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/2205472/204811782-b41dfc94-28c3-4b50-ae3b-a506452b5dce.svg)
+![](images/asf-daffodil-logo.svg)
 
 # Apache Daffodil™ Extension for Visual Studio Code
 
@@ -47,81 +47,29 @@ The Apache Daffodil™ Extension for Visual Studio Code is available in the [Vis
 The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the Apache Daffodil™ Extension for Visual Studio Code [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
 
   * Using the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
-  * Using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file, as demonstrated in the following animation.
-
-![](https://user-images.githubusercontent.com/1545372/130599778-03228007-df80-4593-8504-e1bf69943c68.gif)
+  * Using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file.
 
 # DFDL Schema Authoring Using Code Completion
 
 ## Set the Editor to "dfdl" mode
 
-Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), the editor needs to be informed specifically that DFDL mode is desired over the more general XML mode, the following animation demonstrates how to set the desired mode for DFDL.
-
-![](https://user-images.githubusercontent.com/98881959/152995118-e2da5835-027e-4ff7-90f9-baf36a7e04bb.gif)
+Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), the editor needs to be informed specifically that DFDL mode is desired over the more general XML mode.  The mode is selected in the status bar at the bottom of the editor window.
 
 ## DFDL Schema Authoring Features
 
-Auto suggest is triggered using control space or typing the beginning characters of an item, as demonstrated in the following animation.
-
-![](https://user-images.githubusercontent.com/98881959/152995218-65d5b5b6-b610-495d-af31-69dd81be58c1.gif)
+Auto suggest is triggered using `control space` or typing the beginning characters of an item.  Typing one or more unique characters will further limit the results.
 
 📝 **NOTE:** Intellisense is *context aware*, so there is no need to begin a block with `<`, just start typing the tag name and code completion will automatically handle it as appropriate.
 
-Typing one or more unique characters will further limit the results, as demonstrated in the following animation.
+Code completion can be used to add a schema block, with just a couple of keystrokes.  Code completion can make short work out of completing a DFDL Format Block, offering context-sensitive suggestions attribute values.
 
-![](https://user-images.githubusercontent.com/98881959/152995254-1de6d39e-a482-4cb5-b7f3-7444932d056f.gif)
+The `>` or `/` characters are used to close XML tags.  Use `tab` to select an item from the drop down and to exit double quotes.
 
-Code completion can be used to add the schema block, with just a couple of keystrokes, as demonstrated in the following animation.
+Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`.
 
-![](https://user-images.githubusercontent.com/98881959/152995294-7d70b7c6-186b-41e1-8a48-81ebfc3e04bc.gif)
+The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions.
 
-Code completion can make short work out of completing a DFDL Format Block, offering context-sensitive suggestions for the format attribute values, as demonstrated in the following animation.
-
-![](https://user-images.githubusercontent.com/98881959/152995321-ef0b2d45-32e6-4e3a-b5aa-859aa937cc3a.gif)
-
-The `>` or `/` characters are used to close XML tags.  Use `tab` to select an item from the drop down and to exit double quotes, as demonstrated in the following animation.
-
-![](https://user-images.githubusercontent.com/98881959/152995446-77a33620-7277-4d9a-8dd7-f88349299ec9.gif)
-
-Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`, as demonstrated in the following animation.
-
-![](https://user-images.githubusercontent.com/98881959/152995652-e56bc55d-78ba-46f6-a26c-6d7bd4440e96.gif)
-
-The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions, as demonstrated in the following animation.
-
-![](https://user-images.githubusercontent.com/98881959/152995682-466be4bb-7f3f-4dcc-84bc-09792bc26adc.gif)
-
-The following animation demonstrates how code completion can be used to efficiently help create self-defined types.
-
-![](https://user-images.githubusercontent.com/98881959/152995737-2f31e4e8-525d-4cb5-a5d7-a0413a087a54.gif)
-
-The following animation demonstrates how code completion can be use to efficiently create `xs:choice`s and `dfdl:discriminator`s.
-
-![](https://user-images.githubusercontent.com/98881959/152995769-b6afda2b-dd77-4f7a-ad18-b3e1f28087f6.gif)
-
-The following animation demonstrates how code completion can help authors use hidden references and `dfdl:inputValueCalc`.
-
-![](https://user-images.githubusercontent.com/98881959/153010643-9d1c8361-b55d-45e4-a7a4-907ec876de76.gif)
-
-The following animation demonstrates how code completion can help with creating elements using `dfdl:outputValueCalc`.
-
-![](https://user-images.githubusercontent.com/98881959/153051326-2b9d03ce-3e3a-420a-abba-408b25a2c3d2.gif)
-
-The following animation demonstrates examples of code completion assisting in the creation of more user-defined types.
-
-![](https://user-images.githubusercontent.com/98881959/153051453-e76250e2-96f6-4f07-8e9a-0a77f9ece5fe.gif)
-
-XPath expressions can be code completed.  The following animation demonstrates how the Path expressions are completed when calculating `dfdl:Length` values.
-
-![](https://user-images.githubusercontent.com/98881959/153051544-78372145-98aa-4b56-84f4-8b3a3bca4d9f.gif)
-
-The following animation demonstrates how code completion can be used to help create `dfdl:assert` blocks.
-
-![](https://user-images.githubusercontent.com/98881959/153051732-fb948f86-3485-4606-9e92-8325f1d5052d.gif)
-
-The following animation demonstrates another couple of examples of `dfdl:assert` block creation using code completion.
-
-![](https://user-images.githubusercontent.com/98881959/153051821-abc47704-878f-4c01-8a29-c0d3911940d0.gif)
+XPath expressions can be code completed.
 
 ## Known Issues With Code Completion
 
@@ -132,8 +80,6 @@ The following animation demonstrates another couple of examples of `dfdl:assert`
 ## Debug Configuration
 
 Debugging a DFDL Schema needs both the DFDL Schema to use and a data file to parse. Instead of having to select the DFDL Schema and the data file each time from a file picker, a "launch configuration" can be created, which is a JSON description of the debugging session.
-
-![]( https://user-images.githubusercontent.com/1545372/130598508-ed4ac8df-ec93-4f45-8ef8-d2668234aff6.gif)
 
 To create the launch profile:
 
@@ -161,7 +107,7 @@ Once the `launch.json` file has been created it will look something like this
 
 This default configuration will prompt the user to select the DFDL Schema and data files.  If desired, the "program" and "data" elements can be mapped specifically to the user's files to avoid being prompted each time.
 
-📝 Note: Use `${workspaceFolder}` for files in the VS Code workspace and use absolute paths for files outside of the workspace.
+📝 Note: Use `${workspaceFolder}` for files in the VS Code workspace, and use absolute paths for files outside of the workspace.
 
 ```json
 {
@@ -182,8 +128,6 @@ This default configuration will prompt the user to select the DFDL Schema and da
 ## Launch a DFDL Parse Debugging Session
 
 Using the launch profile above a `DFDL parse: My Data` menu item at the top of the `Run and Debug` pane (Command-Shift-D) will display. Then press the `play` button to start the debugging session.
-
-![](https://user-images.githubusercontent.com/1545372/130599643-cb4b7aba-7dda-46de-8166-762c79336d58.gif)
 
 In the Terminal, log output from the DFDL debugger backend service will display.  If something is not working as expected, check the output in this Terminal window for hints.
 
@@ -210,13 +154,9 @@ The DFDL Schema file will also be loaded in VS Code and there should be a visibl
 
 Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 
-![](https://user-images.githubusercontent.com/1545372/130602144-29df81f1-b397-48be-be01-dc7eeaf1eccc.gif)
-
 ### Inputstream Hex Viewer
 
 Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
-
-![hex-view](https://user-images.githubusercontent.com/1545372/130602743-14b9a29e-6c1e-44d9-b1d6-80ccacaca6e3.gif)
 
 # TDML Support
 
@@ -248,15 +188,7 @@ To Execute a test case from a TDML file, use the following steps:
 
 A Daffodil Parse will then be launched. The DFDL Schema file and input data file to be used is determined by the selected test case in the TDML file. The infoset that is generated from this parse can optionally be compared to an infoset included in the zip archive the TDML file was extracted from. 
 
-# Enable Experimental Features in the Apache Daffodil™ Extension for Visual Studio Code
-
-To enable the Apache Daffodil™ Extension for Visual Studio Code experimental features, from the command menu start typing 'daffodil', then select `Daffodil Debug: Enable Experimental Features`, then select `Yes`.
-
-![](https://user-images.githubusercontent.com/2205472/203111897-241aa221-91f7-41e2-951c-6006a5e82815.gif)
-
 ## Data Editor
-
-🧪 **Warning:** This is currently an experimental feature in development.
 
 Ωedit is being integrated as the experimental data editor in the Apache Daffodil™ Extension for Visual Studio Code.  Once experimental features are enabled, find the Data Editor in the command menu by typing 'omega', then select `OmegaEdit: Data Editor`.
 
