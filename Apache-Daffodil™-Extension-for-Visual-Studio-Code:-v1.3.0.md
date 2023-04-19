@@ -212,6 +212,10 @@ The first section of the table is called `File Metrics` and it contains the path
 
 The second section of the table is called `Search`, and it allows for Searching of byte sequences in the given `Edit Encoding`.  If the `Edit Encoding` can be case-insensitive, a `Case Insensitive` checkbox will be displayed allowing for that option to be enabled.  The found sequences can be examined using the `Prev` and `Next` buttons found in this section.  Found sequences can also be replaced in the given `Edit Encoding` by filling in a replacement sequence.  Currently *all* the sequences will be replaced.
 
+<img width="800" src="images/DE-search.png"/>
+<br/>
+<img width="800" src="images/DE-replace.png"/>
+
 The third section of the table is called `Settings`, and it allows for toggling the `Byte Edit Mode` from `Single` to `Multiple`.
 
 In `Single` byte edit mode, individual bytes may be *deleted*, *inserted* (to the left or to the right of the selected byte), and *overwritten* in the `Ephemeral Edit Window` that appears when a byte in the `Physical` or `Logical` viewports is clicked.  Mouseover the buttons of the `Ephemeral Edit Window` to determine what each button does.  Mouseover the `Input Box` and it will show the byte offset position in the selected `Address Radix`.  Buttons will become enabled or disabled depending on whether there is valid input in the `Input Box` or not.  Values entered in the `Input Box` must match the format set by the byte display radix when editing bytes in the `Physical` viewport or be in Latin-1 (8-bit ASCII) format when editing bytes in the `Logical` viewport.
