@@ -196,7 +196,7 @@ This version of the Apache Daffodil™ Extension for Visual Studio Code includes
 
 A notification message will appear that informs where the Data Editor will write its logs to.  If problems happen, check this log file for clues.
 
-<img width="800" src="images/DE-log-notification.png"/>
+<img width="400" src="images/DE-log-notification.png"/>
 
 Once the extension is connected to the server, the bottom left corner of the Data Editor shows the version of the Ωedit server powering the editor, and the port its connected to.  Hovering over the filled circle shows the CPU load average, the memory usage of the server in bytes, the server session count, the server uptime measured in seconds, and the round trip latency measured in milli-seconds.
 
