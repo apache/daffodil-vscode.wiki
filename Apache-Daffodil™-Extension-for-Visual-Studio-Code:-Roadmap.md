@@ -200,9 +200,9 @@ The release numbering is also subject to change.
 | :------ | :------------------------ | :---------- | :----- |
 | 1.1.0 <br /> Target: July, 2022     | ✅ Yes | UI wireframes showing a vision of the data editor has been posted for discussion and feedback. The main editing viewport now has support for the delete and insert editing primitives in addition to overwrite. Support for multiple viewports, being able to undo and redo changes, cut and paste, and file saving are implemented. | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.1.0+) |
 | 1.2.0 <br /> Target: December, 2022 | ✅ Yes | Search and replace is implemented. Full-stack testing is in place. | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.2.0+) |
-| 1.3.0 <br /> Target: March, 2023  | ❌ Not yet | Improvements to DFDL auto-completion (aka, "Intellisense").  Basic support for TDML. Editing is permitted in any of several viewports. Each viewport can display data in different formats (e.g, binary, hex, ascii, big and little endian integers). | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.3.0+) |
-| 1.3.1 <br /> Target: April, 2023 | ❌ Not yet | Large file support, mode simplification, incremental search and replace. | - |
-| 1.4.0 <br /> Target: June, 2023  | ❌ Not yet | Breakpoints can be set at data offsets and debugging can start and stop at specified offsets. Test coverage, dependencies, user testing, packaging, documentation updates, CI release process, 2.0.0 release candidates, voting, approval, release, publication, and advertising. | - |
+| 1.3.0 <br /> Target: April, 2023  | ❌ Not yet | Improvements to DFDL auto-completion (aka, "Intellisense").  Basic support for TDML. Editing is permitted in any of several viewports. Each viewport can display data in different formats (e.g, binary, hex, ascii, big and little endian integers). | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.3.0+) |
+| 1.3.1 <br /> Target: June, 2023 | ❌ Not yet | Large file support, mode simplification, incremental search and replace. | - |
+| 1.4.0 <br /> Target: September, 2023  | ❌ Not yet | Breakpoints can be set at data offsets and debugging can start and stop at specified offsets. Test coverage, dependencies, user testing, packaging, documentation updates, CI release process, 2.0.0 release candidates, voting, approval, release, publication, and advertising. | - |
 
 ## Beyond 2.0.0:
 
