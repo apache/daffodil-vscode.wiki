@@ -192,33 +192,65 @@ A Daffodil Parse will then be launched. The DFDL Schema file and input data file
 
 This version of the Apache Daffodil™ Extension for Visual Studio Code includes a new Data Editor.  To use the Data Editor, open the VS Code command palette and select `Daffodil Debug: Data Editor`.
 
-A message will appear that informs where the Data Editor will write logs to.
+<img width="800" src="images/DE-cmd-palette.png"/>
 
-Once the extension is connected to the server, the bottom left order of the Data Editor the version of the Ωedit server and port its connected to, and the latency measured in milli-seconds.
+A notification message will appear that informs where the Data Editor will write its logs to.  If problems happen, check this log file for clues.
 
-After selecting a file to edit, there will be a table at the top of the Data Editor.
+<img width="800" src="images/DE-log-notification.png"/>
 
-The first section of the table is called File Metrics and it contains the path of the file being edited, its initial size in bytes, and the size as the file is being edited.  When changes are committed, the Save button will become enabled, allowing the changes to be saved to file.
+Once the extension is connected to the server, the bottom left corner of the Data Editor shows the version of the Ωedit server powering the editor, and the port its connected to.  Hovering over the filled circle shows the CPU load average, the memory usage of the server in bytes, the server session count, the server uptime measured in seconds, and the round trip latency measured in milli-seconds.
 
-The second section of the table is called Search, and it allows for Searching of byte sequences in the given Edit Encoding.  If the Edit Encoding can be case-insensitive, a checkbox will be displayed allowing for that option.  The found sequences can be examined using the Prev and Next buttons found in this section.  Found sequences can also be replaced in the given Edit Encoding by filling in a replacement sequence.  Currently all the sequences will be replaced.
+<img width="800" src="images/DE-heartbeat.png"/>
 
-The third section of the table is called Settings, and it allows for toggling the Byte Edit Mode from Single to Multiple.  In Single Byte Edit Mode, individual bytes may be deleted, inserted, and overwritten in the ephemeral edit window that appears when you click on a byte in the Physical or Logical viewports.  Mouseover the buttons of the ephemeral window will indicate what each button does.  Mouseover the input box and it will show the byte offset position in the selected address radix.  Buttons will become enabled or disabled depending on whether there is valid input in the input box or not.  Values entered in the input box must match the format set by the byte display radix when editing bytes in the Physical viewport or be in Latin-1 (8-bit ASCII) format when editing bytes in the Logical viewport.  In Multiple Byte Edit Mode, a segment of bytes is selected from either the Physical or Logical viewports, then the selected segment of bytes is edited in the Edit viewport using the selected Edit Encoding.  Once editing of the selected segment is completed, the Commit button is pressed, and the edited segment replaces the selected segment
+After selecting a file to edit, there will be a table with controls at the top of the Data Editor.
 
-Byte addresses can be expressed in hexadecimal, decimal, or octal.  The selected address radix is also what is used entering an offset into the Offset input.  If an offset was entered in the Offset input and the address radix is changed, the offset will automatically be converted into the selected radix.
+<img width="800" src="images/DE-top-controls.png"/>
 
-Limitations in v1.3.0
+The first section of the table is called `File Metrics` and it contains the path of the file being edited, its initial size in bytes, and the size as the file is being edited.  When changes are committed, the `Save` button will become enabled, allowing the changes to be saved to file.
+
+The second section of the table is called `Search`, and it allows for Searching of byte sequences in the given `Edit Encoding`.  If the `Edit Encoding` can be case-insensitive, a `Case Insensitive` checkbox will be displayed allowing for that option to be enabled.  The found sequences can be examined using the `Prev` and `Next` buttons found in this section.  Found sequences can also be replaced in the given `Edit Encoding` by filling in a replacement sequence.  Currently *all* the sequences will be replaced.
+
+The third section of the table is called `Settings`, and it allows for toggling the `Byte Edit Mode` from `Single` to `Multiple`.
+
+In `Single` byte edit mode, individual bytes may be *deleted*, *inserted* (to the left or to the right of the selected byte), and *overwritten* in the `Ephemeral Edit Window` that appears when a byte in the `Physical` or `Logical` viewports is clicked.  Mouseover the buttons of the `Ephemeral Edit Window` to determine what each button does.  Mouseover the `Input Box` and it will show the byte offset position in the selected `Address Radix`.  Buttons will become enabled or disabled depending on whether there is valid input in the `Input Box` or not.  Values entered in the `Input Box` must match the format set by the byte display radix when editing bytes in the `Physical` viewport or be in Latin-1 (8-bit ASCII) format when editing bytes in the `Logical` viewport.
+
+<img width="800" src="images/DE-SBM.png"/>
+
+In `Multiple` byte edit mode, a segment of bytes is selected from either the `Physical` or `Logical` viewports, then the selected segment of bytes is edited in the `Edit` viewport using the selected `Edit Encoding`.  Once editing of the selected segment is completed, the `Commit` button is pressed, and the edited segment replaces the selected segment
+
+<img width="800" src="images/DE-MBM.png"/>
+
+Byte addresses can be expressed in hexadecimal, decimal, or octal.  The selected `Address Radix` is also what is used entering an offset into the `Offset` input.  If an offset was entered in the `Offset` input and the `Address Radix` is changed, the offset will automatically be converted into the selected radix.
+
+<img width="800" src="images/DE-offset-hex.png"/>
+<br/>
+<img width="800" src="images/DE-offset-dec.png"/>
+
+In `Single` byte edit mode, byte editing can be done in the `Physical` viewport, or the `Logical` viewport.  The `Physical` viewport shows the bytes as they are stored in the file and can be represented in `Hexadecimal`, `Decimal`, `Octal`, or `Binary` depending on the `Byte Display Radix`.  The `Logical` viewport always shows the bytes as `Latin-1`.  The `Data View` shows the integer and floating point values of the bytes starting at the selected address. The values in the `Data View` will be expressed in the selected `Endianness` (`Little` or `Big`).
+
+<img width="800" src="images/DE-SBM-oct.png"/>
+<img width="800" src="images/DE-SBM-bin.png"/>
+
+In `Multiple` byte edit mode, byte editing can only be done in the `Edit` viewport using a selection of bytes from the `Physical` or `Logical` viewports.  The `Edit` viewport shows the bytes represented in `Hexadecimal`, `Binary`, `ASCII`, `Latin-1`, `UTF-8`, or `UTF-16LE` (UTF-16 Little Endian), depending on the `Edit Encoding`.  Once the editing of that segment is done, the `Commit` button is pressed, and the edited segment replaces the selected segment in the `Physical` and `Logical` viewports.
+
+Regardless of the `Byte Edit Mode`, changes can be Undoed and Redone using the `Undo` and `Redo` buttons.  The `Revert All` button will revert all changes made to the file since it was opened in the Data Editor.
+
+<img width="200" src="images/DE-EditEncoding.png"/>
+<img width="800" src="images/DE-MBM-UTF-8.png"/>
+
+### Data Editor Limitations in v1.3.0
 
 1. The current editing limit is 1,000,000 bytes.  This is due to the amount of memory it takes to encode and display all the bytes in the viewports.
 
-2. Only one Data Editors can be opened at one time.
+2. Only one Data Editor instance can be opened at one time.
 
 3. Viewport selections do not persist when they lose focus.  This is a limitation of implementing the display viewports using textarea elements.
 
-4. Currently Replace will replace *all instances* of the given search pattern with the replacement pattern.
+4. Currently Replace will replace *all instances* of the given search pattern with the replacement pattern. 
 
-5. The non-printable font may appear different on different platforms and OS/font configurations.
+As of v1.3.0, this feature is *minimally viable* and will be improving over time.  Expect these limitations to be removed in the next release.
 
-As of v1.3.0, this feature is minimal viable and will be improving over time.
+📝 Note: The non-printable font being used (░) may appear different on different platforms and OS/font configurations.
 
 # Reporting Problems and Requesting New Features
 
