@@ -24,7 +24,7 @@ The Apache Daffodil™ Extension for Visual Studio Code provides a Daffodil Data
 
 ### Data Editor
 
-The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor as a new *experimental* feature that is currently under development.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  It is designed to support virtually any sized file, well beyond the limits of the standard text editor in VS Code, and it can handle non-text data just as well as text data.  It has support for setting Daffodil debugger breakpoints on offset positions *in the data file* in addition to the positions in the DFDL Schema.  It handles non-standard byte sizes, non-aligned bytes, and byte ordering where the Least Significant Byte (LSB) can be the first or last bit in a byte.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
+The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
 
 # Prerequisites
 
@@ -190,37 +190,35 @@ A Daffodil Parse will then be launched. The DFDL Schema file and input data file
 
 ## Data Editor
 
-Ωedit is being integrated as the experimental data editor in the Apache Daffodil™ Extension for Visual Studio Code.  Once experimental features are enabled, find the Data Editor in the command menu by typing 'omega', then select `OmegaEdit: Data Editor`.
+This version of the Apache Daffodil™ Extension for Visual Studio Code includes a new Data Editor.  To use the Data Editor, open the VS Code command palette and select `Daffodil Debug: Data Editor`.
 
-![](https://user-images.githubusercontent.com/2205472/203114858-a256a21e-0400-414f-b2ad-9fe9bf6580e5.png)
+A message will appear that informs where the Data Editor will write logs to.
 
-After selecting a file to edit, a Data Editor tab will appear.
+Once the extension is connected to the server, the bottom left order of the Data Editor the version of the Ωedit server and port its connected to, and the latency measured in milli-seconds.
 
-![](https://user-images.githubusercontent.com/2205472/203124466-f8fa1772-e915-482b-b0a2-6d621da15334.png)
+After selecting a file to edit, there will be a table at the top of the Data Editor.
 
-As of v1.2.0, this experimental feature is far from functional, but will be improving over time.
+The first section of the table is called File Metrics and it contains the path of the file being edited, its initial size in bytes, and the size as the file is being edited.  When changes are committed, the Save button will become enabled, allowing the changes to be saved to file.
 
-# Common Errors and Solutions
+The second section of the table is called Search, and it allows for Searching of byte sequences in the given Edit Encoding.  If the Edit Encoding can be case-insensitive, a checkbox will be displayed allowing for that option.  The found sequences can be examined using the Prev and Next buttons found in this section.  Found sequences can also be replaced in the given Edit Encoding by filling in a replacement sequence.  Currently all the sequences will be replaced.
 
-1. Wrong Java Development Kit (JDK).  Be sure Java 11+ is running.
+The third section of the table is called Settings, and it allows for toggling the Byte Edit Mode from Single to Multiple.  In Single Byte Edit Mode, individual bytes may be deleted, inserted, and overwritten in the ephemeral edit window that appears when you click on a byte in the Physical or Logical viewports.  Mouseover the buttons of the ephemeral window will indicate what each button does.  Mouseover the input box and it will show the byte offset position in the selected address radix.  Buttons will become enabled or disabled depending on whether there is valid input in the input box or not.  Values entered in the input box must match the format set by the byte display radix when editing bytes in the Physical viewport or be in Latin-1 (8-bit ASCII) format when editing bytes in the Logical viewport.  In Multiple Byte Edit Mode, a segment of bytes is selected from either the Physical or Logical viewports, then the selected segment of bytes is edited in the Edit viewport using the selected Edit Encoding.  Once editing of the selected segment is completed, the Commit button is pressed, and the edited segment replaces the selected segment
 
-On MacOS, using Homebrew:
+Byte addresses can be expressed in hexadecimal, decimal, or octal.  The selected address radix is also what is used entering an offset into the Offset input.  If an offset was entered in the Offset input and the address radix is changed, the offset will automatically be converted into the selected radix.
 
-```shell
-# Install Java 11 from a macOS terminal
-brew install java11
-```
+Limitations in v1.3.0
 
-Add change `JAVA_HOME` in the ~/.zshrc file (or equivalent):
+1. The current editing limit is 1,000,000 bytes.  This is due to the amount of memory it takes to encode and display all the bytes in the viewports.
 
-```shell
-# Java 11
-export JAVA_HOME=/usr/local/Cellar/openjdk@11/11.0.12
-```
+2. Only one Data Editors can be opened at one time.
 
-Be sure `code` is in the `PATH` by following the instructions [here](https://code.visualstudio.com/docs/setup/mac).
+3. Viewport selections do not persist when they lose focus.  This is a limitation of implementing the display viewports using textarea elements.
 
-With `JAVA_HOME` set to the Java 11 install, run `code` in the terminal.
+4. Currently Replace will replace *all instances* of the given search pattern with the replacement pattern.
+
+5. The non-printable font may appear different on different platforms and OS/font configurations.
+
+As of v1.3.0, this feature is minimal viable and will be improving over time.
 
 # Reporting Problems and Requesting New Features
 
