@@ -1,4 +1,4 @@
-[Brief](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-Brief)
+[Brief](https://github.com/apache/daffodil-vscode/wiki/Home)
 
 User Documentation
 * [1.3.0 - latest](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.3.0)
