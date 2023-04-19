@@ -24,6 +24,8 @@ The Apache Daffodil™ Extension for Visual Studio Code provides a Daffodil Data
 
 ### Data Editor
 
+<img width="800" src="images/DE-brief.png" alt="Data Editor">
+
 The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
 
 # Prerequisites
