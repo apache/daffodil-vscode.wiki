@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/2205472/204811782-b41dfc94-28c3-4b50-ae3b-a506452b5dce.svg)
+![](images/asf-daffodil-logo.svg)
 
 # Apache Daffodil™ Extension for Visual Studio Code: Brief
 
@@ -6,7 +6,7 @@ The Apache Daffodil™ Extension for Visual Studio Code is an extension to the M
 
 ## DFDL Schema Development
 
-<img width="800" src="https://user-images.githubusercontent.com/2205472/206284341-c3d85956-c64e-4619-a678-c73348acf823.png"/>
+<img width="800" src="images/schema-dev.png"/>
 
 The Apache Daffodil™ Extension for Visual Studio Code provides syntax highlighting to improve the readability and context of the text and provide instant feedback to the developer indicating the structure and code are syntactically correct.
 
@@ -14,7 +14,7 @@ The Apache Daffodil™ Extension for Visual Studio Code provides code completion
 
 ## Daffodil Data Parse Debugger
 
-<img width="800" src="https://user-images.githubusercontent.com/2205472/206284620-051735ae-4f35-46ba-b6b8-0ef1fabb2fab.png"/>
+<img width="800" src="images/data-parse-debugger.png"/>
 
 The Apache Daffodil™ Extension for Visual Studio provides a Daffodil parse debugger enabling the developer to control the execution of Daffodil parse operations. Given a DFDL Schema and a target data file, the developer can step through the execution of parse operations line by line, or until the parse reaches some developer-defined location, known as a breakpoint, in the DFDL Schema or the data being parsed. What is particularly helpful is that the developer can watch the parsed output, known as the “Infoset”, as it is being created by the parser, and watch where the parser is parsing in the data file. This enables the developer to quickly discover and correct DFDL Schema issues, making development and testing cycles more efficient.
 
@@ -28,7 +28,7 @@ If additional help or guidance on using Apache Daffodil™, Apache Daffodil™ E
 
 # Community Feedback
 
-[<img width="200" src="https://www.apache.org/foundation/press/kit/asf_logo_url.svg"/>](https://www.apache.org)
+[<img width="200" src="images/asf_logo_url.svg"/>](https://www.apache.org)
 
 Apache Daffodil™ and the Apache Daffodil™ Extension for Visual Studio Code are Apache Software Foundation (ASF) projects, are free open-source software, and under active development. Feedback and contributions are welcome.
 
