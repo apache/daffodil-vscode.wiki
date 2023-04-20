@@ -244,6 +244,11 @@ Regardless of the `Byte Edit Mode`, changes can be Undoed and Redone using the `
 <img width="200" src="images/DE-EditEncoding.png"/>
 <img width="800" src="images/DE-MBM-UTF-8.png"/>
 
+The Data Editor supports light and dark modes.  The mode is determined by the VSCode theme.  If the VSCode theme is set to a light theme, the Data Editor will be in light mode.  If the VSCode theme is set to a dark theme, the Data Editor will be in dark mode.
+
+<img width="800" src="images/Theme-selection.png"/>
+<img width="800" src="images/DE-light-theme.png"/>
+
 ### Data Editor Limitations in v1.3.0
 
 1. The current editing limit is 1,000,000 bytes.  This is due to the amount of memory it takes to encode and display all the bytes in the viewports.
