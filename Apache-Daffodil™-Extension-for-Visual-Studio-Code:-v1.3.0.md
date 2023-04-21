@@ -45,7 +45,7 @@ If you select a namespace option here, it will be used throughout the schema as 
 
 ![image](https://user-images.githubusercontent.com/72815523/233676809-d4ca872e-ab47-4279-b90d-080d84f19493.png)
 
-At the end of the schema tag block, you can type ‘>’ to auto-end the schema block. Intellisense will place the end tag character on the schema open tag block, create the schema closing tag, and position the cursor between the tags. This is done this way to allow for custom names for the element.
+At the end of the schema tag block, you can type ‘>’ to auto-end the schema block. Intellisense will place the end tag character on the schema open tag block, create the schema closing tag, and position the cursor between the tags.
 
 ![image](https://user-images.githubusercontent.com/72815523/233676930-901b8369-5b06-42e3-a163-b409b43371c3.png)
 
@@ -77,11 +77,11 @@ Closing a tag with a ‘>’ will normally result in a closing tag on a new line
 
 ![image](https://user-images.githubusercontent.com/72815523/233677700-6a991a1c-cdcc-4e49-b858-fd4050b8d6e1.png)
 
-Press ctrl+space on the empty line to get list of element choices available between sequence tags.
+Press ctrl+space on the empty line to get A list of element choices available between sequence tags.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677788-b2b4a70a-9a21-4325-ab54-d3d03d7bcbec.png)
 
-Select a choice by pressing enter.  Enter an element name value and press tab to exit the double quotes. Element name attribute doesn’t have a specific list of choices.
+Select a choice by pressing enter. In this example. enter an element name value and press tab to exit the double quotes. The name attribute doesn’t have a specific list of choices.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677861-355ba812-13e0-4fc9-b69b-2ddc9174ad34.png)
 
