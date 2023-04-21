@@ -18,6 +18,13 @@ DFDL is rich and complex.  Developers using modern code editors expect some degr
 
 The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up DFDL Schema development by reducing keyboard input, memorization by the developer, and typos.
 
+![image](https://user-images.githubusercontent.com/72815523/233675278-db394389-30b3-4925-aa70-3167fdcb6826.png)
+Install the Apache Daffodil VS Code Extension from the VS Code Marketplace.
+
+![image](https://user-images.githubusercontent.com/72815523/233675365-5dff9fda-9767-4397-84c8-846b0aedde0f.png)
+Open a schema file in the editor and set the language mode to dfdl located in the bottom right corner. 
+
+
 ### Daffodil Data Parse Debugger
 
 The Apache Daffodil™ Extension for Visual Studio Code provides a Daffodil Data Parse Debugger which enables the developer to carefully control the execution of Apache Daffodil™ parse operations.  Given a DFDL Schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined location, known as a break point, in the DFDL Schema.  What is particularly helpful is that the developer can watch the parsed output, known as the "infoset", as it’s being created by the parser, and see where the parser is parsing in the data file.  This enables the developer to quickly discover and correct issues, improving DFDL Schema development and testing cycles.
