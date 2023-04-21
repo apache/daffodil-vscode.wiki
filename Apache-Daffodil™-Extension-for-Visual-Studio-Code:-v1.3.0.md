@@ -53,7 +53,7 @@ Press ctrl+space to get a list of element type choices available within the sche
 
 ![image](https://user-images.githubusercontent.com/72815523/233677182-d04a34aa-d767-4f5e-8aac-e9dac8bcafc3.png)
 
-Attributes can be supplied in the sequence open tag. To get a list of choices press space at the cursor position. Intellisence will open a menu that allows a selection of an attribute. If the attribute has predetermined choices a list of those will appear after the attribute is selected.
+Attributes can be supplied in the sequence open tag. To get a list of attribute choices press space at the cursor position. Intellisense will open a menu that allows a selection of an attribute. If the attribute has predetermined choices a list of those will appear after the attribute is selected.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677268-9a3cdd48-f34c-4f9c-9398-a19ae58e610f.png)
 
@@ -77,11 +77,11 @@ Closing a tag with a ‘>’ will normally result in a closing tag on a new line
 
 ![image](https://user-images.githubusercontent.com/72815523/233677700-6a991a1c-cdcc-4e49-b858-fd4050b8d6e1.png)
 
-Press ctrl+space on the empty line to get a list of element choices available between sequence tags.
+Press ctrl+space on the empty line to get a list of element choices available between tags.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677788-b2b4a70a-9a21-4325-ab54-d3d03d7bcbec.png)
 
-Select a choice by pressing enter. In this example, the attribute name was selected and a value for name entered. Press tab to exit the double quotes. The name attribute doesn’t have a specific list of choices.
+Select a choice by pressing enter. In this example the element tag with the attribute name was selected and a value for name entered. Press tab to exit the double quotes after entering a name value. The name attribute doesn’t have a specific list of choices.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677861-355ba812-13e0-4fc9-b69b-2ddc9174ad34.png)
 
@@ -97,11 +97,11 @@ On the new line press ctrl+space to get a list of element choices for the elemen
 
 ![image](https://user-images.githubusercontent.com/72815523/233678136-d666f8f1-1144-4bfa-ae1d-f66cc364a5c9.png)
 
-Select a choice and press ctrl+space to get list of choices for the selected annotation tag.
+Select a choice and press ctrl+space to get list of choices for the selected annotation tag set.
 
 ![image](https://user-images.githubusercontent.com/72815523/233678219-84bfd78f-807e-42d4-8c18-e7a38437f86d.png)
 
-Select a choice and press ctrl+space to supply a list of choices available in that tag set.
+Select a choice and press ctrl+space to supply a list of choices available in the appinfo tag set.
 
 ![image](https://user-images.githubusercontent.com/72815523/233678327-a3187b07-40cc-4d5d-97ec-3d467595f611.png)
 
