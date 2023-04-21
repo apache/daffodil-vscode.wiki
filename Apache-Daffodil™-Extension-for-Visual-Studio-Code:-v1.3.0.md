@@ -105,7 +105,7 @@ Select a choice and press ctrl+space to supply a list of choices available in th
 
 ![image](https://user-images.githubusercontent.com/72815523/233678327-a3187b07-40cc-4d5d-97ec-3d467595f611.png)
 
-Select a choice and press ctrl+space to supply a list of choices available in that tag set.
+Select a choice by pressing enter.
 
 ![image](https://user-images.githubusercontent.com/72815523/233678437-c70f43d6-3c6b-49d1-a42f-a3571353555a.png)
 
@@ -113,7 +113,7 @@ The discriminator test dfdl attribute doesn’t have a specific list of choices.
 
 ![image](https://user-images.githubusercontent.com/72815523/233679069-cc5973d3-06cd-4a41-994a-2c8ccb3a7a3f.png)
 
-To add additional attributes to a prior existing element tag, position the cursor within the opening tag, press ctrl+space, or space to get a list of attribute choices for that tag.
+To add additional attributes to an existing element tag, position the cursor within the opening tag, press ctrl+space, or space to get a list of attribute choices for that tag.
 
 ![image](https://user-images.githubusercontent.com/72815523/233679162-37b78d10-10dc-4316-86d1-1460d760e58d.png)
 
