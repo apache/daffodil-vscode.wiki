@@ -210,6 +210,8 @@ After selecting a file to edit, there will be a table with controls at the top o
 
 The first section of the table is called `File Metrics` and it contains the path of the file being edited, its initial size in bytes, and the size as the file is being edited.  When changes are committed, the `Save` button will become enabled, allowing the changes to be saved to file.
 
+<img width="400" src="images/DE-filemetrics.png"/>
+
 The second section of the table is called `Search`, and it allows for Searching of byte sequences in the given `Edit Encoding`.  If the `Edit Encoding` can be case-insensitive, a `Case Insensitive` checkbox will be displayed allowing for that option to be enabled.  The found sequences can be examined using the `Prev` and `Next` buttons found in this section.  Found sequences can also be replaced in the given `Edit Encoding` by filling in a replacement sequence.  Currently *all* the sequences will be replaced.
 
 <img width="800" src="images/DE-search.png"/>
