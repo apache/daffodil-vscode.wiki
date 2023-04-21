@@ -111,7 +111,21 @@ Select a choice and press ctrl+space will supply a list of choices available in 
 
 The discriminator test dfdl attribute doesn’t have a specific list of choices. Press tab to exit the double quotes. The cursor will be positioned immediately after the ending double quote.
 
+![image](https://user-images.githubusercontent.com/72815523/233679069-cc5973d3-06cd-4a41-994a-2c8ccb3a7a3f.png)
 
+To add additional attributes to a prior existing element tag, position the cursor within the opening tag, press ctrl+space, or space to get a list of attribute choices for that tag.
+
+![image](https://user-images.githubusercontent.com/72815523/233679162-37b78d10-10dc-4316-86d1-1460d760e58d.png)
+
+Adding a new line anywhere in the schema and pressing ctrl+space will provide a list of choices available between the tags at the current position.
+
+![image](https://user-images.githubusercontent.com/72815523/233679238-443cc4d2-c0a6-45df-87b3-8ed5db3b185a.png)
+
+If a closing tag is deleted or missing, type ‘>’ to re-add the closing tag at the cursor position.
+
+![image](https://user-images.githubusercontent.com/72815523/233679358-b873ebde-b8f4-4715-a259-481dbbeea175.png)
+
+The closing tag will be re-added and cursor will be placed at the end of the line.
 
 ### Daffodil Data Parse Debugger
 
