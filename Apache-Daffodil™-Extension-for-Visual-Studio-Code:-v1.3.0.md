@@ -28,7 +28,7 @@ Open a schema file in the editor and set the language mode to dfdl located in th
 
 ![image](https://user-images.githubusercontent.com/72815523/233675776-91f00665-c274-45d6-b280-534dbf6df80c.png)
 
-You may also press ctrl+shfit+p, type in enter language mode, and then select dfdl from the list of available languages.
+Click the language in the bottom right of the status bar or type Ctrl+Shfit+p and enter language mode, then select dfdl from the list of available languages.
 
 ![image](https://user-images.githubusercontent.com/72815523/233676375-931f82ee-3ec3-4bac-8563-f6aa09d077d2.png)
 
@@ -77,11 +77,11 @@ Closing a tag with a ‘>’ will normally result in a closing tag on a new line
 
 ![image](https://user-images.githubusercontent.com/72815523/233677700-6a991a1c-cdcc-4e49-b858-fd4050b8d6e1.png)
 
-Press ctrl+space on the empty line to get A list of element choices available between sequence tags.
+Press ctrl+space on the empty line to get a list of element choices available between sequence tags.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677788-b2b4a70a-9a21-4325-ab54-d3d03d7bcbec.png)
 
-Select a choice by pressing enter. In this example. enter an element name value and press tab to exit the double quotes. The name attribute doesn’t have a specific list of choices.
+Select a choice by pressing enter. In this example, the attribute name was selected and a value for name entered. Press tab to exit the double quotes. The name attribute doesn’t have a specific list of choices.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677861-355ba812-13e0-4fc9-b69b-2ddc9174ad34.png)
 
@@ -97,15 +97,15 @@ On the new line press ctrl+space to get a list of element choices for the elemen
 
 ![image](https://user-images.githubusercontent.com/72815523/233678136-d666f8f1-1144-4bfa-ae1d-f66cc364a5c9.png)
 
-Select a choice and press ctrl+space to get list of choices for this annotation tag.
+Select a choice and press ctrl+space to get list of choices for the selected annotation tag.
 
 ![image](https://user-images.githubusercontent.com/72815523/233678219-84bfd78f-807e-42d4-8c18-e7a38437f86d.png)
 
-Select a choice and press ctrl+space will supply a list of choices available in that tag set.
+Select a choice and press ctrl+space to supply a list of choices available in that tag set.
 
 ![image](https://user-images.githubusercontent.com/72815523/233678327-a3187b07-40cc-4d5d-97ec-3d467595f611.png)
 
-Select a choice and press ctrl+space will supply a list of choices available in that tag set.
+Select a choice and press ctrl+space to supply a list of choices available in that tag set.
 
 ![image](https://user-images.githubusercontent.com/72815523/233678437-c70f43d6-3c6b-49d1-a42f-a3571353555a.png)
 
