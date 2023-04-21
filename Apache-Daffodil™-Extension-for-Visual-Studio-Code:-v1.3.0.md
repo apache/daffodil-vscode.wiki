@@ -24,11 +24,11 @@ Install the Apache Daffodil VS Code Extension from the VS Code Marketplace.
 
 ![image](https://user-images.githubusercontent.com/72815523/233675615-96ff35d2-16a3-487d-9c31-4d2dc50f31cb.png)
 
-Open a schema file in the editor and set the language mode to dfdl located in the bottom right corner. 
+Open a schema file in the editor and set the language mode located in the bottom right corner to dfdl. 
 
 ![image](https://user-images.githubusercontent.com/72815523/233675776-91f00665-c274-45d6-b280-534dbf6df80c.png)
 
-Click the language in the bottom right of the status bar or type Ctrl+Shfit+p and enter language mode, then select dfdl from the list of available languages.
+Click the language in the bottom right of the status bar or type Ctrl+Shift+p and enter 'language mode', then select dfdl from the list of available languages.
 
 ![image](https://user-images.githubusercontent.com/72815523/233676375-931f82ee-3ec3-4bac-8563-f6aa09d077d2.png)
 
