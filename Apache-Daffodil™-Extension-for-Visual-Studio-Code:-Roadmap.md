@@ -188,6 +188,8 @@ This command will start the Daffodil process in run mode.  This command will pro
 
 **10.2 Matching tags within the dfdl schema need to be highlighted.**
 
+**10.3 XPath expressions embedded within dfdl schema should be highlighted.**
+
 ***
 
 ## Release Plan (Proposed)
