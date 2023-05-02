@@ -180,6 +180,8 @@ This command will start the Daffodil process in run mode.  This command will pro
 
 **9.7 IntelliSense needs to supply a closing tag when a closing tag is missing.**
 
+**9.8 IntelliSense suggestions need to work when attributes are split on multiple lines.**
+
 ### DFDL Schema Syntax Colorization (SYN)
 
 **10.1 Provide DFDL syntax colorization.**
