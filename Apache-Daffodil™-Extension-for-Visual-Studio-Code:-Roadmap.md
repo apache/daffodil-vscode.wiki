@@ -62,6 +62,8 @@ Hex and binary representations for both viewing and editing.
 
 **4.5 The data editor needs to provide configurable endianness properties for viewport rendering.**  Configuring big or little endian for a viewport.
 
+**4.6 Ability to represent data where MSB or LSB bit can be the first bit displayed.** Ability to view and edit bytes represented in binary where the most significant bit can be the first bit of the byte, or the last bit of the byte.
+
 ### 5. Editing (EDT)
 
 **5.1 The data editor needs to implement inline editing within a viewport.**  The viewport will support mouse and keyboard interaction to initiate editing a value.
