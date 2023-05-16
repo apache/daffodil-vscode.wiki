@@ -404,7 +404,7 @@ Users can update settings for the Data Editor using the launch config file (`.vs
                 "logFile": "/tmp/dataEditor-9001.log",
                 "logLevel": "debug"
             }
-        },
+        }
     ]
 }
 ```
