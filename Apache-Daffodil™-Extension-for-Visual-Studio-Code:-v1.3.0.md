@@ -389,6 +389,36 @@ The Data Editor supports light and dark modes.  The mode is determined by the VS
 <img width="800" src="images/Theme-selection.png"/>
 <img width="800" src="images/DE-light-theme.png"/>
 
+### Data Editor Launch Settings
+
+Users can update settings for the Data Editor using the launch config file (`.vscode/launch.json`). The way to add these settings is by doing something like:
+
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            ...
+            "dataEditor": {
+                "port": 9001,
+                "logFile": "/tmp/dataEditor-9001.log",
+                "logLevel": "debug"
+            }
+        },
+    ]
+}
+```
+
+If one or more of these items are not set, the will use their default values. Below are the default values:
+
+```json
+"dataEditor": {
+    "port": 9000,
+    "logFile": "${workspaceFolder}/dataEditor-${omegaEditPort}.log",
+    "logLevel": "info"
+}
+```
+
 ### Data Editor Limitations in v1.3.0
 
 1. The current editing limit is 1,000,000 bytes.  This is due to the amount of memory it takes to encode and display all the bytes in the viewports.
