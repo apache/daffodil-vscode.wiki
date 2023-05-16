@@ -111,6 +111,6 @@ If the updates are not GitHub CI action updates, then additional scrutiny is req
 
 ## Monitoring Project Status
 
-Milestone-level project status for can be monitored using the [Projects tab](https://github.com/apache/daffodil-vscode/projects) in the GitHub repository.
+Milestone-level project status can be monitored using the [Projects tab](https://github.com/apache/daffodil-vscode/projects) in the [Project's GitHub repository](https://github.com/apache/daffodil-vscode).
 
 ---
