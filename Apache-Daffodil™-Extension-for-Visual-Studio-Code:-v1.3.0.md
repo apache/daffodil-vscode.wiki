@@ -18,6 +18,60 @@ DFDL is rich and complex.  Developers using modern code editors expect some degr
 
 The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up DFDL Schema development by reducing keyboard input, memorization by the developer, and typos.
 
+### Daffodil Data Parse Debugger
+
+The Apache Daffodil™ Extension for Visual Studio Code provides a Daffodil Data Parse Debugger which enables the developer to carefully control the execution of Apache Daffodil™ parse operations.  Given a DFDL Schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined location, known as a break point, in the DFDL Schema.  What is particularly helpful is that the developer can watch the parsed output, known as the "infoset", as it’s being created by the parser, and see where the parser is parsing in the data file.  This enables the developer to quickly discover and correct issues, improving DFDL Schema development and testing cycles.
+
+### Data Editor
+
+<img width="800" src="images/DE-brief.png" alt="Data Editor">
+
+The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
+
+# Prerequisites
+
+This guide assumes VS Code and a Java Runtime Environment (Java 8 or greater) are installed.
+
+* [Install VS Code](https://code.visualstudio.com/download)
+* [Install Java Runtime 8 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
+* On Linux, glibc 2.31 or greater is required
+
+# Installing the Apache Daffodil™ Extension for Visual Studio Code
+
+The Apache Daffodil™ Extension for Visual Studio Code can be installed using one of two methods.
+
+## Option 1: Install the Apache Daffodil™ Extension for Visual Studio Code From the Visual Studio Code Extension Marketplace
+
+The Apache Daffodil™ Extension for Visual Studio Code is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
+
+## Option 2: Install the Latest .Vsix File From the Apache Daffodil™ Extension for Visual Studio Code Release Page
+
+The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the Apache Daffodil™ Extension for Visual Studio Code [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
+
+  * Using the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
+  * Using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file.
+
+# DFDL Schema Authoring Using Code Completion
+
+## Set the Editor to "dfdl" mode
+
+Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), the editor needs to be informed specifically that DFDL mode is desired over the more general XML mode.  The mode is selected in the status bar at the bottom of the editor window.
+
+## DFDL Schema Authoring Features
+
+Auto suggest is triggered using `control space` or typing the beginning characters of an item.  Typing one or more unique characters will further limit the results.
+
+📝 **NOTE:** Intellisense is *context aware*, so there is no need to begin a block with `<`, just start typing the tag name and code completion will automatically handle it as appropriate.
+
+Code completion can be used to add a schema block, with just a couple of keystrokes.  Code completion can make short work out of completing a DFDL Format Block, offering context-sensitive suggestions attribute values.
+
+The `>` or `/` characters are used to close XML tags.  Use `tab` to select an item from the drop down and to exit double quotes.
+
+Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`.
+
+The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions.
+
+
 ![image](https://user-images.githubusercontent.com/72815523/233675278-db394389-30b3-4925-aa70-3167fdcb6826.png)
 
 Install the Apache Daffodil VS Code Extension from the VS Code Marketplace.
@@ -126,59 +180,6 @@ If a closing tag is deleted or missing, type ‘>’ to re-add the closing tag a
 ![image](https://user-images.githubusercontent.com/72815523/233679358-b873ebde-b8f4-4715-a259-481dbbeea175.png)
 
 The closing tag will be re-added and cursor will be placed at the end of the line.
-
-### Daffodil Data Parse Debugger
-
-The Apache Daffodil™ Extension for Visual Studio Code provides a Daffodil Data Parse Debugger which enables the developer to carefully control the execution of Apache Daffodil™ parse operations.  Given a DFDL Schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined location, known as a break point, in the DFDL Schema.  What is particularly helpful is that the developer can watch the parsed output, known as the "infoset", as it’s being created by the parser, and see where the parser is parsing in the data file.  This enables the developer to quickly discover and correct issues, improving DFDL Schema development and testing cycles.
-
-### Data Editor
-
-<img width="800" src="images/DE-brief.png" alt="Data Editor">
-
-The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
-
-# Prerequisites
-
-This guide assumes VS Code and a Java Runtime Environment (Java 8 or greater) are installed.
-
-* [Install VS Code](https://code.visualstudio.com/download)
-* [Install Java Runtime 8 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
-* On Linux, glibc 2.31 or greater is required
-
-# Installing the Apache Daffodil™ Extension for Visual Studio Code
-
-The Apache Daffodil™ Extension for Visual Studio Code can be installed using one of two methods.
-
-## Option 1: Install the Apache Daffodil™ Extension for Visual Studio Code From the Visual Studio Code Extension Marketplace
-
-The Apache Daffodil™ Extension for Visual Studio Code is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
-
-## Option 2: Install the Latest .Vsix File From the Apache Daffodil™ Extension for Visual Studio Code Release Page
-
-The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the Apache Daffodil™ Extension for Visual Studio Code [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
-
-  * Using the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
-  * Using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file.
-
-# DFDL Schema Authoring Using Code Completion
-
-## Set the Editor to "dfdl" mode
-
-Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), the editor needs to be informed specifically that DFDL mode is desired over the more general XML mode.  The mode is selected in the status bar at the bottom of the editor window.
-
-## DFDL Schema Authoring Features
-
-Auto suggest is triggered using `control space` or typing the beginning characters of an item.  Typing one or more unique characters will further limit the results.
-
-📝 **NOTE:** Intellisense is *context aware*, so there is no need to begin a block with `<`, just start typing the tag name and code completion will automatically handle it as appropriate.
-
-Code completion can be used to add a schema block, with just a couple of keystrokes.  Code completion can make short work out of completing a DFDL Format Block, offering context-sensitive suggestions attribute values.
-
-The `>` or `/` characters are used to close XML tags.  Use `tab` to select an item from the drop down and to exit double quotes.
-
-Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`.
-
-The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions.
 
 XPath expressions can be code completed.
 
