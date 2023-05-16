@@ -391,7 +391,7 @@ The Data Editor supports light and dark modes.  The mode is determined by the VS
 
 ### Data Editor Launch Settings
 
-Users can update settings for the Data Editor using the launch config file (`.vscode/launch.json`). The way to add these settings is by doing something like:
+Users can update the settings for the Data Editor using the launch config file (`.vscode/launch.json`). The way to add these settings is by doing something like:
 
 ```json
 {
@@ -409,7 +409,7 @@ Users can update settings for the Data Editor using the launch config file (`.vs
 }
 ```
 
-If one or more of these items are not set, the will use their default values. Below are the default values:
+If one or more of these items are not set, the items will be set to their default values. Below are the default values:
 
 ```json
 "dataEditor": {
