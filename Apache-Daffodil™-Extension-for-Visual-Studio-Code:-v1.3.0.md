@@ -194,10 +194,63 @@ XPath expressions can be code completed.
 # Debugging a DFDL Schema Using the Apache Daffodil™ Extension for Visual Studio Code’s Bundled Daffodil Data Parse Debugger
 
 ## Debug Configuration
-
 Debugging a DFDL Schema needs both the DFDL Schema to use and a data file to parse. Instead of having to select the DFDL Schema and the data file each time from a file picker, a "launch configuration" can be created, which is a JSON description of the debugging session.
 
-To create the launch profile:
+A launch configuration can be created using the Launch Wizard or done manually through the ./vscode/launch.json file
+
+### Launch Wizard Configuration
+The launch wizard can be accessed two ways, either from the edit window when editing a DFDL schema file as shown below
+
+![image](https://github.com/apache/daffodil-vscode/assets/131286323/e0f00513-f4d0-4422-9aef-0cbce919f8c4)
+
+Or it can be accessed through the Command Palette (Ctrl + Shift + P) and search for `Configure launch.json`
+![image](https://github.com/apache/daffodil-vscode/assets/131286323/ed4f9c86-4724-4bf2-a57a-bd6d10305370)
+
+A new tab will be created with the Launch Config Wizard
+
+![image](https://github.com/apache/daffodil-vscode/assets/131286323/38bf5b2d-5d8c-4104-bb18-51137670f042)
+
+![image](https://github.com/apache/daffodil-vscode/assets/131286323/03f8ca56-fb49-4065-b08b-0988ba49ba3c)
+
+Here you can create or edit Daffodil Debugger Config Settings
+ 
+The drop down under `Launch Config` will allow you to create a new config and name it or you can select an already created config from the drop down.
+ 
+The `Daffodil Debugger Classpath` is for additional classpaths that you would like the debugger to retrieve files from. Use ${workspaceFolder} for files in the VS Code workspace, and use absolute paths for files outside of the workspace. 
+
+Under the `Data` section, you can specify an absolute path to the data input file or leave it as a command and the debugger will ask you each time you run it.
+
+The `Debug Server` specifies the port that the debug server should be running on.
+
+The `Infoset Format` gives the user the ability to have their infosets generated as a XML or JSON format.
+
+The `Infoset Output Type` gives the user the ability to specify a destination for their infoset file being a file placed at the path given by the user, printed out in console, or none for no output of an infoset. 
+
+The three checkboxes will open each of the additional views upon running the debugger, those are the
+ 
+`Hex View` – Shows daffodil schema in a datafile-hex view 
+
+`Infoset Diff View` – Shows a side-by-side diff of the previous and current infoset file
+ 
+`Infoset View` – Shows the infoset file being created in real time as the debugger runs 
+
+The `TDML Action` section allows the user to specify whether a TDML file should be generated, appended to the end of a previously created TDML file, or should not be created. 
+
+If set to generate or append, a TDML file name, description, and file path must be given. 
+
+Under `Program`, an absolute path can be given to the DFDL schema file leave it as a command and the debugger will ask you each time you run it.
+
+The `Stop On Entry` checkbox will make the debugger automatically pause after launching. This allows the user to set breakpoints before running the file through.
+
+The `Trace` checkbox enables the logging of the Debug Adapter Protocol.
+
+Under `Data Editor Settings`, there is configurations for [Omega Edit](https://github.com/ctc-oss/omega-edit), here you can specify the port, log file location, and log level.
+
+The `Use Existing Server` check box will enable a connection to a Debug Adapter Protocol (DAP) Server
+
+Once all configurations have been completed, they can be saved and a launch.json file will be created.
+
+### Manual Launch Configuration
 
 1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. There may be existing `configurations`, or it may be empty.
 
