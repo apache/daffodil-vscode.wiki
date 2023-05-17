@@ -10,23 +10,27 @@ The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease th
 
 ## Bundled Tools in the Apache Daffodil™ Extension for Visual Studio Code
 
-### DFDL Syntax Highlighting
+### [DFDL Syntax Highlighting](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.3.0#set-the-editor-to-dfdl-mode)
 
 DFDL is rich and complex.  Developers using modern code editors expect some degree of built-in language support for the language in which they are developing, and DFDL should be no different.  The Apache Daffodil™ Extension for Visual Studio Code provides syntax highlighting to improve the readability and context of the text.  In addition, the syntax highlighting provides feedback to the developer indicating the structure and code appear syntactically correct.
 
-### DFDL Schema Code Completion
+### [DFDL Schema Code Completion](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code%3A-v1.3.0/_edit#dfdl-schema-authoring-using-code-completion)
 
 The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up DFDL Schema development by reducing keyboard input, memorization by the developer, and typos.
 
-### Daffodil Data Parse Debugger
+### [Daffodil Data Parse Debugger](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.3.0#debugging-a-dfdl-schema-using-the-apache-daffodil-extension-for-visual-studio-codes-bundled-daffodil-data-parse-debugger)
 
 The Apache Daffodil™ Extension for Visual Studio Code provides a Daffodil Data Parse Debugger which enables the developer to carefully control the execution of Apache Daffodil™ parse operations.  Given a DFDL Schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined location, known as a break point, in the DFDL Schema.  What is particularly helpful is that the developer can watch the parsed output, known as the "infoset", as it’s being created by the parser, and see where the parser is parsing in the data file.  This enables the developer to quickly discover and correct issues, improving DFDL Schema development and testing cycles.
 
-### Data Editor
+### [Data Editor](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.3.0#data-editor-1)
 
 <img width="800" src="images/DE-brief.png" alt="Data Editor">
 
 The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
+
+### [Daffodil Test Data Markup Language (TDML)](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.3.0#tdml-support)
+
+The Apache Daffodil™ Extension for Visual Studio Code provides TDML support. TDML is a way of specifying a DFDL schema, input test data, and expected result or expected error/diagnostic messages, all self-contained in an XML file. A TDML file is often useful just to ask a question about how something in DFDL works. For example, when uploading files to the daffodil users mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the users mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases. It allows for a level of precision that is often lacking, but also often required when discussing complex data format issues. As such, providing a TDML file along with a bug report is the absolutely best way to demonstrate a problem. You can read more about TDML [here](https://daffodil.apache.org/tdml/) on the Apache Daffodil™ website.
 
 # Prerequisites
 
@@ -270,65 +274,6 @@ Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Lin
 
 Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 
-# TDML Support
-
-When uploading files to the mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases.
-
-To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging Session:
-* Open the DFDL Schema file
-* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
-* Once the Command Palette is opened, select the `Daffodil Debug: Generate TDML` command
-* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the location/name for the TDML file.
-
-Once the Daffodil Parse has finished, an infoset and a TDML file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
-
-To Append a new test case to an existing TDML file, use similar steps for Generating a TDML file:
-* Open the DFDL Schema file
-* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
-* Once the Command Palette is opened, select the `Daffodil Debug: Append TDML` command
-* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the TDML file
-
-Once the Daffodil Parse has finished, an infoset will be created, and a test case will be added to the existing TDML file. The TDML test case name OR description can be shared between test cases, but no two test cases should share TDML test case names and descriptions. To create an archive for a TDML file with multiple test cases, the same guidelines for creating an archive from a TDML file created from a 'Generate TDML' operation should be followed. All DFDL schema files, input data files, the TDML file, and, optionally, the infosets should be added to the archive. Additionally, any directory structure should be preserved in the archive to allow for the relative paths in the TDML file to be resolved.
-
-When running a zip archive created from another user, extract the archive into your workspace folder. If there is an infoset in the zip archive that you wish to compare with your infoset, make sure that the infoset from the zip archive is not located at the same place as the default infoset for the Daffodil Parse that will be run when executing a test case from the TDML file. This is because the Daffodil Parse run by executing the TDML test case uses the default location for its infoset and will overwrite anything that already exists there.
-
-To Execute a test case from a TDML file, use the following steps:
-* Open a DFDL Schema file
-* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
-* Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command
-* From there, you will be asked to provide the TDML file, TDML test case name, and TDML test case description
-
-A Daffodil Parse will then be launched. The DFDL Schema file and input data file to be used is determined by the selected test case in the TDML file. The infoset that is generated from this parse can optionally be compared to an infoset included in the zip archive the TDML file was extracted from.
-
-## Sample TDML File
-
-A TDML file is comprised of Test Cases. Each test case describes a DFDL parse operation and points to the inputs and outputs of the DFDL parse operation.
-Inputs - DFDL Schema file and input data file
-Outputs - Infoset file
-
-Additionally, each Test Case should be uniquely identified by the combination of its name and description. Currently, this is not enforced, and any duplications will never be selectable by the TDML Execute operation.
-
-Below is a Sample TDML file with a single Test Case along with XPath expressions describing where each item can be found inside of a Test Case. 
-
-```xml
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<ns1:testSuite xmlns:ns1="http://www.ibm.com/xmlns/dfdl/testData" xmlns:ns2="http://www.ogf.org/dfdl/dfdl-1.0/" xmlns:ns3="urn:ogf:dfdl:2013:imp:daffodil.apache.org:2018:ext" xmlns:ns4="http://www.ogf.org/dfdl/dfdl-1.0/extensions" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ns6="urn:ogf:dfdl:2013:imp:daffodil.apache.org:2018:int" suiteName="Default Test Case" defaultRoundTrip="onePass">
-  <ns1:parserTestCase name="Default Test Case" root="file" model="png.dfdl.xsd" roundTrip="onePass" description="Generated by DFDL VSCode Extension">
-    <ns1:document>
-      <ns1:documentPart type="file">di4zg8Kie.png</ns1:documentPart>
-    </ns1:document>
-    <ns1:infoset>
-      <ns1:dfdlInfoset type="file">png-infoset.xml</ns1:dfdlInfoset>
-    </ns1:infoset>
-  </ns1:parserTestCase>
-</ns1:testSuite>
-```
-`/ns1:testSuite/ns1:parserTestCase/@model` contains the relative path to the DFDL Schema file. This path is relative to the location of the TDML file  
-`/ns1:testSuite/ns1:parserTestCase/@name` contains the name of the Test Case  
-`/ns1:testSuite/ns1:parserTestCase/@description` contains a description of the Test Case  
-`/ns1:testSuite/ns1:parserTestCase/ns1:document/ns1:documentPart/text()` contains the relative path to the input data file. This path is relative to the location of the TDML file  
-`/ns1:testSuite/ns1:parserTestCase/ns1:infoset/ns1:dfdlInfoset/text()` contains the relative path to the infoset file created with the parameters of this test case. This path is relative to the location of the TDML file  
-
 ## Data Editor
 
 This version of the Apache Daffodil™ Extension for Visual Studio Code includes a new Data Editor.  To use the Data Editor, open the VS Code command palette and select `Daffodil Debug: Data Editor`.
@@ -419,6 +364,63 @@ If one or more of these items are not set, the items will be set to their defaul
     "logLevel": "info"
 }
 ```
+
+# TDML Support
+
+To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging Session:
+* Open the DFDL Schema file
+* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+* Once the Command Palette is opened, select the `Daffodil Debug: Generate TDML` command
+* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the location/name for the TDML file.
+
+Once the Daffodil Parse has finished, an infoset and a TDML file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
+
+To Append a new test case to an existing TDML file, use similar steps for Generating a TDML file:
+* Open the DFDL Schema file
+* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+* Once the Command Palette is opened, select the `Daffodil Debug: Append TDML` command
+* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the TDML file
+
+Once the Daffodil Parse has finished, an infoset will be created, and a test case will be added to the existing TDML file. The TDML test case name OR description can be shared between test cases, but no two test cases should share TDML test case names and descriptions. To create an archive for a TDML file with multiple test cases, the same guidelines for creating an archive from a TDML file created from a 'Generate TDML' operation should be followed. All DFDL schema files, input data files, the TDML file, and, optionally, the infosets should be added to the archive. Additionally, any directory structure should be preserved in the archive to allow for the relative paths in the TDML file to be resolved.
+
+When running a zip archive created from another user, extract the archive into your workspace folder. If there is an infoset in the zip archive that you wish to compare with your infoset, make sure that the infoset from the zip archive is not located at the same place as the default infoset for the Daffodil Parse that will be run when executing a test case from the TDML file. This is because the Daffodil Parse run by executing the TDML test case uses the default location for its infoset and will overwrite anything that already exists there.
+
+To Execute a test case from a TDML file, use the following steps:
+* Open a DFDL Schema file
+* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+* Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command
+* From there, you will be asked to provide the TDML file, TDML test case name, and TDML test case description
+
+A Daffodil Parse will then be launched. The DFDL Schema file and input data file to be used is determined by the selected test case in the TDML file. The infoset that is generated from this parse can optionally be compared to an infoset included in the zip archive the TDML file was extracted from.
+
+## Sample TDML File
+
+A TDML file is comprised of Test Cases. Each test case describes a DFDL parse operation and points to the inputs and outputs of the DFDL parse operation.
+Inputs - DFDL Schema file and input data file
+Outputs - Infoset file
+
+Additionally, each Test Case should be uniquely identified by the combination of its name and description. Currently, this is not enforced, and any duplications will never be selectable by the TDML Execute operation.
+
+Below is a Sample TDML file with a single Test Case along with XPath expressions describing where each item can be found inside of a Test Case. 
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns1:testSuite xmlns:ns1="http://www.ibm.com/xmlns/dfdl/testData" xmlns:ns2="http://www.ogf.org/dfdl/dfdl-1.0/" xmlns:ns3="urn:ogf:dfdl:2013:imp:daffodil.apache.org:2018:ext" xmlns:ns4="http://www.ogf.org/dfdl/dfdl-1.0/extensions" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ns6="urn:ogf:dfdl:2013:imp:daffodil.apache.org:2018:int" suiteName="Default Test Case" defaultRoundTrip="onePass">
+  <ns1:parserTestCase name="Default Test Case" root="file" model="png.dfdl.xsd" roundTrip="onePass" description="Generated by DFDL VSCode Extension">
+    <ns1:document>
+      <ns1:documentPart type="file">di4zg8Kie.png</ns1:documentPart>
+    </ns1:document>
+    <ns1:infoset>
+      <ns1:dfdlInfoset type="file">png-infoset.xml</ns1:dfdlInfoset>
+    </ns1:infoset>
+  </ns1:parserTestCase>
+</ns1:testSuite>
+```
+`/ns1:testSuite/ns1:parserTestCase/@model` contains the relative path to the DFDL Schema file. This path is relative to the location of the TDML file  
+`/ns1:testSuite/ns1:parserTestCase/@name` contains the name of the Test Case  
+`/ns1:testSuite/ns1:parserTestCase/@description` contains a description of the Test Case  
+`/ns1:testSuite/ns1:parserTestCase/ns1:document/ns1:documentPart/text()` contains the relative path to the input data file. This path is relative to the location of the TDML file  
+`/ns1:testSuite/ns1:parserTestCase/ns1:infoset/ns1:dfdlInfoset/text()` contains the relative path to the infoset file created with the parameters of this test case. This path is relative to the location of the TDML file  
 
 ### Data Editor Limitations in v1.3.0
 
