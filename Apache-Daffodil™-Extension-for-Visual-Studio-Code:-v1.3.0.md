@@ -55,7 +55,12 @@ The latest `.vsix` (the file extension used for VS Code extensions) file can als
   * Using the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
   * Using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file.
 
+<details open>
+<summary>
+
 # DFDL Schema Authoring Using Code Completion
+</summary>
+<br>
 
 ## Set the Editor to "dfdl" mode
 
@@ -190,8 +195,14 @@ XPath expressions can be code completed.
 ## Known Issues With Code Completion
 
 1. The Apache Daffodil™ Extension for Visual Studio Code uses a clunky method to auto complete curly braces within quotes. It is anticipated that this will be better addressed in the future. The auto complete method blocks suggestions while typing between the beginning quote, opening curly brace and the closing curly brace, ending quote.
+</details>
 
-# Debugging a DFDL Schema Using the Apache Daffodil™ Extension for Visual Studio Code’s Bundled Daffodil Data Parse Debugger
+<details open>
+<summary>
+
+# Debugging a DFDL Schema Using Data Parse Debugger
+</summary>
+<br>
 
 ## Debug Configuration
 Debugging a DFDL Schema needs both the DFDL Schema to use and a data file to parse. Instead of having to select the DFDL Schema and the data file each time from a file picker, a "launch configuration" can be created, which is a JSON description of the debugging session.
@@ -327,7 +338,16 @@ Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Lin
 
 Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 
-## Data Editor
+</details>
+
+
+<details open>
+<summary>
+
+# Data Editor
+</summary>
+<br>
+
 
 This version of the Apache Daffodil™ Extension for Visual Studio Code includes a new Data Editor.  To use the Data Editor, open the VS Code command palette and select `Daffodil Debug: Data Editor`.
 
@@ -418,7 +438,28 @@ If one or more of these items are not set, the items will be set to their defaul
 }
 ```
 
+### Data Editor Limitations in v1.3.0
+
+1. The current editing limit is 1,000,000 bytes.  This is due to the amount of memory it takes to encode and display all the bytes in the viewports.
+
+2. Only one Data Editor instance can be opened at one time.
+
+3. Viewport selections do not persist when they lose focus.  This is a limitation of implementing the display viewports using textarea elements.
+
+4. Currently Replace will replace *all instances* of the given search pattern with the replacement pattern. 
+
+As of v1.3.0, this feature is *minimally viable* and will be improving over time.  Expect these limitations to be removed in the next release.
+
+📝 Note: The non-printable font being used (░) may appear different on different platforms and OS/font configurations.
+
+</details>
+
+<details open>
+<summary>
+
 # TDML Support
+</summary>
+<br>
 
 To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging Session:
 * Open the DFDL Schema file
@@ -474,20 +515,7 @@ Below is a Sample TDML file with a single Test Case along with XPath expressions
 `/ns1:testSuite/ns1:parserTestCase/@description` contains a description of the Test Case  
 `/ns1:testSuite/ns1:parserTestCase/ns1:document/ns1:documentPart/text()` contains the relative path to the input data file. This path is relative to the location of the TDML file  
 `/ns1:testSuite/ns1:parserTestCase/ns1:infoset/ns1:dfdlInfoset/text()` contains the relative path to the infoset file created with the parameters of this test case. This path is relative to the location of the TDML file  
-
-### Data Editor Limitations in v1.3.0
-
-1. The current editing limit is 1,000,000 bytes.  This is due to the amount of memory it takes to encode and display all the bytes in the viewports.
-
-2. Only one Data Editor instance can be opened at one time.
-
-3. Viewport selections do not persist when they lose focus.  This is a limitation of implementing the display viewports using textarea elements.
-
-4. Currently Replace will replace *all instances* of the given search pattern with the replacement pattern. 
-
-As of v1.3.0, this feature is *minimally viable* and will be improving over time.  Expect these limitations to be removed in the next release.
-
-📝 Note: The non-printable font being used (░) may appear different on different platforms and OS/font configurations.
+</details>
 
 # Reporting Problems and Requesting New Features
 
