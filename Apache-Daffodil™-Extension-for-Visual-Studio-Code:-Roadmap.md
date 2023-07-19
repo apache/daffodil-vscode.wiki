@@ -208,7 +208,7 @@ The release numbering is also subject to change.
 | 1.3.1 <br /> Target: August, 2023 | ❌ Not yet |Refinement of DFDL auto-completion (aka, "Intellisense"), Data editor large file support, mode simplification, incremental search and replace, updates to views and selections, multitasking support, data profiler, content discovery and editing additions | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.3.1) |
 | 1.4.0 <br /> Target: October, 2023  | ❌ Not yet | Breakpoints can be set at data offsets and debugging can start and stop at specified offsets. Test coverage, dependencies, user testing, packaging, documentation updates, CI release process, release candidates, voting, approval, release, publication, and advertising. | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.4.0) |
 
-## Beyond 2.0.0:
+## Beyond 1.4.0:
 
 Support for:
 
