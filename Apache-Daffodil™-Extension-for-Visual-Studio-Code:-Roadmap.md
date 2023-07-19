@@ -4,7 +4,7 @@
 
 ***
 
-## Important Ideas on the Future of the Apache Daffodil™ Extension for Visual Studio Code
+## The Future of the Apache Daffodil™ Extension for Visual Studio Code
 
 While the most recent release of the Apache Daffodil™ Extension for Visual Studio Code focused on the schema and the infoset, the theme of the next version will place additional emphasis on the input data.  The input data could be any kind of file, with different byte sizes, byte ordering, and alignments, so having robust hex editing capabilities is important.
 
