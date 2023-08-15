@@ -24,7 +24,7 @@ The Apache Daffodil™ Extension for Visual Studio Code provides a Daffodil Data
 
 ### Data Editor
 
-<img width="800" src="images/DE-brief.png" alt="Data Editor">
+<img width="800" src="images/v1.3.1/DE-brief.png" alt="Data Editor">
 
 The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
 
@@ -202,15 +202,19 @@ A notification message will appear that informs where the Data Editor will write
 
 Once the extension is connected to the server, the bottom left corner of the Data Editor shows the version of the Ωedit server powering the editor, and the port its connected to.  Hovering over the filled circle shows the CPU load average, the memory usage of the server in bytes, the server session count, the server uptime measured in seconds, and the round trip latency measured in milli-seconds.
 
-<img width="800" src="images/DE-heartbeat.png"/>
+<img width="800" src="images/v1.3.1/DE-heartbeat.png"/>
 
 After selecting a file to edit, there will be a table with controls at the top of the Data Editor.
 
-<img width="800" src="images/DE-top-controls.png"/>
+<img width="800" src="images/v1.3.1/DE-top-controls.png"/>
 
-The first section of the table is called `File Metrics` and it contains the path of the file being edited, its initial size in bytes, and the size as the file is being edited.  When changes are committed, the `Save` button will become enabled, allowing the changes to be saved to file.
+The first section of the table is called `File Metrics` and it contains the path of the file being edited, its initial size in bytes, the size as the file is being edited, and the detected Content Type.  When changes are committed, the `Save` button will become enabled, allowing the changes to be saved to file.  The `Redo` and `Undo` buttons will redo and undo edit change transactions that have been applied.  The `Revert All` button will revert all edit changes that have been applied since the file was opened.  The `Profile` button will open the `Data Profiler` and allow profiling of all or a portion of the edited file.
 
-<img width="400" src="images/DE-filemetrics.png"/>
+<img width="400" src="images/v1.3.1/DE-filemetrics.png"/>
+
+The `Data Profiler` allows for byte frequency profiling of all or a section of the file starting at an editable start offset and ending at an editable end offset, or an editable length of bytes.  The offsets and lengths will use the chosen `Address Radix`.  The frequency scale can be either `Linear` or `Logrithmic`.  The frequency data can be downloaded as a CSV file using the `Profile as CSV` button.  Click anywhere outside the `Data Profiler` to close it.
+
+<img width="400" src="images/v1.3.1/DE-profiler.png"/>
 
 The second section of the table is called `Search`, and it allows for Searching of byte sequences in the given `Edit Encoding`.  If the `Edit Encoding` can be case-insensitive, a `Case Insensitive` checkbox will be displayed allowing for that option to be enabled.  The found sequences can be examined using the `Prev` and `Next` buttons found in this section.  Found sequences can also be replaced in the given `Edit Encoding` by filling in a replacement sequence.  Currently *all* the sequences will be replaced.
 
