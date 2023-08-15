@@ -216,11 +216,11 @@ The `Data Profiler` allows for byte frequency profiling of all or a section of t
 
 <img width="400" src="images/v1.3.1/DE-profiler.png"/>
 
-The second section of the table is called `Search`, and it allows for Searching of byte sequences in the given `Edit Encoding`.  If the `Edit Encoding` can be case-insensitive, a `Case Insensitive` checkbox will be displayed allowing for that option to be enabled.  The found sequences can be examined using the `Prev` and `Next` buttons found in this section.  Found sequences can also be replaced in the given `Edit Encoding` by filling in a replacement sequence.  Currently *all* the sequences will be replaced.
+The second section of the table is called `Search`, and it allows for Searching of byte sequences in the given `Edit Encoding`.  If the `Edit Encoding` can be case-insensitive, a `Case Insensitive` toggle (located inside the `Search` input box) will be displayed allowing for that option to be enabled.  The found sequences can be examined using the `First`, `Prev`, `Next`, and `Last` buttons found in this section.  The search can be canceled using the `Cancel` button.  Found sequences can also be replaced in the given `Edit Encoding` by filling in a replacement sequence.
 
-<img width="800" src="images/DE-search.png"/>
+<img width="800" src="images/v1.3.1/DE-search.png"/>
 <br/>
-<img width="800" src="images/DE-replace.png"/>
+<img width="800" src="images/v1.3.1/DE-replace.png"/>
 
 The third section of the table is called `Settings`, and it allows for toggling the `Byte Edit Mode` from `Single` to `Multiple`.
 
@@ -253,21 +253,21 @@ Regardless of the `Byte Edit Mode`, changes can be Undoed and Redone using the `
 The Data Editor supports light and dark modes.  The mode is determined by the VSCode theme.  If the VSCode theme is set to a light theme, the Data Editor will be in light mode.  If the VSCode theme is set to a dark theme, the Data Editor will be in dark mode.
 
 <img width="800" src="images/Theme-selection.png"/>
-<img width="800" src="images/DE-light-theme.png"/>
+<img width="800" src="images/v1.3.1/DE-light-theme.png"/>
 
-### Data Editor Limitations in v1.3.0
+### Data Editor Limitations in v1.3.1
 
-1. The current editing limit is 1,000,000 bytes.  This is due to the amount of memory it takes to encode and display all the bytes in the viewports.
+1. The current profiling length limit is 10,000,000 (10M) bytes.
 
-2. Only one Data Editor instance can be opened at one time.
+# Known Issues in v1.3.1
 
-3. Viewport selections do not persist when they lose focus.  This is a limitation of implementing the display viewports using textarea elements.
+1. In `Single Byte Editing Mode`, there is no `Insert Left` button when the cursor is at the _beginning_ of the file, and there is no `Insert Right` button when the cursor is at the _end_ of the file.  There are three workarounds for this limitation:
 
-4. Currently Replace will replace *all instances* of the given search pattern with the replacement pattern. 
-
-As of v1.3.0, this feature is *minimally viable* and will be improving over time.  Expect these limitations to be removed in the next release.
-
-📝 Note: The non-printable font being used (░) may appear different on different platforms and OS/font configurations.
+   1. Instead of using the `Single Byte Editing Mode` buttons, use the keybindings (`CTRL-ENTER` for `Insert Left` and `SHIFT-ENTER` for `Insert Right`).
+   
+   2. Use `Insert-Right` to insert a byte next to the start of the file, then mode the cursor back to the start of the file and edit the byte.  Use `Insert-Left` to insert a byte next to the end of the file, then move the cursor to the end of the file and edit the byte.
+   
+   3. Use `Multiple Byte Editing Mode` to insert bytes at the beginning or end of the file.
 
 # Reporting Problems and Requesting New Features
 
