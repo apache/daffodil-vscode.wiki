@@ -1,0 +1,281 @@
+![](images/asf-daffodil-logo.svg)
+
+# Apache Daffodil™ Extension for Visual Studio Code
+
+The Apache Daffodil™ Extension for Visual Studio Code is an extension to the Microsoft® Visual Studio Code (VS Code) editor which enables Data Format Description Language (DFDL) syntax highlighting, code completion, and the interactive debugging of DFDL Schema parsing operations using [Apache Daffodil™](https://daffodil.apache.org/).
+
+DFDL is a data modeling language used to describe file formats.  The DFDL language is a subset of eXtensible Markup Language (XML) Schema Definition (XSD).  Just as file formats are rich and complex, so is the modeling language to describe them.  Developing DFDL Schemas can be challenging, requiring a lot of iterative development, and testing.
+
+The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease the burden on DFDL Schema developers, enabling them to develop high quality, DFDL Schemas, in less time.  VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community.  These attributes align well with the Apache Daffodil™ project and the Apache Daffodil™ Extension for Visual Studio Code.
+
+## Bundled Tools in the Apache Daffodil™ Extension for Visual Studio Code
+
+### DFDL Syntax Highlighting
+
+DFDL is rich and complex.  Developers using modern code editors expect some degree of built-in language support for the language in which they are developing, and DFDL should be no different.  The Apache Daffodil™ Extension for Visual Studio Code provides syntax highlighting to improve the readability and context of the text.  In addition, the syntax highlighting provides feedback to the developer indicating the structure and code appear syntactically correct.
+
+### DFDL Schema Code Completion
+
+The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up DFDL Schema development by reducing keyboard input, memorization by the developer, and typos.
+
+### Daffodil Data Parse Debugger
+
+The Apache Daffodil™ Extension for Visual Studio Code provides a Daffodil Data Parse Debugger which enables the developer to carefully control the execution of Apache Daffodil™ parse operations.  Given a DFDL Schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined location, known as a break point, in the DFDL Schema.  What is particularly helpful is that the developer can watch the parsed output, known as the "infoset", as it’s being created by the parser, and see where the parser is parsing in the data file.  This enables the developer to quickly discover and correct issues, improving DFDL Schema development and testing cycles.
+
+### Data Editor
+
+<img width="800" src="images/DE-brief.png" alt="Data Editor">
+
+The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
+
+# Prerequisites
+
+This guide assumes VS Code and a Java Runtime Environment (Java 8 or greater) are installed.
+
+* [Install VS Code](https://code.visualstudio.com/download)
+* [Install Java Runtime 8 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
+* On Linux, glibc 2.31 or greater is required
+
+# Installing the Apache Daffodil™ Extension for Visual Studio Code
+
+The Apache Daffodil™ Extension for Visual Studio Code can be installed using one of two methods.
+
+## Option 1: Install the Apache Daffodil™ Extension for Visual Studio Code From the Visual Studio Code Extension Marketplace
+
+The Apache Daffodil™ Extension for Visual Studio Code is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
+
+## Option 2: Install the Latest .Vsix File From the Apache Daffodil™ Extension for Visual Studio Code Release Page
+
+The latest `.vsix` (the file extension used for VS Code extensions) file can also be downloaded from the Apache Daffodil™ Extension for Visual Studio Code [releases page](https://github.com/apache/daffodil-vscode/releases) and installed by either:
+
+  * Using the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
+  * Using the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file.
+
+# DFDL Schema Authoring Using Code Completion
+
+## Set the Editor to "dfdl" mode
+
+Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), the editor needs to be informed specifically that DFDL mode is desired over the more general XML mode.  The mode is selected in the status bar at the bottom of the editor window.
+
+## DFDL Schema Authoring Features
+
+Auto suggest is triggered using `control space` or typing the beginning characters of an item.  Typing one or more unique characters will further limit the results.
+
+📝 **NOTE:** Intellisense is *context aware*, so there is no need to begin a block with `<`, just start typing the tag name and code completion will automatically handle it as appropriate.
+
+Code completion can be used to add a schema block, with just a couple of keystrokes.  Code completion can make short work out of completing a DFDL Format Block, offering context-sensitive suggestions attribute values.
+
+The `>` or `/` characters are used to close XML tags.  Use `tab` to select an item from the drop down and to exit double quotes.
+
+Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:simpleTypes`.
+
+The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions.
+
+XPath expressions can be code completed.
+
+## Known Issues With Code Completion
+
+1. The Apache Daffodil™ Extension for Visual Studio Code uses a clunky method to auto complete curly braces within quotes. It is anticipated that this will be better addressed in the future. The auto complete method blocks suggestions while typing between the beginning quote, opening curly brace and the closing curly brace, ending quote.
+
+# Debugging a DFDL Schema Using the Apache Daffodil™ Extension for Visual Studio Code’s Bundled Daffodil Data Parse Debugger
+
+## Debug Configuration
+
+Debugging a DFDL Schema needs both the DFDL Schema to use and a data file to parse. Instead of having to select the DFDL Schema and the data file each time from a file picker, a "launch configuration" can be created, which is a JSON description of the debugging session.
+
+To create the launch profile:
+
+1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. There may be existing `configurations`, or it may be empty.
+
+2. Press `Add Configuration...` and select the `Daffodil Debug - Launch` option.
+
+Once the `launch.json` file has been created it will look something like this
+
+```json
+{
+  "type": "dfdl",
+  "request": "launch",
+  "name": "Ask for file name",
+  "program": "${command:AskForProgramName}",
+  "stopOnEntry": true,
+  "data": "${command:AskForDataName}",
+  "infosetOutput": {
+    "type": "file",
+    "path": "${workspaceFolder}/infoset.xml"
+  },
+  "debugServer": 4711
+}
+```
+
+This default configuration will prompt the user to select the DFDL Schema and data files.  If desired, the "program" and "data" elements can be mapped specifically to the user's files to avoid being prompted each time.
+
+📝 Note: Use `${workspaceFolder}` for files in the VS Code workspace, and use absolute paths for files outside of the workspace.
+
+```json
+{
+  "type": "dfdl",
+  "request": "launch",
+  "name": "DFDL parse: My Data",
+  "program": "${workspaceFolder}/schema.dfdl.xsd",
+  "stopOnEntry": true,
+  "data": "/path/to/my/data",
+  "infosetOutput": {
+    "type": "file",
+    "path": "${workspaceFolder}/infoset.xml"
+  },
+  "debugServer": 4711
+}
+```
+
+## Launch a DFDL Parse Debugging Session
+
+Using the launch profile above a `DFDL parse: My Data` menu item at the top of the `Run and Debug` pane (Command-Shift-D) will display. Then press the `play` button to start the debugging session.
+
+In the Terminal, log output from the DFDL debugger backend service will display.  If something is not working as expected, check the output in this Terminal window for hints.
+
+The DFDL Schema file will also be loaded in VS Code and there should be a visible marking at the beginning where the debugger has paused upon entry to the debugging session. Control the debugger using the available VS Code debugger controls such as `setting breakpoints`, `removing breakpoints`, `continue`, `step over`, `step into`, and `step out`.
+
+## Other Options for Launching a DFDL Parse Debugging Session
+
+* **Option 1:**
+  * Open the DFDL Schema file to debug
+  * From inside the file open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+  * Once the command Palette is opened start typing `Daffodil Debug:`
+    * Option 1 = `Daffodil Debug: Debug File` - This will allow for the user to fully step through the DFDL Schema.  Once fully completed, it will produce an infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
+    * Option 2 = `Daffodil Debug: Run File` - This will run the DFDL Schema, producing the infoset to a file named `SCHEMA-infoset.xml`.
+
+* **Option 2:**
+  * Open the schema file to debug
+  * Click the play button in the top right, two options will be provided:
+    * Option 1 = `Debug File` - This will allow for the user to fully step through the schema (WIP).  Once fully completed, it will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
+    * Option 2 = `Run File` - This will run the DFDL Schema, producing the infoset to a file named `SCHEMA-infoset.xml` which it then opens as well.
+
+## Custom DFDL Debugger Views
+
+### Infoset Tools
+
+Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+
+### Inputstream Hex Viewer
+
+Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+
+# TDML Support
+
+When uploading files to the mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases.
+
+To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging Session:
+* Open the DFDL Schema file
+* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+* Once the Command Palette is opened, select the `Daffodil Debug: Generate TDML` command
+* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the location/name for the TDML file.
+
+Once the Daffodil Parse has finished, an infoset and a TDML file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
+
+To Append a new test case to an existing TDML file, use similar steps for Generating a TDML file:
+* Open the DFDL Schema file
+* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+* Once the Command Palette is opened, select the `Daffodil Debug: Append TDML` command
+* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the TDML file
+
+Once the Daffodil Parse has finished, an infoset will be created, and a test case will be added to the existing TDML file. The TDML test case name OR description can be shared between test cases, but no two test cases should share TDML test case names and descriptions. To create an archive for a TDML file with multiple test cases, the same guidelines for creating an archive from a TDML file created from a 'Generate TDML' operation should be followed. All DFDL schema files, input data files, the TDML file, and, optionally, the infosets should be added to the archive. Additionally, any directory structure should be preserved in the archive to allow for the relative paths in the TDML file to be resolved.
+
+When running a zip archive created from another user, extract the archive into your workspace folder. If there is an infoset in the zip archive that you wish to compare with your infoset, make sure that the infoset from the zip archive is not located at the same place as the default infoset for the Daffodil Parse that will be run when executing a test case from the TDML file. This is because the Daffodil Parse run by executing the TDML test case uses the default location for its infoset and will overwrite anything that already exists there.
+
+To Execute a test case from a TDML file, use the following steps:
+* Open a DFDL Schema file
+* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+* Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command
+* From there, you will be asked to provide the TDML file, TDML test case name, and TDML test case description
+
+A Daffodil Parse will then be launched. The DFDL Schema file and input data file to be used is determined by the selected test case in the TDML file. The infoset that is generated from this parse can optionally be compared to an infoset included in the zip archive the TDML file was extracted from. 
+
+## Data Editor
+
+This version of the Apache Daffodil™ Extension for Visual Studio Code includes a new Data Editor.  To use the Data Editor, open the VS Code command palette and select `Daffodil Debug: Data Editor`.
+
+<img width="800" src="images/DE-cmd-palette.png"/>
+
+A notification message will appear that informs where the Data Editor will write its logs to.  If problems happen, check this log file for clues.
+
+<img width="400" src="images/DE-log-notification.png"/>
+
+Once the extension is connected to the server, the bottom left corner of the Data Editor shows the version of the Ωedit server powering the editor, and the port its connected to.  Hovering over the filled circle shows the CPU load average, the memory usage of the server in bytes, the server session count, the server uptime measured in seconds, and the round trip latency measured in milli-seconds.
+
+<img width="800" src="images/DE-heartbeat.png"/>
+
+After selecting a file to edit, there will be a table with controls at the top of the Data Editor.
+
+<img width="800" src="images/DE-top-controls.png"/>
+
+The first section of the table is called `File Metrics` and it contains the path of the file being edited, its initial size in bytes, and the size as the file is being edited.  When changes are committed, the `Save` button will become enabled, allowing the changes to be saved to file.
+
+<img width="400" src="images/DE-filemetrics.png"/>
+
+The second section of the table is called `Search`, and it allows for Searching of byte sequences in the given `Edit Encoding`.  If the `Edit Encoding` can be case-insensitive, a `Case Insensitive` checkbox will be displayed allowing for that option to be enabled.  The found sequences can be examined using the `Prev` and `Next` buttons found in this section.  Found sequences can also be replaced in the given `Edit Encoding` by filling in a replacement sequence.  Currently *all* the sequences will be replaced.
+
+<img width="800" src="images/DE-search.png"/>
+<br/>
+<img width="800" src="images/DE-replace.png"/>
+
+The third section of the table is called `Settings`, and it allows for toggling the `Byte Edit Mode` from `Single` to `Multiple`.
+
+In `Single` byte edit mode, individual bytes may be *deleted*, *inserted* (to the left or to the right of the selected byte), and *overwritten* in the `Ephemeral Edit Window` that appears when a byte in the `Physical` or `Logical` viewports is clicked.  Mouseover the buttons of the `Ephemeral Edit Window` to determine what each button does.  Mouseover the `Input Box` and it will show the byte offset position in the selected `Address Radix`.  Buttons will become enabled or disabled depending on whether there is valid input in the `Input Box` or not.  Values entered in the `Input Box` must match the format set by the byte display radix when editing bytes in the `Physical` viewport or be in Latin-1 (8-bit ASCII) format when editing bytes in the `Logical` viewport.
+
+<img width="800" src="images/DE-SBM.png"/>
+
+In `Multiple` byte edit mode, a segment of bytes is selected from either the `Physical` or `Logical` viewports, then the selected segment of bytes is edited in the `Edit` viewport using the selected `Edit Encoding`.  Once editing of the selected segment is completed, the `Commit` button is pressed, and the edited segment replaces the selected segment
+
+<img width="800" src="images/DE-MBM.png"/>
+
+Byte addresses can be expressed in hexadecimal, decimal, or octal.  The selected `Address Radix` is also what is used entering an offset into the `Offset` input.  If an offset was entered in the `Offset` input and the `Address Radix` is changed, the offset will automatically be converted into the selected radix.
+
+<img width="800" src="images/DE-offset-hex.png"/>
+<br/>
+<img width="800" src="images/DE-offset-dec.png"/>
+
+In `Single` byte edit mode, byte editing can be done in the `Physical` viewport, or the `Logical` viewport.  The `Physical` viewport shows the bytes as they are stored in the file and can be represented in `Hexadecimal`, `Decimal`, `Octal`, or `Binary` depending on the `Byte Display Radix`.  The `Logical` viewport always shows the bytes as `Latin-1`.  The `Data View` shows the integer and floating point values of the bytes starting at the selected address. The values in the `Data View` will be expressed in the selected `Endianness` (`Little` or `Big`).
+
+<img width="800" src="images/DE-SBM-oct.png"/>
+<img width="800" src="images/DE-SBM-bin.png"/>
+
+In `Multiple` byte edit mode, byte editing can only be done in the `Edit` viewport using a selection of bytes from the `Physical` or `Logical` viewports.  The `Edit` viewport shows the bytes represented in `Hexadecimal`, `Binary`, `ASCII`, `Latin-1`, `UTF-8`, or `UTF-16LE` (UTF-16 Little Endian), depending on the `Edit Encoding`.  Once the editing of that segment is done, the `Commit` button is pressed, and the edited segment replaces the selected segment in the `Physical` and `Logical` viewports.
+
+Regardless of the `Byte Edit Mode`, changes can be Undoed and Redone using the `Undo` and `Redo` buttons.  The `Revert All` button will revert all changes made to the file since it was opened in the Data Editor.
+
+<img width="200" src="images/DE-EditEncoding.png"/>
+<img width="800" src="images/DE-MBM-UTF-8.png"/>
+
+The Data Editor supports light and dark modes.  The mode is determined by the VSCode theme.  If the VSCode theme is set to a light theme, the Data Editor will be in light mode.  If the VSCode theme is set to a dark theme, the Data Editor will be in dark mode.
+
+<img width="800" src="images/Theme-selection.png"/>
+<img width="800" src="images/DE-light-theme.png"/>
+
+### Data Editor Limitations in v1.3.0
+
+1. The current editing limit is 1,000,000 bytes.  This is due to the amount of memory it takes to encode and display all the bytes in the viewports.
+
+2. Only one Data Editor instance can be opened at one time.
+
+3. Viewport selections do not persist when they lose focus.  This is a limitation of implementing the display viewports using textarea elements.
+
+4. Currently Replace will replace *all instances* of the given search pattern with the replacement pattern. 
+
+As of v1.3.0, this feature is *minimally viable* and will be improving over time.  Expect these limitations to be removed in the next release.
+
+📝 Note: The non-printable font being used (░) may appear different on different platforms and OS/font configurations.
+
+# Reporting Problems and Requesting New Features
+
+If problems are encountered or new features are desired, create tickets [here](https://github.com/apache/daffodil-vscode/issues).
+
+# Getting Help
+
+If additional help or guidance on using Daffodil and its tooling is needed, please engage with the community on [mailing lists](https://daffodil.apache.org/community/) and/or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
+
+# Additional Resources
+
+* [Apache Daffodil™ Extension for Visual Studio Code Wiki](https://github.com/apache/daffodil-vscode/wiki)
+* [Apache Daffodil Repository](https://github.com/apache/daffodil)
+
+---
