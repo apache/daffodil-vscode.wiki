@@ -42,7 +42,7 @@ The Apache Daffodil™ Extension for Visual Studio Code can be installed using o
 
 ## Option 1: Install the Apache Daffodil™ Extension for Visual Studio Code From the Visual Studio Code Extension Marketplace
 
-The Apache Daffodil™ Extension for Visual Studio Code is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode).
+The Apache Daffodil™ Extension for Visual Studio Code is available in the [Visual Studio Code Extension Marketplace](https://marketplace.visualstudio.com/vscode). This option is recommended for most users.
 
 ## Option 2: Install the Latest .Vsix File From the Apache Daffodil™ Extension for Visual Studio Code Release Page
 
@@ -212,47 +212,64 @@ The first section of the table is called `File Metrics` and it contains the path
 
 <img width="400" src="images/v1.3.1/DE-filemetrics.png"/>
 
-The `Data Profiler` allows for byte frequency profiling of all or a section of the file starting at an editable start offset and ending at an editable end offset, or an editable length of bytes.  The offsets and lengths will use the chosen `Address Radix`.  The frequency scale can be either `Linear` or `Logrithmic`.  The frequency data can be downloaded as a CSV file using the `Profile as CSV` button.  Click anywhere outside the `Data Profiler` to close it.
+The `Data Profiler` allows for byte frequency profiling of all or a section of the file starting at an editable start offset and ending at an editable end offset, or an editable length of bytes.  The offsets and lengths will use the chosen `Address Radix`.  The frequency scale can be either `Linear` or `Logrithmic`.  The graph can have either an `ASCII` overlay that appears behind the graph, or `None` for no overlay behind the graph.  The frequency data can be downloaded as a Comma Separated Value (CSV) file using the `Profile as CSV` button.  Click anywhere outside the `Data Profiler` to close it.
+
+📝 Note: The maximum length of bytes that can be profiled in this version is capped at 10,000,000 (10M).
 
 <img width="400" src="images/v1.3.1/DE-profiler.png"/>
 
-The second section of the table is called `Search`, and it allows for Searching of byte sequences in the given `Edit Encoding`.  If the `Edit Encoding` can be case-insensitive, a `Case Insensitive` toggle (located inside the `Search` input box) will be displayed allowing for that option to be enabled.  The found sequences can be examined using the `First`, `Prev`, `Next`, and `Last` buttons found in this section.  The search can be canceled using the `Cancel` button.  Found sequences can also be replaced in the given `Edit Encoding` by filling in a replacement sequence.
+The second section of the table is called `Search`, and it allows for seeking to a desired offset and searching of byte sequences in the given `Edit Encoding` in the edited file.  The `Seek` input box uses the selected `Address Radix` as the seek radix. If the `Edit Encoding` can be case-insensitive, a `Case Insensitive` toggle (located inside the `Search` input box) will be displayed allowing for that option to be enabled.  The found sequences can be examined using the `First`, `Prev`, `Next`, and `Last` buttons found in this section.  The search can be canceled using the `Cancel` button.
 
 <img width="800" src="images/v1.3.1/DE-search.png"/>
-<br/>
+
+Found sequences can also be replaced in the given `Edit Encoding` by filling in a replacement sequence and clicking the `Replace...` button.
+
 <img width="800" src="images/v1.3.1/DE-replace.png"/>
 
-The third section of the table is called `Settings`, and it allows for toggling the `Byte Edit Mode` from `Single` to `Multiple`.
+The third section of the table is called `Settings`, and it allows for setting the `Display Radix`, `Edit Encoding`, and `Editing` mode.
 
-In `Single` byte edit mode, individual bytes may be *deleted*, *inserted* (to the left or to the right of the selected byte), and *overwritten* in the `Ephemeral Edit Window` that appears when a byte in the `Physical` or `Logical` viewports is clicked.  Mouseover the buttons of the `Ephemeral Edit Window` to determine what each button does.  Mouseover the `Input Box` and it will show the byte offset position in the selected `Address Radix`.  Buttons will become enabled or disabled depending on whether there is valid input in the `Input Box` or not.  Values entered in the `Input Box` must match the format set by the byte display radix when editing bytes in the `Physical` viewport or be in Latin-1 (8-bit ASCII) format when editing bytes in the `Logical` viewport.
+The `Display Radix` can be one of *Hexadecimal*, *Decimal*, *Octal*, or *Binary*, and will affect the bytes displayed in the `Physical` viewport.
 
-<img width="800" src="images/DE-SBM.png"/>
+The `Edit Encoding` can be one of *Hexadecimal*, *Binary*, *ASCII (7-Bit)*, *Latin-1 (8-bit)*, *UTF-8*, or *UTF-16LE* and will affect the selected bytes being edited in the `Edit` viewport. 
 
-In `Multiple` byte edit mode, a segment of bytes is selected from either the `Physical` or `Logical` viewports, then the selected segment of bytes is edited in the `Edit` viewport using the selected `Edit Encoding`.  Once editing of the selected segment is completed, the `Commit` button is pressed, and the edited segment replaces the selected segment
+<img width="800" src="images/v1.3.1/DE-settings.png">
 
-<img width="800" src="images/DE-MBM.png"/>
+In `Single Byte Edit Mode`, individual bytes may be *deleted*, *inserted* (to the left or to the right of the selected byte), and *overwritten* in the `Single Byte Edit Window` that appears when a byte in the `Physical` or `Logical` viewports is clicked.
 
-Byte addresses can be expressed in hexadecimal, decimal, or octal.  The selected `Address Radix` is also what is used entering an offset into the `Offset` input.  If an offset was entered in the `Offset` input and the `Address Radix` is changed, the offset will automatically be converted into the selected radix.
+Mouseover the buttons of the `Ephemeral Edit Window` to determine what each button does.  Mouseover the `Input Box` and it will show the byte offset position in the `Address Radix` selected radix.  Buttons will become enabled or disabled depending on whether there is valid input in the `Input Box` or not.  Values entered in the `Input Box` must match the format set by the byte `Display Radix` when editing bytes in the `Physical` viewport or be in *Latin-1 (8-bit ASCII)* format when editing bytes in the `Logical` viewport.
 
-<img width="800" src="images/DE-offset-hex.png"/>
+<img width="800" src="images/v1.3.1/DE-SBM-1.png"/>
+
+When clicking on a single byte in either the `Physical` or `Logical` viewports, the `Data Inspector` will populate giving the value of the byte in latin-1, and various integer formats with respect to the selected endianess.  The `Data Inspector` will also show the byte offset position in the `Address Radix` selected radix.  All of the values in the `Data Inspector` are editable by clicking on the value and entering a new value.
+
+<img width="800" src="images/v1.3.1/DE-data_inspector-edit.png"/>
+
+In `Multiple Byte Edit Mode`, a segment of bytes is selected from either the `Physical` or `Logical` viewports, then the selected segment of bytes is edited in the `Edit` viewport using the selected `Edit Encoding`.
+
+<img width="800" src="images/v1.3.1/DE-MBM-edit_encoding.png"/>
+
+Now changes are made in the selected `Edit Encoding`.
+
+<img width="800" src="images/v1.3.1/DE-MBM-1.png"/>
+
+When valid changes have been made to the segment of bytes in the `Edit` viewport, the `Apply` button will become enabled.
+
+<img width="800" src="images/v1.3.1/DE-MBM-2.png"/>
+
+Once editing of the selected segment is completed and is valid, the `Apply` button is pressed, and the edited segment replaces the selected segment.  As with changes made in `Single Byte Mode`, changes in `Multiple Byte Edit Mode` are also applied as edit transactions that can be undone and redone.
+
+<img width="800" src="images/v1.3.1/DE-MBM-apply_change.png"/>
+
+Byte addresses can be expressed in *hexadecimal*, *decimal*, or *octal*.  The selected `Address Radix` is also what is used entering an offset into the `Offset` input and for offsets and length in the `Data Profiler`.  If an offset was entered in the `Offset` input and the `Address Radix` is changed, the offset will automatically be converted into the selected radix.
+
+<img width="800" src="images/v1.3.1/DE-address-hex.png"/>
 <br/>
-<img width="800" src="images/DE-offset-dec.png"/>
-
-In `Single` byte edit mode, byte editing can be done in the `Physical` viewport, or the `Logical` viewport.  The `Physical` viewport shows the bytes as they are stored in the file and can be represented in `Hexadecimal`, `Decimal`, `Octal`, or `Binary` depending on the `Byte Display Radix`.  The `Logical` viewport always shows the bytes as `Latin-1`.  The `Data View` shows the integer and floating point values of the bytes starting at the selected address. The values in the `Data View` will be expressed in the selected `Endianness` (`Little` or `Big`).
-
-<img width="800" src="images/DE-SBM-oct.png"/>
-<img width="800" src="images/DE-SBM-bin.png"/>
-
-In `Multiple` byte edit mode, byte editing can only be done in the `Edit` viewport using a selection of bytes from the `Physical` or `Logical` viewports.  The `Edit` viewport shows the bytes represented in `Hexadecimal`, `Binary`, `ASCII`, `Latin-1`, `UTF-8`, or `UTF-16LE` (UTF-16 Little Endian), depending on the `Edit Encoding`.  Once the editing of that segment is done, the `Commit` button is pressed, and the edited segment replaces the selected segment in the `Physical` and `Logical` viewports.
-
-Regardless of the `Byte Edit Mode`, changes can be Undoed and Redone using the `Undo` and `Redo` buttons.  The `Revert All` button will revert all changes made to the file since it was opened in the Data Editor.
-
-<img width="200" src="images/DE-EditEncoding.png"/>
-<img width="800" src="images/DE-MBM-UTF-8.png"/>
+<img width="800" src="images/v1.3.1/DE-address-dec.png"/>
 
 The Data Editor supports light and dark modes.  The mode is determined by the VSCode theme.  If the VSCode theme is set to a light theme, the Data Editor will be in light mode.  If the VSCode theme is set to a dark theme, the Data Editor will be in dark mode.
 
 <img width="800" src="images/Theme-selection.png"/>
+<br/>
 <img width="800" src="images/v1.3.1/DE-light-theme.png"/>
 
 ### Data Editor Limitations in v1.3.1
