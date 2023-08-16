@@ -272,6 +272,16 @@ The Data Editor supports light and dark modes.  The mode is determined by the VS
 <br/>
 <img width="800" src="images/v1.3.1/DE-light-theme.png"/>
 
+### Keyboard Shortcuts
+
+The following keyboard shortcuts are available in the Data Editor:
+
+For any input box, including the input box for `Single Byte Editing Mode`, `ENTER` will submit the input, and `ESC` will cancel the input.
+
+When using `Single Byte Editing Mode`, `CTRL-ENTER` will insert a byte to the left of the selected byte, `SHIFT-ENTER` will insert a byte to the right of the selected byte ,and `DELETE` will delete the selected byte.
+
+When browsing the data in the `Physical` or `Logical` viewports, `Home` will take you to the top of the edited file, `End` will take you to the end of the edited file, `Page-Up` will give you the previous page of the edited file, `Page-Down` will give you the next page of the edited file, `Arrow-Up` will give you the previous line of the edited file, and `Arrow-Down` will give you the next line of the edited file. 
+
 ### Data Editor Limitations in v1.3.1
 
 1. The current profiling length limit is 10,000,000 (10M) bytes.
