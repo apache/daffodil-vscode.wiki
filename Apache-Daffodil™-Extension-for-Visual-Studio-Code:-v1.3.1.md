@@ -198,7 +198,7 @@ This version of the Apache Daffodil™ Extension for Visual Studio Code includes
 
 A notification message will appear that informs where the Data Editor will write its logs to.  If problems happen, check this log file for clues.
 
-<img width="400" src="images/DE-log-notification.png"/>
+<img width="400" src="images/v1.3.1/DE-logging.png"/>
 
 Once the extension is connected to the server, the bottom left corner of the Data Editor shows the version of the Ωedit server powering the editor, and the port its connected to.  Hovering over the filled circle shows the CPU load average, the memory usage of the server in bytes, the server session count, the server uptime measured in seconds, and the round trip latency measured in milli-seconds.
 
@@ -271,6 +271,16 @@ The Data Editor supports light and dark modes.  The mode is determined by the VS
 <img width="800" src="images/Theme-selection.png"/>
 <br/>
 <img width="800" src="images/v1.3.1/DE-light-theme.png"/>
+
+### Navigation
+
+The Data Editor can be navigated using the mouse or keyboard.
+
+Clicking on the `File Progress Indicator Bar` will navigate to the position in the file that corresponds to the position clicked.
+
+<img width="800" src="images/v1.3.1/DE-navigation.png"/>
+
+Below the `File Progress Indicator Bar` are a series of buttons that allow for navigating the file.  The `Home` button will take you to the beginning of the file, the `Page Up` button will take you to the previous page of the file, the `Page Down` button will take you to the next page of the file, and the `End` button will take you to the end of the file. The `Line Up` button will take you to the previous line of the file, and the `Line Down` button will take you to the next line of the file.
 
 ### Keyboard Shortcuts
 
