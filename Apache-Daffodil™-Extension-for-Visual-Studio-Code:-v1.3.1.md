@@ -190,7 +190,7 @@ To Execute a test case from a TDML file, use the following steps:
 
 A Daffodil Parse will then be launched. The DFDL Schema file and input data file to be used is determined by the selected test case in the TDML file. The infoset that is generated from this parse can optionally be compared to an infoset included in the zip archive the TDML file was extracted from. 
 
-## Data Editor
+# Data Editor
 
 This version of the Apache Daffodil™ Extension for Visual Studio Code includes a new Data Editor.  To use the Data Editor, open the VS Code command palette and select `Daffodil Debug: Data Editor`.
 
@@ -272,7 +272,7 @@ The Data Editor supports light and dark modes.  The mode is determined by the VS
 <br/>
 <img width="800" src="images/v1.3.1/DE-light-theme.png"/>
 
-### Navigation
+## Navigation
 
 The Data Editor can be navigated using the mouse or keyboard.
 
@@ -282,7 +282,7 @@ Clicking on the `File Progress Indicator Bar` will navigate to the position in t
 
 Below the `File Progress Indicator Bar` are a series of buttons that allow for navigating the file.  The `Home` button will take you to the beginning of the file, the `Page Up` button will take you to the previous page of the file, the `Page Down` button will take you to the next page of the file, and the `End` button will take you to the end of the file. The `Line Up` button will take you to the previous line of the file, and the `Line Down` button will take you to the next line of the file.
 
-### Keyboard Shortcuts
+## Keyboard Shortcuts
 
 The following keyboard shortcuts are available in the Data Editor:
 
@@ -292,7 +292,7 @@ When using `Single Byte Editing Mode`, `CTRL-ENTER` will insert a byte to the le
 
 When browsing the data in the `Physical` or `Logical` viewports, `Home` will take you to the top of the edited file, `End` will take you to the end of the edited file, `Page-Up` will give you the previous page of the edited file, `Page-Down` will give you the next page of the edited file, `Arrow-Up` will give you the previous line of the edited file, and `Arrow-Down` will give you the next line of the edited file. 
 
-### Data Editor Limitations in v1.3.1
+## Data Editor Limitations in v1.3.1
 
 1. The current profiling length limit is 10,000,000 (10M) bytes.
 
