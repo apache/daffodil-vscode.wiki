@@ -306,6 +306,10 @@ When browsing the data in the `Physical` or `Logical` viewports, `Home` will tak
    
    3. Use `Multiple Byte Editing Mode` to insert bytes at the beginning or end of the file.
 
+2. In Windows, both Windows 10 & 11, if a file of size `<=` 1 is selected to be loaded into the data editor it will cause a backend server failure. This server failure will not properly present the file's data and the server will not properly terminate when closing the data editor instance associated with this file.
+
+     <sup><i>See [Issue #824](https://github.com/apache/daffodil-vscode/issues/824) for failure resolutions and more information</i></sup>
+
 # Reporting Problems and Requesting New Features
 
 If problems are encountered or new features are desired, create tickets [here](https://github.com/apache/daffodil-vscode/issues).
