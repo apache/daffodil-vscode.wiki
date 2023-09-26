@@ -192,13 +192,13 @@ This command will start the Daffodil process in run mode.  This command will pro
 
 ## Release Plan (Proposed)
 
-The goal is to have these Apache Daffodil VS Code Extension capabilities released, and published to the Marketplace, optimistically by 2Q2023.
+The goal is to have these Apache Daffodil VS Code Extension capabilities incrementally released, and published to the Marketplace every few months.
 
 The following table will be updated as new releases are published, or the themes/emphasis of a release change.
 
 However, this is all highly subject to change based on the needs of the user community, and on what community developers choose to work.
 
-The release numbering is also subject to change.
+The semantic versioning release identifications are also subject to change.
 
 | Release | Published to Marketplace? | Description | Issues |
 | :------ | :------------------------ | :---------- | :----- |
