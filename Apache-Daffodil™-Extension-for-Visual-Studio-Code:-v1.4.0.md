@@ -10,23 +10,27 @@ The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease th
 
 ## Bundled Tools in the Apache Daffodil™ Extension for Visual Studio Code
 
-### DFDL Syntax Highlighting
+### [DFDL Syntax Highlighting](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.4.0#set-the-editor-to-dfdl-mode)
 
 DFDL is rich and complex.  Developers using modern code editors expect some degree of built-in language support for the language in which they are developing, and DFDL should be no different.  The Apache Daffodil™ Extension for Visual Studio Code provides syntax highlighting to improve the readability and context of the text.  In addition, the syntax highlighting provides feedback to the developer indicating the structure and code appear syntactically correct.
 
-### DFDL Schema Code Completion
+### [DFDL Schema Code Completion](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.4.0#dfdl-schema-authoring-using-code-completion)
 
 The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up DFDL Schema development by reducing keyboard input, memorization by the developer, and typos.
 
-### Daffodil Data Parse Debugger
+### [Daffodil Data Parse Debugger](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.4.0#debugging-a-dfdl-schema-using-the-apache-daffodil-extension-for-visual-studio-codes-bundled-daffodil-data-parse-debugger)
 
 The Apache Daffodil™ Extension for Visual Studio Code provides a Daffodil Data Parse Debugger which enables the developer to carefully control the execution of Apache Daffodil™ parse operations.  Given a DFDL Schema and a target data file, the developer can step through the execution of a parse line by line, or until the parse reaches some developer-defined location, known as a break point, in the DFDL Schema.  What is particularly helpful is that the developer can watch the parsed output, known as the "infoset", as it’s being created by the parser, and see where the parser is parsing in the data file.  This enables the developer to quickly discover and correct issues, improving DFDL Schema development and testing cycles.
 
-### Data Editor
+### [Data Editor](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.4.0#data-editor-1)
 
 <img width="800" src="images/v1.3.1/DE-brief.png" alt="Data Editor">
 
 The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor.  It is akin to a hex editor, but tuned specifically for challenging Daffodil use cases.  As an editor designed for Daffodil developers by Daffodil developers, features of the tool will evolve quickly to address the specific needs of the Daffodil community.
+
+### [Daffodil Test Data Markup Language (TDML)](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.4.0#tdml-support)
+
+The Apache Daffodil™ Extension for Visual Studio Code provides TDML support. TDML is a way of specifying a DFDL schema, input test data, and expected result or expected error/diagnostic messages, all self-contained in an XML file. A TDML file is often useful just to ask a question about how something in DFDL works. For example, when uploading files to the daffodil users mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the users mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases. It allows for a level of precision that is often lacking, but also often required when discussing complex data format issues. As such, providing a TDML file along with a bug report is the absolutely best way to demonstrate a problem. You can read more about TDML [here](https://daffodil.apache.org/tdml/) on the Apache Daffodil™ website.
 
 # Prerequisites
 
@@ -72,10 +76,6 @@ Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:sim
 The `tab` key can be used to complete an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context sensitive attribute suggestions.
 
 XPath expressions can be code completed.
-
-## Known Issues With Code Completion
-
-1. The Apache Daffodil™ Extension for Visual Studio Code uses a clunky method to auto complete curly braces within quotes. It is anticipated that this will be better addressed in the future. The auto complete method blocks suggestions while typing between the beginning quote, opening curly brace and the closing curly brace, ending quote.
 
 # Debugging a DFDL Schema Using the Apache Daffodil™ Extension for Visual Studio Code’s Bundled Daffodil Data Parse Debugger
 
@@ -161,7 +161,6 @@ Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Lin
 Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 
 # TDML Support
-
 When uploading files to the mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases.
 
 To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging Session:
@@ -188,7 +187,7 @@ To Execute a test case from a TDML file, use the following steps:
 * Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command
 * From there, you will be asked to provide the TDML file, TDML test case name, and TDML test case description
 
-A Daffodil Parse will then be launched. The DFDL Schema file and input data file to be used is determined by the selected test case in the TDML file. The infoset that is generated from this parse can optionally be compared to an infoset included in the zip archive the TDML file was extracted from. 
+A Daffodil Parse will then be launched. The DFDL Schema file and input data file to be used is determined by the selected test case in the TDML file. The infoset that is generated from this parse can optionally be compared to an infoset included in the zip archive the TDML file was extracted from.
 
 # Data Editor
 
@@ -292,23 +291,11 @@ When using `Single Byte Editing Mode`, `CTRL-ENTER` will insert a byte to the le
 
 When browsing the data in the `Physical` or `Logical` viewports, `Home` will take you to the top of the edited file, `End` will take you to the end of the edited file, `Page-Up` will give you the previous page of the edited file, `Page-Down` will give you the next page of the edited file, `Arrow-Up` will give you the previous line of the edited file, and `Arrow-Down` will give you the next line of the edited file. 
 
-## Data Editor Limitations in v1.3.1
+## Data Editor Limitations in v1.4.0
 
 1. The current profiling length limit is 10,000,000 (10M) bytes.
 
-# Known Issues in v1.3.1
-
-1. In `Single Byte Editing Mode`, there is no `Insert Left` button when the cursor is at the _beginning_ of the file, and there is no `Insert Right` button when the cursor is at the _end_ of the file.  There are three workarounds for this limitation:
-
-   1. Instead of using the `Single Byte Editing Mode` buttons, use the keybindings (`CTRL-ENTER` for `Insert Left` and `SHIFT-ENTER` for `Insert Right`).
-   
-   2. Use `Insert-Right` to insert a byte next to the start of the file, then mode the cursor back to the start of the file and edit the byte.  Use `Insert-Left` to insert a byte next to the end of the file, then move the cursor to the end of the file and edit the byte.
-   
-   3. Use `Multiple Byte Editing Mode` to insert bytes at the beginning or end of the file.
-
-2. In Windows, both Windows 10 & 11, if a file of size `<=` 1 is selected to be loaded into the data editor it will cause a backend server failure. This server failure will not properly present the file's data and the server will not properly terminate when closing the data editor instance associated with this file.
-
-     <sup><i>See [Issue #824](https://github.com/apache/daffodil-vscode/issues/824) for failure resolutions and more information</i></sup>
+# Known Issues in v1.4.0
 
 # Reporting Problems and Requesting New Features
 
