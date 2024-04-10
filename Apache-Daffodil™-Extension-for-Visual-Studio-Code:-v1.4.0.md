@@ -291,10 +291,6 @@ When using `Single Byte Editing Mode`, `CTRL-ENTER` will insert a byte to the le
 
 When browsing the data in the `Physical` or `Logical` viewports, `Home` will take you to the top of the edited file, `End` will take you to the end of the edited file, `Page-Up` will give you the previous page of the edited file, `Page-Down` will give you the next page of the edited file, `Arrow-Up` will give you the previous line of the edited file, and `Arrow-Down` will give you the next line of the edited file. 
 
-## Data Editor Limitations in v1.4.0
-
-1. The current profiling length limit is 10,000,000 (10M) bytes.
-
 # Known Issues in v1.4.0
 
 # Reporting Problems and Requesting New Features
@@ -304,6 +300,10 @@ If problems are encountered or new features are desired, create tickets [here](h
 # Getting Help
 
 If additional help or guidance on using Daffodil and its tooling is needed, please engage with the community on [mailing lists](https://daffodil.apache.org/community/) and/or review the [archives](https://lists.apache.org/list.html?users@daffodil.apache.org).
+
+# Contributing
+
+If you would like to contribute to the project, please checkout our [Development.md](https://github.com/apache/daffodil-vscode/blob/main/DEVELOPMENT.md) for instructions on how to get started.
 
 # Additional Resources
 
