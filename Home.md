@@ -22,7 +22,12 @@ The Apache Daffodil™ Extension for Visual Studio provides a Daffodil parse deb
 
 <img width="800" src="images/v1.3.1/DE-brief.png"/>
 
-The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor that is tuned specifically for challenging Daffodil use cases. It is designed to support large files, of any type, that are well beyond the limits of the standard text editor in VS Code. The Data Editor allows for editing of single or multiple bytes in different encodings. The DataEditor can seek to file offsets, search and replace byte sequences, profile data, and determine a file's content type.  Features of the Data Editor will evolve to address the specific needs of the Daffodil community.
+The Apache Daffodil™ Extension for Visual Studio Code provides an integrated data editor that is tuned specifically for challenging Daffodil use cases. It is designed to support large files, of any type, that are well beyond the limits of the standard text editor in VS Code. The Data Editor allows for editing of single or multiple bytes in different encodings. The Data Editor can seek to file offsets, search and replace byte sequences, profile data, and determine a file's content type.  Features of the Data Editor will evolve to address the specific needs of the Daffodil community.
+
+### Data Debugger Integration
+![image](https://github.com/apache/daffodil-vscode/assets/30351915/7f906c91-83bc-454e-a164-4dad51842887)
+
+The Data Editor component can be configured to run alongside and open the designated file specified by the data debugger. During this operation, whenever the debug session steps to a new byte position or stops from a breakpoint, the data content within the Data Editor will illustrate the byte location.
 
 # Getting Help
 
