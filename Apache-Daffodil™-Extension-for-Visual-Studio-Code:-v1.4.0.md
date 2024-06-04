@@ -168,6 +168,17 @@ To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging 
 * From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 * Once the Command Palette is opened, select the `Daffodil Debug: Generate TDML` command
 * From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the location/name for the TDML file.
+Configure launch.json to generate a TDML file.
+image
+
+Run the debug extension, choose a dfdl schema and data file. After the schema opens make sure the language mode is DFDL.
+image
+
+Press the continue button to produce the infoset.
+image
+
+When the infoset generates, a temporary TDML schema will generate.
+image
 
 Once the Daffodil Parse has finished, an infoset and a TDML file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
 
