@@ -209,11 +209,25 @@ Once the Daffodil Parse has finished, an infoset will be created, and a test cas
 
 When running a zip archive created from another user, extract the archive into your workspace folder. If there is an infoset in the zip archive that you wish to compare with your infoset, make sure that the infoset from the zip archive is not located at the same place as the default infoset for the Daffodil Parse that will be run when executing a test case from the TDML file. This is because the Daffodil Parse run by executing the TDML test case uses the default location for its infoset and will overwrite anything that already exists there.
 
-To Execute a test case from a TDML file, use the following steps: 
-* Open a DFDL Schema file
+<details>
+<summary>To Execute a test case from a TDML file, use the following steps: 
+* Open a TDML file
 * From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P) '
-* Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command
-* From there, you will be asked to provide the TDML file, TDML test case name, and TDML test case description
+* Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command or select Execute TDML for the dropdown menu
+* From there, you will be asked to select TDML test case name, and TDML test case description</summary>
+
+Click on the explore tab to display the file view. Select a TDML file.  
+![tdml-explore-view](https://github.com/apache/daffodil-vscode/assets/72815523/e34c034d-35c5-4970-99f0-7b4f2802b4cb)
+
+After the TDML file opens click the menu in the top right corner and select “Execute TDML”.
+![tdml-execute](https://github.com/apache/daffodil-vscode/assets/72815523/b1b82a81-6866-44c4-b89b-4d1c235c87a5)
+
+Quickly select a test case and description.
+![TDML-select-test](https://github.com/apache/daffodil-vscode/assets/72815523/2418ce3e-d5ed-4168-8551-c5295e717928)
+ 
+The previously selected dfdl schema will open and the previously selected data file will be used and empty infoset will also open.  
+![tdml-execute-results](https://github.com/apache/daffodil-vscode/assets/72815523/a85b2ce5-5e27-42aa-ad23-0c35f1356759)
+</details>
 
 A Daffodil Parse will then be launched. The DFDL Schema file and input data file to be used is determined by the selected test case in the TDML file. The infoset that is generated from this parse can optionally be compared to an infoset included in the zip archive the TDML file was extracted from.
 
