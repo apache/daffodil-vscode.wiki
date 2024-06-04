@@ -186,7 +186,7 @@ When the infoset generates, a temporary TDML schema will generate.
 
 Once the Daffodil Parse has finished, an infoset and a TDML file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
 
-<detail
+<details>
 <summary>Use the TDML copy command to copy the temporary TDML file to your project.</summary>
 
 Close all windows except the dfdl schema window.  Click “Copy TDML File” in the dropdown.  
@@ -197,7 +197,7 @@ Enter a name for the TDML file, click “Save TDML File.
 
 Close the dfdl schema in the editor window.  Click the explore tab to verify file is in project folder.  
 ![tdml-explore-view](https://github.com/apache/daffodil-vscode/assets/72815523/850b7203-8ef6-465e-80a3-f79ea518f263)
-</detail>
+</details>
 
 To Append a new test case to an existing TDML file, use similar steps for Generating a TDML file:
 * Open the DFDL Schema file
