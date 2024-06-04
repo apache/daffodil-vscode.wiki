@@ -219,13 +219,13 @@ When running a zip archive created from another user, extract the archive into y
 Click on the explore tab to display the file view. Select a TDML file.  
 ![tdml-explore-view](https://github.com/apache/daffodil-vscode/assets/72815523/e34c034d-35c5-4970-99f0-7b4f2802b4cb)
 
-After the TDML file opens click the menu in the top right corner and select “Execute TDML”.
+After the TDML file opens select “Execute TDML” option from dropdown.
 ![tdml-execute](https://github.com/apache/daffodil-vscode/assets/72815523/b1b82a81-6866-44c4-b89b-4d1c235c87a5)
 
 Quickly select a test case and description.
 ![TDML-select-test](https://github.com/apache/daffodil-vscode/assets/72815523/2418ce3e-d5ed-4168-8551-c5295e717928)
  
-The previously selected dfdl schema will open and the previously selected data file will be used and empty infoset will also open.  
+The dfdl schema and new infoset will utilizing using the values from the TDML file.  
 ![tdml-execute-results](https://github.com/apache/daffodil-vscode/assets/72815523/a85b2ce5-5e27-42aa-ad23-0c35f1356759)
 </details>
 
