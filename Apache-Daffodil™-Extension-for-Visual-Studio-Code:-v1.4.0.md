@@ -173,7 +173,8 @@ When uploading files to the mailing list, it may be easier to upload a zip file 
 Configure launch.json to generate a TDML file.
 ![tdml-json-config](https://github.com/apache/daffodil-vscode/assets/72815523/e81a3b1d-00d2-4c47-95d6-7aa11ba7b340)
 
-Run the debug extension, choose a dfdl schema and data file. After the schema opens make sure the language mode is DFDL.
+Run the debug extension, choose a dfdl schema and data file. 
+After the schema opens make sure the language mode is DFDL.
 ![tdml-language-mode](https://github.com/apache/daffodil-vscode/assets/72815523/ca016de7-1223-45f9-aefe-82f4bf214741)
 
 Press the continue button to produce the infoset.
