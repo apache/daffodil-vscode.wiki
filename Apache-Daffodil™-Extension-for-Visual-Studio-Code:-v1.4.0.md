@@ -214,7 +214,7 @@ When running a zip archive created from another user, extract the archive into y
 * Open a TDML file
 * From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P) '
 * Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command or select Execute TDML for the dropdown menu
-* From there, you will be asked to select TDML test case name, and TDML test case description</summary>
+* From there, you will be asked to select TDML test case name, and TDML test case description.</summary>
 
 Click on the explore tab to display the file view. Select a TDML file. 
 ![tdml-explore-view](https://github.com/apache/daffodil-vscode/assets/72815523/652a3e45-fcf8-4dca-b206-32cd8d40b40e)
