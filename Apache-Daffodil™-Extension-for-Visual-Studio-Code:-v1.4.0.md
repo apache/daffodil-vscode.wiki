@@ -169,6 +169,7 @@ When uploading files to the mailing list, it may be easier to upload a zip file 
 * From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 * Once the Command Palette is opened, select the `Daffodil Debug: Generate TDML` command
 * From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the location/name for the TDML file.</summary>
+
 Configure launch.json to generate a TDML file.
 ![tdml-json-config](https://github.com/apache/daffodil-vscode/assets/72815523/e81a3b1d-00d2-4c47-95d6-7aa11ba7b340)
 
@@ -180,6 +181,7 @@ Press the continue button to produce the infoset.
 
 When the infoset generates, a temporary TDML schema will generate.
 ![tdml-generate-temp](https://github.com/apache/daffodil-vscode/assets/72815523/13d530bb-f630-460b-8050-558d9bb587df)
+
 </details>
 
 Once the Daffodil Parse has finished, an infoset and a TDML file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
