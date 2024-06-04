@@ -209,10 +209,12 @@ Once the Daffodil Parse has finished, an infoset will be created, and a test cas
 
 When running a zip archive created from another user, extract the archive into your workspace folder. If there is an infoset in the zip archive that you wish to compare with your infoset, make sure that the infoset from the zip archive is not located at the same place as the default infoset for the Daffodil Parse that will be run when executing a test case from the TDML file. This is because the Daffodil Parse run by executing the TDML test case uses the default location for its infoset and will overwrite anything that already exists there.
 
-<span color=red>*** execute tdml can be done by opening tdml file and select execute tdml ***</span>
+<span style="color:red">*** execute tdml can be done by opening tdml file and select execute tdml ***</span>
+
 To Execute a test case from a TDML file, use the following steps: 
 * Open a DFDL Schema file
-<span color=red>*** should this be open a tdml file? The TDML file contains the schema. ***</span>
+<span style="color:red">*** should this be open a tdml file? The TDML file contains the schema. ***</span>
+
 * From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P) '
 * Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command
 * From there, you will be asked to provide the TDML file, TDML test case name, and TDML test case description
