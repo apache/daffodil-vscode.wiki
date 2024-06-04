@@ -189,7 +189,7 @@ When the infoset generates, a temporary TDML schema will generate.
 Once the Daffodil Parse has finished, an infoset and a TDML file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
 
 <details>
-<summary>Use the TDML copy command to copy the temporary TDML file to your project.</summary>
+<summary>Visual steps to copy the temporary TDML file to your project.</summary>
 
 Close all windows except the dfdl schema window.  Click “Copy TDML File” in the dropdown.  
 ![tdml-copy](https://github.com/apache/daffodil-vscode/assets/72815523/60d2f50e-763e-474d-b231-1e1a4fd75eee)
@@ -211,13 +211,14 @@ Once the Daffodil Parse has finished, an infoset will be created, and a test cas
 
 When running a zip archive created from another user, extract the archive into your workspace folder. If there is an infoset in the zip archive that you wish to compare with your infoset, make sure that the infoset from the zip archive is not located at the same place as the default infoset for the Daffodil Parse that will be run when executing a test case from the TDML file. This is because the Daffodil Parse run by executing the TDML test case uses the default location for its infoset and will overwrite anything that already exists there.
 
+To Execute a test case from a TDML file, use the following steps: 
+* Open a TDML file
+* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P) '
+* Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command or select Execute TDML for the dropdown menu
+* From there, you will be asked to select TDML test case name, and TDML test case description
+
 <details>
-<summary>To Execute a test case from a TDML file, use the following steps: 
-* Open a TDML file</br>
-* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P) '</br>
-* Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command or select Execute TDML for the dropdown menu</br>
-* From there, you will be asked to select TDML test case name, and TDML test case description.</br>
-</summary>
+<summary>Visual steps to execute a TDML file</summary>
 
 Click on the explore tab to display the file view. Select a TDML file. 
 ![tdml-explore-view](https://github.com/apache/daffodil-vscode/assets/72815523/652a3e45-fcf8-4dca-b206-32cd8d40b40e)
