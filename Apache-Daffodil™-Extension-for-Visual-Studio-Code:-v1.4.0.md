@@ -163,12 +163,14 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 # TDML Support
 When uploading files to the mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases.
 
-<details>
-<summary>To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging Session:
+To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging Session:
 * Open the DFDL Schema file
 * From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 * Once the Command Palette is opened, select the `Daffodil Debug: Generate TDML` command
-* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the location/name for the TDML file.</summary>
+* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the location/name for the TDML file.
+
+<details>
+<summary>Visual steps to generate a TDML file</summary>
 
 Configure launch.json to generate a TDML file.
 ![tdml-json-config](https://github.com/apache/daffodil-vscode/assets/72815523/e81a3b1d-00d2-4c47-95d6-7aa11ba7b340)
