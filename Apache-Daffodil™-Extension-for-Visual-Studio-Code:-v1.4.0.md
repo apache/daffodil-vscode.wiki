@@ -18,7 +18,7 @@ DFDL is rich and complex.  Developers using modern code editors expect some degr
 
 The Apache Daffodil™ Extension for Visual Studio Code provides code completion, also known as “Intellisense”, offering context-aware code segment predictions that can dramatically speed up DFDL Schema development by reducing keyboard input, memorization by the developer, and typos.
 
-### Intellisense Hover Capability
+### Addition of Intellisense Hover Capability
 Hovering over a DFDL schema element will provide information about that DFDL element.
 ![DFDL-hover](https://github.com/apache/daffodil-vscode/assets/72815523/40f7cec0-2d02-439e-83be-99f02b689f21)
 
