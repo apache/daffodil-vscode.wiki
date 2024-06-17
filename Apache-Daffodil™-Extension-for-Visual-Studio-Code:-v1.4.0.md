@@ -202,10 +202,29 @@ Close the dfdl schema in the editor window.  Click the explore tab to verify fil
 </details>
 
 To Append a new test case to an existing TDML file, use similar steps for Generating a TDML file:
-* Open the DFDL Schema file
+* Open a TDML file
 * From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 * Once the Command Palette is opened, select the `Daffodil Debug: Append TDML` command
+* Or select the Append TDML option at the top right of window
 * From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the TDML file
+* The Append option will append the TDML from the temp directory to the currently open TDML if the two files are different
+
+<details>
+<summary>Visual steps to append to a TDML file</summary>
+
+To append to the existing TDML file, open the TDML file and click the button in the upper right corner to open in a text editor.  
+![TDML-open-text](https://github.com/apache/daffodil-vscode/assets/72815523/1da7930e-7967-41c9-a5c4-7b79f004f7c4)
+
+Change the test case name and save the file.
+![TDML-change-case-name](https://github.com/apache/daffodil-vscode/assets/72815523/dbf12109-c0e3-43c8-80e4-7ac235d3f9c3)
+
+Select append from the TDML dropdown menu at the upper right.
+![TDML-append](https://github.com/apache/daffodil-vscode/assets/72815523/03554254-6d83-4974-ae4f-5f1844a73dfe)
+
+The original default test case from the temp directory will be appended to the saved TDML file with the renamed new test case.
+![TDML-appended](https://github.com/apache/daffodil-vscode/assets/72815523/ab3b4983-cc0d-46a4-b2cd-dc1c50afaa00)
+
+</details>
 
 Once the Daffodil Parse has finished, an infoset will be created, and a test case will be added to the existing TDML file. The TDML test case name OR description can be shared between test cases, but no two test cases should share TDML test case names and descriptions. To create an archive for a TDML file with multiple test cases, the same guidelines for creating an archive from a TDML file created from a 'Generate TDML' operation should be followed. All DFDL schema files, input data files, the TDML file, and, optionally, the infosets should be added to the archive. Additionally, any directory structure should be preserved in the archive to allow for the relative paths in the TDML file to be resolved.
 
