@@ -362,6 +362,12 @@ When browsing the data in the `Physical` or `Logical` viewports, `Home` will tak
 
 # Known Issues in v1.4.0
 
+Debugger
+* Ubuntu 24.02 (release date 04/25/2024) When using the debugger to stepping through a dfdl schema utilizing the step over action, the step over action will trigger dfdl intellisense to display a list of suggestions when a line in the schema is reached that results in output to the infoset. This problem can be mitigated by disabling "waylandEnable" by un-commenting "#WaylandEnable=false" in the /etc/gdm3custom.conf configuration file.
+* Ubuntu 20.04 (release date 04/23/2020) * Ubuntu 24.02 (release date 04/25/2024) When using the debugger to stepping through a dfdl schema utilizing the step over action, the step over action will trigger dfdl intellisense to display a list of suggestions when a line in the schema is reached that results in output to the infoset. A cause and solution have not yet been discovered. Note that the mitigation listed above was not found to work on Ubuntu 20.04.
+* Ubuntu 22.04 (release date 04/21/2022) The debugger problem that occurs in Ubuntu 20.04 and Ubuntu 24.04 does not occur in Ubuntu 22.04.
+* At this time the debugger step into and step out functions have no code behind them, using either button results in an unrecoverable error. We have not found a way to disable the step into and step out buttons.
+
 # Reporting Problems and Requesting New Features
 
 If problems are encountered or new features are desired, create tickets [here](https://github.com/apache/daffodil-vscode/issues).
