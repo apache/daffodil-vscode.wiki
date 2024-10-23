@@ -40,7 +40,7 @@ The Apache Daffodil™ Extension for Visual Studio Code provides TDML support. T
 
 This guide assumes VS Code and a Java Runtime Environment (Java 8 or greater) are installed.
 
-* [Install VS Code](https://code.visualstudio.com/download)
+* [Install VS Code, version 1.92.1 or greater](https://code.visualstudio.com/download)
 * [Install Java Runtime 8 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
 * On Linux, glibc 2.31 or greater is required
 
