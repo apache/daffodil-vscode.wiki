@@ -89,9 +89,11 @@ Debugging a DFDL Schema needs both the DFDL Schema to use and a data file to par
 
 To create the launch profile:
 
-1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. There may be existing `configurations`, or it may be empty.
+1. Before proceeding to the next steps, makes sure that you have opened a desired working directory. Select `File -> Open Folder` from the VS Code menu bar. This will allow you to select desired working directory. 
 
-2. Press `Add Configuration...` and select the `Daffodil Debug - Launch` option.
+2. Select `Run -> Open Configurations` from the VS Code menu bar. This will load a `launch.json` file into the editor. There may be existing `configurations`, or it may be empty.
+
+3. Press `Add Configuration...` and select the `Daffodil Debug - Launch` option.
 
 Once the `launch.json` file has been created it will look something like this
 
