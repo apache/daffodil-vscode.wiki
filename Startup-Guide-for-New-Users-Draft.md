@@ -17,7 +17,7 @@
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|---|
-|**The How:**<br><br><br><br><br><br><ul><li>VSCode plug\-in extension</li><li>DAPodil interface server</li><li>Ω\-Edit data editor</li><li>Apache Daffodil w/ integrated Debugger</li></ul><br><br><br><br>|![](images/new_users/VSCode_Extension4x.png)|
+|**The How:**<br><br><br><br><br><br><ul><li>VSCode plug\-in extension</li><li>DAPodil interface server</li><li>Ωedit \& Data Editor</li><li>Apache Daffodil w/ integrated Debugger</li></ul><br><br><br><br>|![](images/new_users/VSCode_Extension4x.png)|
 
 
 
@@ -126,7 +126,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Configuring for First Use***<br>*Launch Config Wizard*||
-|*Debugger Settings*<br><ul><li>Port - Port used for communication between VSCode & Daffodil Debugger.</li><li>Log File - Specify name & locaion of the log file.</li><li>Log Level - specify the level of information to be logged.</li><li>Use Existing Server - *ignore*</li><li>Stop On Entry - Essentially sets a breakpoint on the first line.</li><li>Trace - logging of internal communications</li></ul>|![](images/new_users/Debugger_Settings.png)|
+|*Debugger Settings*<br><ul><li>Port - Port used for communication between VSCode & Daffodil Debugger.</li><li>Log File - Specify name & locaion of the log file.</li><li>Log Level - specify the level of information to be logged.</li><li>Use Existing Server - *ignore* - Used only for backend server developers</li><li>Stop On Entry - Essentially sets a breakpoint on the first line.</li><li>Trace - logging of internal communications</li></ul>|![](images/new_users/Debugger_Settings.png)|
 
 
 
@@ -140,6 +140,25 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Configuring for First Use***<br>*Launch Config Wizard*||
+|<ul><li>Open Data Editor - Display contents of file being parsed. Defaults to Hex, but many confiuable settings. Tracks position in file and allows modification of data.</li><li>Open Infoset Diff View - Can show the difference between ouput results of the current and previous parse.</li><li>Open Infoset View - Displays the paritial resulting output of the file parsing. Note that parser often backtracks when portions of the parse are determined to be incorrect.</li></ul>|![](images/new_users/Open_Options.png)|
+
+
+|<div style="width:200px"></div>|<div style="width:205px"></div>|
+|:---|:---|
+|***Configuring for First Use***<br>*Launch Config Wizard*<br>TDML Options||
+|<ul><li>Drop down list of valid TDML Actions.</li><li>esired filename for the TDML file.</li><li>Simple description of the the TDML file contents/actions.</li><li>Desired location of the TDML file.</li></ul>|![](images/new_users/TDML_Action.png)|
+
+
+|<div style="width:200px"></div>|<div style="width:205px"></div>|
+|:---|:---|
+|***Configuring for First Use***<br>*Launch Config Wizard*<br>Data Editor Configuration||
+|<ul><li>Omega-edit port - allows user to specifcy which port will be used for communcation between VSCode & the the backend server.</li><li>Name/location of the the log file which records communication between VSCode and the backend server.</li><li>Drop down list of the valid log levels.</li></ul>|![](images/new_users/Data_Editor_Settings.png)|
+
+|<div style="width:200px"></div>|<div style="width:205px"></div>|
+|:---|:---|
+|***Configuring for First Use***<br>*Launch Config Wizard*||
+|Don't forget to save your configuration settings!<br><br>If you have a problems saving your settings, verify that you have opened a valid working folder.|![](images/new_users/Save.png)|
 |||
 
 
