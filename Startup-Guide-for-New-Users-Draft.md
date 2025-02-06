@@ -91,12 +91,12 @@
 |:---|:---|
 |***Configuring for First Use***<br>*Open the working directory*<br><br><br><ol><li>Click `File`</li><li>Click `Open Folder`</li><li>Navigate to & Select your folder<br><br><br></ol></li><br><br>|![](images/new_users/Open_Folder.png)|
 
-Note that if you wind up working on multiple DFDL projects in different folders, you will need to configure **each folder** with it's own launch.json file
+Note that if you wind up working on multiple DFDL projects in different folders, you will need to configure **each folder** with its own launch.json file
 
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
-|***Configuring for First Use***<br>*Configuring Launch.json file*<br><br><ul><li>Open the *Launch Config Wizard*<ul><li>Press `Ctrl` + `k`</li><li>Then press `p`</li><li>In the search bar that opens, begin entering: "Daffodil"</li><li>When the list shows `Daffdodil Debug: Configure launch.json`, select it</li></ul></li></ul>|![](img/Config_Wizard_0.png)|
+|***Configuring for First Use***<br>*Configuring Launch.json file*<br><br><ul><li>Open the *Launch Config Wizard*<ul><li>Press `Ctrl` + `Shift` + `P`</li><li>In the search bar that opens, begin entering: "Daffodil"</li><li>When the list shows `Daffdodil Debug: Configure launch.json`, select it</li></ul></li></ul>|![](img/Config_Wizard_0.png)|
 |<ul><li>The Launch Config Wizard will open in a new tab.</li></ul><br><br><br><br><br><br>|![](images/new_users/Launch_Config_0.png)|
 
 Note that the debugger **should** run with the **default settings**. You may simply scroll down to the bottom of the configuration wizard and click the `SAVE` button, then close the wizard.<br>If you run into a problem, the most likely problem is that you have not yet opened a working folder/directory. The second most likely culprit is a port conflict and you can simply reopen the configuration wizard and change the port settings and save the new configuration. 
@@ -112,7 +112,7 @@ Note that the debugger **should** run with the **default settings**. You may sim
 |***Configuring for First Use***<br>*Launch Config Wizard*||
 |*Main Schema File/Input Data File*<br>The input files can be hard coded into the configuration by clicking the `Browse` button and navigating to the file and clicking on it|![](images/new_users/Input_Files.png)|
 
-Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and you will be prompted for the file names each time you execute a parse. *This oiption can be usefull if you will be testing with a variety of input files, rather than running the same files repeatedly*
+Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and you will be prompted for the file names each time you execute a parse. *This option can be useful if you will be testing with a variety of input files, rather than running the same files repeatedly*
 
 
 
@@ -134,31 +134,31 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Configuring for First Use***<br>*Launch Config Wizard*||
-|*Classpath*<br><ul><li>Complex schemas often require multiple  locations and JAR files. The debugger needs to know where to find these additional files</li></ul>*Infoset*<ul><li>Infoset Format - Select XML or JSON for the ouput</li><li>Output Type - store output to a file or stream to console</li><li>Output Infoset Path - specify the location for the output file</li></ul>|![](images/new_users/Debugger_Settings_2.png)|
+|*Classpath*<br><ul><li>Complex schemas often require multiple locations and JAR files. The debugger needs to know where to find these additional files</li></ul>*Infoset*<ul><li>Infoset Format - Select XML or JSON for the ouput</li><li>Output Type - store output to a file or stream to console</li><li>Output Infoset Path - specify the location for the output file</li></ul>|![](images/new_users/Debugger_Settings_2.png)|
 
 
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Configuring for First Use***<br>*Launch Config Wizard*||
-|<ul><li>Open Data Editor - Display contents of file being parsed. Defaults to Hex, but many confiuable settings. Tracks position in file and allows modification of data.</li><li>Open Infoset Diff View - Can show the difference between ouput results of the current and previous parse.</li><li>Open Infoset View - Displays the paritial resulting output of the file parsing. Note that parser often backtracks when portions of the parse are determined to be incorrect.</li></ul>|![](images/new_users/Open_Options.png)|
+|<ul><li>Open Data Editor - Display contents of file being parsed. Defaults to Hex, but many configurable settings. Tracks position in file and allows modification of data.</li><li>Open Infoset Diff View - Can show the difference between output results of the current and previous parse.</li><li>Open Infoset View - Displays the partial resulting output of the file parsing. Note that parser often backtracks when portions of the parse are determined to be incorrect.</li></ul>|![](images/new_users/Open_Options.png)|
 
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Configuring for First Use***<br>*Launch Config Wizard*<br>TDML Options||
-|<ul><li>Drop down list of valid TDML Actions.</li><li>esired filename for the TDML file.</li><li>Simple description of the the TDML file contents/actions.</li><li>Desired location of the TDML file.</li></ul>|![](images/new_users/TDML_Action.png)|
+|<ul><li>Drop down list of valid TDML Actions.</li><li>Desired filename for the TDML file.</li><li>Simple description of the TDML file contents/actions.</li><li>Desired location of the TDML file.</li></ul>|![](images/new_users/TDML_Action.png)|
 
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Configuring for First Use***<br>*Launch Config Wizard*<br>Data Editor Configuration||
-|<ul><li>Omega-edit port - allows user to specifcy which port will be used for communcation between VSCode & the the backend server.</li><li>Name/location of the the log file which records communication between VSCode and the backend server.</li><li>Drop down list of the valid log levels.</li></ul>|![](images/new_users/Data_Editor_Settings.png)|
+|<ul><li>Omega-edit port - allows user to specify which port will be used for communication between VSCode & the backend server.</li><li>Name/location of the log file which records communication between VSCode and the backend server.</li><li>Drop down list of the valid log levels.</li></ul>|![](images/new_users/Data_Editor_Settings.png)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Configuring for First Use***<br>*Launch Config Wizard*||
-|Don't forget to save your configuration settings!<br><br>If you have a problems saving your settings, verify that you have opened a valid working folder.|![](images/new_users/Save.png)|
+|Don't forget to save your configuration settings!<br><br>If you have a problem saving your settings, verify that you have opened a valid working folder.|![](images/new_users/Save.png)|
 |||
 
 
