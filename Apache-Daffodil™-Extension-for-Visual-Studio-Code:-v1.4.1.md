@@ -167,7 +167,8 @@ Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Lin
 Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 
 # DFDL Command Panel
-Enhanced Debugging in Visual Studio Code (VS Code) by developing a dedicated command panel for DFDL. Now, all debugging-related commands are conveniently grouped in one place, making them easier to find and use. This command panel dynamically updates to only show relevant commands based on the current debug mode and can be quickly executed using a play button
+Enhanced Debugging in Visual Studio Code (VS Code) by developing a dedicated command panel for DFDL. Now, all debugging-related commands are conveniently grouped in one place, making them easier to find and use. This command panel dynamically updates to only show relevant commands based on the current debug mode and can be quickly executed using a play button.
+
 ![DFDL command panel](https://github.com/user-attachments/assets/5fd67736-72ba-4547-a23b-d616be900d3f)
 
 # TDML Support
