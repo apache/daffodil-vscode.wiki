@@ -171,6 +171,11 @@ Enhanced Debugging in Visual Studio Code (VS Code) by developing a dedicated com
 
 ![{D03B1D68-20CC-4F42-901F-0728C8137038}](https://github.com/user-attachments/assets/52165b90-3dd5-495b-8b86-bd15b4f960a1)
 
+# Dropdown for Log Level
+A dropdown has been added in the launch config wizard under log level. There are four different options to select including DEBUG, INFO, WARNING, ERROR, and CRITICAL.
+
+![{B8280E94-2587-48E7-B447-96B2EB3C8174}](https://github.com/user-attachments/assets/e5535a52-ec86-4193-8e99-ce2733c0e369)  
+
 # TDML Support
 When uploading files to the mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases.
 
