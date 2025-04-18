@@ -168,6 +168,7 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 
 # DFDL Command Panel
 Enhanced Debugging in Visual Studio Code (VS Code) by developing a dedicated command panel for DFDL. Now, all debugging-related commands are conveniently grouped in one place, making them easier to find and use. This command panel dynamically updates to only show relevant commands based on the current debug mode and can be quickly executed using a play button
+![DFDL command panel](https://github.com/user-attachments/assets/5fd67736-72ba-4547-a23b-d616be900d3f)
 
 # TDML Support
 When uploading files to the mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases.
