@@ -176,6 +176,14 @@ A dropdown list has been added in the launch config wizard under Log Level setti
 
 ![{B8280E94-2587-48E7-B447-96B2EB3C8174}](https://github.com/user-attachments/assets/e5535a52-ec86-4193-8e99-ce2733c0e369)  
 
+# Root element and namespace auto suggestions/finding
+![{BF0ED43F-FE6C-4076-9304-1B93DB970B3E}](https://github.com/user-attachments/assets/9bdaab4b-71fb-4e68-af1c-7c68a5b92b06)
+
+# Setting Breakpoints in schema
+If you want to be able to set breakpoints in the schema file, make sure that the language mode is set to DFDL. If not, it will not allow you to set breakpoints in the file. In order to change the language mode, click on the language on the bottom right where DFDL is, and the command palette will allow you to select various languages. 
+
+![{2559195A-206E-4051-97DD-630850F0A4DC}](https://github.com/user-attachments/assets/6eaeecaa-1f16-4cd8-b6d7-c60cd01a2838)
+
 # TDML Support
 When uploading files to the mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases.
 
