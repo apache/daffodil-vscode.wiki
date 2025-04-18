@@ -177,6 +177,8 @@ A dropdown list has been added in the launch config wizard under Log Level setti
 ![{B8280E94-2587-48E7-B447-96B2EB3C8174}](https://github.com/user-attachments/assets/e5535a52-ec86-4193-8e99-ce2733c0e369)  
 
 # Root element and namespace auto suggestions/finding
+In the launch.json file, there's new suggestion mode that gives you suggestions to fill in for rootname. If you specify the specific schema path, and then save the file, and reopen it. Go to rootname, delete whatever value is set, it will show you various suggestions.
+
 ![{BF0ED43F-FE6C-4076-9304-1B93DB970B3E}](https://github.com/user-attachments/assets/9bdaab4b-71fb-4e68-af1c-7c68a5b92b06)
 
 # Setting Breakpoints in schema
