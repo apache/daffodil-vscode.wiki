@@ -398,7 +398,7 @@ When browsing the data in the `Physical` or `Logical` viewports, `Home` will tak
 
 * Ubuntu 22.04 (release date 04/21/2022) The debugger problem that occurs with the step over action in Ubuntu 20.04 and Ubuntu 24.04 has not been found to be a problem in Ubuntu 22.04.
 
-* At this time the debugger step into and step out actions have no code behind them, using either button results in an unrecoverable error. We have not found a way to disable the step into and step out buttons. This problem occurs in all Operating Systems.
+* At this time the debugger step into and step out actions have no code behind them, using either button results in an unrecoverable error. We have not found a way to disable the step into and step out buttons. This problem occurs in all Operating Systems. This is [noted as a GitHub Issue](https://github.com/apache/daffodil-vscode/issues/5).
 
 # Reporting Problems and Requesting New Features
 
