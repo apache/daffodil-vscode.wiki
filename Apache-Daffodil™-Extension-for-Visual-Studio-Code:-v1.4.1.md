@@ -384,7 +384,13 @@ When browsing the data in the `Physical` or `Logical` viewports, `Home` will tak
 
 # Known Issues in v1.4.1
 
-## Debugger
+## General Issues
+* Some nightly tests are still failing intermittently due to GitHub runners. 
+* The extension doesn't show an error or popup for parse operation errors. 
+* The extension shows a non-specific error popup and terminal output for bad schema definition errors. 
+* TDML Copy, Execute, and Append Functionality is currently not working on the MacOS Platform 
+
+## Debugger Issues Originating from 1.4.0
 
 * Ubuntu 24.02 (release date 04/25/2024) When using the debugger to step through a dfdl schema utilizing the step over action, the step over action will trigger dfdl intellisense to display a list of suggestions when a line in the schema is reached that results in output to the infoset. This problem can be mitigated by disabling "WaylandEnable" by uncommenting "#WaylandEnable=false" in the /etc/gdm3/custom.conf configuration file and rebooting the system.
 
