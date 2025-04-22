@@ -382,7 +382,7 @@ When using `Single Byte Editing Mode`, `CTRL-ENTER` will insert a byte to the le
 
 When browsing the data in the `Physical` or `Logical` viewports, `Home` will take you to the top of the edited file, `End` will take you to the end of the edited file, `Page-Up` will give you the previous page of the edited file, `Page-Down` will give you the next page of the edited file, `Arrow-Up` will give you the previous line of the edited file, and `Arrow-Down` will give you the next line of the edited file. 
 
-# Known Issues in v1.4.0
+# Known Issues in v1.4.1
 
 ## Debugger
 
@@ -394,15 +394,9 @@ When browsing the data in the `Physical` or `Logical` viewports, `Home` will tak
 
 * At this time the debugger step into and step out actions have no code behind them, using either button results in an unrecoverable error. We have not found a way to disable the step into and step out buttons. This problem occurs in all Operating Systems.
 
-## Data Editor
-
-* To change the Ωedit port, change the port in `.vscode/launch.json` rather than the extension-level settings.json.  Currently the global extension-level settings are not being taken into consideration (https://github.com/apache/daffodil-vscode/issues/1127).
-
-* When closing the last Data Editor tab, a popup appears that says the Ωedit server failed to shutdown, despite the fact that it did indeed shutdown (https://github.com/apache/daffodil-vscode/issues/1128).  This popup can be safely ignored.
-
 # Reporting Problems and Requesting New Features
 
-If problems are encountered or new features are desired, create tickets [here](https://github.com/apache/daffodil-vscode/issues).
+If problems are encountered or new features are desired, create [a GitHub Issue](https://github.com/apache/daffodil-vscode/issues) and label the issue as appropriate. Be sure to include as much information as possible for us to fully understand the problem and/or suggestion. 
 
 # Getting Help
 
