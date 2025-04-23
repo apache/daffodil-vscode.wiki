@@ -133,6 +133,15 @@ This default configuration will prompt the user to select the DFDL Schema and da
 }
 ```
 
+## Dropdown for Log Level
+A dropdown list has been added in the launch config wizard under Log Level settings. There are four different options to select including DEBUG, INFO, WARNING, ERROR, and CRITICAL.
+
+![{B8280E94-2587-48E7-B447-96B2EB3C8174}](https://github.com/user-attachments/assets/e5535a52-ec86-4193-8e99-ce2733c0e369)  
+
+## Root element and namespace auto suggestions/finding
+In the launch.json file, there's new suggestion mode that gives you suggestions to fill in for rootname. If you specify the specific schema path, and then save the file, and reopen it. Go to rootname, delete whatever value is set, it will show you various suggestions.
+
+![{BF0ED43F-FE6C-4076-9304-1B93DB970B3E}](https://github.com/user-attachments/assets/9bdaab4b-71fb-4e68-af1c-7c68a5b92b06)
 ## Launch a DFDL Parse Debugging Session
 
 Using the launch profile above a `DFDL parse: My Data` menu item at the top of the `Run and Debug` pane (Command-Shift-D) will display. Then press the `play` button to start the debugging session.
@@ -170,16 +179,6 @@ Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = 
 Enhanced Debugging in Visual Studio Code (VS Code) by developing a dedicated command panel for DFDL. Now, all debugging-related commands are conveniently grouped in one place, making them easier to find and use. This command panel dynamically updates to only show relevant commands based on the current debug mode and can be quickly executed using a play button.
 
 ![{D03B1D68-20CC-4F42-901F-0728C8137038}](https://github.com/user-attachments/assets/52165b90-3dd5-495b-8b86-bd15b4f960a1)
-
-# Dropdown for Log Level
-A dropdown list has been added in the launch config wizard under Log Level settings. There are four different options to select including DEBUG, INFO, WARNING, ERROR, and CRITICAL.
-
-![{B8280E94-2587-48E7-B447-96B2EB3C8174}](https://github.com/user-attachments/assets/e5535a52-ec86-4193-8e99-ce2733c0e369)  
-
-# Root element and namespace auto suggestions/finding
-In the launch.json file, there's new suggestion mode that gives you suggestions to fill in for rootname. If you specify the specific schema path, and then save the file, and reopen it. Go to rootname, delete whatever value is set, it will show you various suggestions.
-
-![{BF0ED43F-FE6C-4076-9304-1B93DB970B3E}](https://github.com/user-attachments/assets/9bdaab4b-71fb-4e68-af1c-7c68a5b92b06)
 
 # Setting Breakpoints in schema
 If you want to be able to set breakpoints in the schema file, make sure that the language mode is set to DFDL. If not, it will not allow you to set breakpoints in the file. In order to change the language mode, click on the language on the bottom right where DFDL is, and the command palette will allow you to select various languages. 
