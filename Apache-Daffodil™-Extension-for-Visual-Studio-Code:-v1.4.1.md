@@ -298,7 +298,7 @@ After selecting a file to edit, there will be a table with controls at the top o
 
 <img width="800" src="images/v1.3.1/DE-top-controls.png"/>
 
-The first section of the table is called `File Metrics` and it contains the path of the file being edited, its initial size in bytes, the size as the file is being edited, and the detected Content Type.  When changes are committed, the `Save` button will become enabled, allowing the changes to be saved to file.  The `Redo` and `Undo` buttons will redo and undo edit change transactions that have been applied.  The `Revert All` button will revert all edit changes that have been applied since the file was opened.  The `Profile` button will open the `Data Profiler` and allow profiling of all or a portion of the edited file.
+The first section of the table is called `File Metrics` and it contains the path of the file being edited, its initial size in bytes [`Disk Size`], the size as the file is being edited [`Computed Size`], and the detected Content Type.  When changes are committed, the `Save` button will become enabled, allowing the changes to be saved to file.  The `Redo` and `Undo` buttons will redo and undo edit change transactions that have been applied.  The `Revert All` button will revert all edit changes that have been applied since the file was opened.  The `Profile` button will open the `Data Profiler` and allow profiling of all or a portion of the edited file.
 
 <img width="400" src="images/v1.3.1/DE-filemetrics.png"/>
 
