@@ -136,12 +136,12 @@ This default configuration will prompt the user to select the DFDL Schema and da
 ## Dropdown for Log Level
 A dropdown list has been added in the launch config wizard under Log Level settings. There are four different options to select including DEBUG, INFO, WARNING, ERROR, and CRITICAL.
 
-![auto-suggestion](https://github.com/user-attachments/assets/87bc8f11-4e6d-4410-979d-5e27bcdb4c7e)
+![image](https://github.com/user-attachments/assets/baefb26f-3441-4088-8f36-ed35961d2a30)
 
 ## Root element and namespace auto suggestions/finding
 In the launch.json file, there's new suggestion mode that gives you suggestions to fill in for rootname. If you specify the specific schema path, and then save the file, and reopen it. Go to rootname, delete whatever value is set, it will show you various suggestions.
 
-![{BF0ED43F-FE6C-4076-9304-1B93DB970B3E}](https://github.com/user-attachments/assets/9bdaab4b-71fb-4e68-af1c-7c68a5b92b06)
+![auto-suggestion](https://github.com/user-attachments/assets/87bc8f11-4e6d-4410-979d-5e27bcdb4c7e)
 
 ## Launch a DFDL Parse Debugging Session
 
