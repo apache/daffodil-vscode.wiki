@@ -392,8 +392,6 @@ When browsing the data in the `Physical` or `Logical` viewports, `Home` will tak
 
 ## Debugger Issues Originating from 1.4.0
 
-* Ubuntu 24.02 (release date 04/25/2024) When using the debugger to step through a dfdl schema utilizing the step over action, the step over action will trigger dfdl intellisense to display a list of suggestions when a line in the schema is reached that results in output to the infoset. This problem can be mitigated by disabling "WaylandEnable" by uncommenting "#WaylandEnable=false" in the /etc/gdm3/custom.conf configuration file and rebooting the system.
-
 * Ubuntu 20.04 (release date 04/23/2020) When using the debugger to step through a dfdl schema utilizing the step over action, the step over action will trigger dfdl intellisense to display a list of suggestions when a line in the schema is reached that results in output to the infoset. A cause and solution have not yet been discovered. Note that the mitigation listed above for Ubuntu 24.04 was not found to be an effective mitigation for Ubuntu 20.04.
 
 * Ubuntu 22.04 (release date 04/21/2022) The debugger problem that occurs with the step over action in Ubuntu 20.04 and Ubuntu 24.04 has not been found to be a problem in Ubuntu 22.04.
