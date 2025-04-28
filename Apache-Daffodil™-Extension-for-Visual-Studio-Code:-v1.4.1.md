@@ -8,6 +8,47 @@ DFDL is a data modeling language used to describe file formats.  The DFDL langua
 
 The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease the burden on DFDL Schema developers, enabling them to develop high-quality, DFDL Schemas, in less time.  VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community. These attributes align well with the Apache Daffodil™ project and the Apache Daffodil™ Extension for Visual Studio Code.
 
+## Table of Contents
+
+- [Apache Daffodil™ Extension for Visual Studio Code](#apache-daffodil-extension-for-visual-studio-code)
+   * [Table of Contents](#table-of-contents)
+   * [Bundled Tools in the Apache Daffodil™ Extension for Visual Studio Code](#bundled-tools-in-the-apache-daffodil-extension-for-visual-studio-code)
+      + [DFDL Syntax Highlighting](#dfdl-syntax-highlighting)
+      + [DFDL Schema Code Completion](#dfdl-schema-code-completion)
+      + [Addition of Intellisense Hover Capability](#addition-of-intellisense-hover-capability)
+      + [Daffodil Data Parse Debugger](#daffodil-data-parse-debugger)
+      + [Data Editor](#data-editor)
+      + [Daffodil Test Data Markup Language (TDML)](#daffodil-test-data-markup-language-tdml)
+- [Prerequisites](#prerequisites)
+- [Installing the Apache Daffodil™ Extension for Visual Studio Code](#installing-the-apache-daffodil-extension-for-visual-studio-code)
+   * [Option 1: Install the Apache Daffodil™ Extension for Visual Studio Code From the Visual Studio Code Extension Marketplace](#option-1-install-the-apache-daffodil-extension-for-visual-studio-code-from-the-visual-studio-code-extension-marketplace)
+   * [Option 2: Install the Latest .Vsix File From the Apache Daffodil™ Extension for Visual Studio Code Release Page](#option-2-install-the-latest-vsix-file-from-the-apache-daffodil-extension-for-visual-studio-code-release-page)
+- [DFDL Schema Authoring Using Code Completion](#dfdl-schema-authoring-using-code-completion)
+   * [Set the Editor to "dfdl" mode](#set-the-editor-to-dfdl-mode)
+   * [DFDL Schema Authoring Features](#dfdl-schema-authoring-features)
+- [Debugging a DFDL Schema Using the Apache Daffodil™ Extension for Visual Studio Code’s Bundled Daffodil Data Parse Debugger](#debugging-a-dfdl-schema-using-the-apache-daffodil-extension-for-visual-studio-codes-bundled-daffodil-data-parse-debugger)
+   * [Debug Configuration](#debug-configuration)
+   * [Dropdown for Log Level](#dropdown-for-log-level)
+   * [Root element and namespace auto suggestions/finding](#root-element-and-namespace-auto-suggestionsfinding)
+   * [Launch a DFDL Parse Debugging Session](#launch-a-dfdl-parse-debugging-session)
+   * [Other Options for Launching a DFDL Parse Debugging Session](#other-options-for-launching-a-dfdl-parse-debugging-session)
+   * [Setting Breakpoints in the schema](#setting-breakpoints-in-the-schema)
+   * [Custom DFDL Debugger Views](#custom-dfdl-debugger-views)
+      + [Infoset Tools](#infoset-tools)
+      + [Inputstream Hex Viewer](#inputstream-hex-viewer)
+- [DFDL Command Panel](#dfdl-command-panel)
+- [TDML Support](#tdml-support)
+- [Data Editor](#data-editor-1)
+   * [Navigation](#navigation)
+   * [Keyboard Shortcuts](#keyboard-shortcuts)
+- [Known Issues in v1.4.1](#known-issues-in-v141)
+   * [General Issues](#general-issues)
+   * [Debugger Issues Originating from 1.4.0](#debugger-issues-originating-from-140)
+- [Reporting Problems and Requesting New Features](#reporting-problems-and-requesting-new-features)
+- [Getting Help](#getting-help)
+- [Contributing](#contributing)
+- [Additional Resources](#additional-resources)
+
 ## Bundled Tools in the Apache Daffodil™ Extension for Visual Studio Code
 
 ### [DFDL Syntax Highlighting](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.4.0#set-the-editor-to-dfdl-mode)
