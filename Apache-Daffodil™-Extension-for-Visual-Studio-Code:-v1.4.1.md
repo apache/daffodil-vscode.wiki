@@ -429,8 +429,6 @@ When browsing the data in the `Physical` or `Logical` viewports, `Home` will tak
 
 ## General Issues
 * Some nightly tests are still failing intermittently due to GitHub runners. 
-* The extension doesn't show an error or popup for parse operation errors. 
-* The extension shows a non-specific error popup and terminal output for bad schema definition errors. 
 * TDML Copy, Execute, and Append Functionality is currently not working on the MacOS Platform 
 
 ## Debugger Issues Originating from 1.4.0
