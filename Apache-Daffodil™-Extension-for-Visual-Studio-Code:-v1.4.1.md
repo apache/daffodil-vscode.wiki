@@ -187,6 +187,10 @@ A dropdown list has been added in the launch config wizard under Log Level setti
 
 ![image](https://github.com/user-attachments/assets/baefb26f-3441-4088-8f36-ed35961d2a30)
 
+Referenced Links:
+* https://sematext.com/blog/logging-levels/
+* https://www.crowdstrike.com/en-us/cybersecurity-101/next-gen-siem/logging-levels/
+
 ## Root element and namespace auto suggestions/finding
 In the launch.json file, there's a new suggestion mode that gives you suggestions to fill in for the rootname. If you specify the specific schema path, and then save the file, and reopen it. Go to rootname and delete whatever value is set-- it will show you various suggestions.
 
