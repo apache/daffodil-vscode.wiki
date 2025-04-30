@@ -179,11 +179,11 @@ This default configuration will prompt the user to select the DFDL Schema and da
 ## Dropdown for Log Level
 A dropdown list has been added in the launch config wizard under Log Level settings. There are four different options to select including DEBUG, INFO, WARNING, ERROR, and CRITICAL.
 
-Debug - A log level used for events considered to be useful during software debugging when more granular information is needed
-Info - An event happened, the event is purely informative and can be ignored during normal operations
-Warning - Unexpected behavior, but key features still works
-Error - One or more functionalities not working as expected
-Critical - Key feature not working, preventing whole program from working
+* Debug - A log level used for events considered to be useful during software debugging when more granular information is needed
+* Info - An event happened, the event is purely informative and can be ignored during normal operations
+* Warning - Unexpected behavior, but key features still works
+* Error - One or more functionalities not working as expected
+* Critical - Key feature not working, preventing whole program from working
 
 ![image](https://github.com/user-attachments/assets/baefb26f-3441-4088-8f36-ed35961d2a30)
 
