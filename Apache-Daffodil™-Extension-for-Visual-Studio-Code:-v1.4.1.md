@@ -10,6 +10,7 @@ The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease th
 
 ## Table of Contents
 
+
 - [Apache Daffodil™ Extension for Visual Studio Code](#apache-daffodil-extension-for-visual-studio-code)
    * [Table of Contents](#table-of-contents)
    * [Bundled Tools in the Apache Daffodil™ Extension for Visual Studio Code](#bundled-tools-in-the-apache-daffodil-extension-for-visual-studio-code)
@@ -23,6 +24,7 @@ The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease th
 - [Installing the Apache Daffodil™ Extension for Visual Studio Code](#installing-the-apache-daffodil-extension-for-visual-studio-code)
    * [Option 1: Install the Apache Daffodil™ Extension for Visual Studio Code From the Visual Studio Code Extension Marketplace](#option-1-install-the-apache-daffodil-extension-for-visual-studio-code-from-the-visual-studio-code-extension-marketplace)
    * [Option 2: Install the Latest .Vsix File From the Apache Daffodil™ Extension for Visual Studio Code Release Page](#option-2-install-the-latest-vsix-file-from-the-apache-daffodil-extension-for-visual-studio-code-release-page)
+- [Documentation](#documentation)
 - [DFDL Schema Authoring Using Code Completion](#dfdl-schema-authoring-using-code-completion)
    * [Set the Editor to "dfdl" mode](#set-the-editor-to-dfdl-mode)
    * [DFDL Schema Authoring Features](#dfdl-schema-authoring-features)
@@ -101,6 +103,12 @@ The latest `.vsix` (the file extension used for VS Code extensions) file can als
 
   * Using the command-line via `code --install-extension <path-to-downloaded-vsix-file>`; or
   * Use the "Extensions: Install from VSIX" command from within VS Code by opening the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P), and typing `vsix` to bring up the command and pointing it at the downloaded `.vsix` file.
+
+# Documentation
+
+For beginners that are new to the extension, please read our [introductory guide](https://github.com/apache/daffodil-vscode/wiki/Introduction-to-Daffodil-VS-Code-Extension) to quicky get started using the extension. 
+
+For those that are wishing to help contribute with the extension's development, development-relevant information can be found in [DEVELOPMENT.md](https://github.com/apache/daffodil-vscode/blob/main/DEVELOPMENT.md).
 
 # DFDL Schema Authoring Using Code Completion
 
