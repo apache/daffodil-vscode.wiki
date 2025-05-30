@@ -26,7 +26,7 @@ The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease th
    * [Option 2: Install the Latest .Vsix File From the Apache Daffodil™ Extension for Visual Studio Code Release Page](#option-2-install-the-latest-vsix-file-from-the-apache-daffodil-extension-for-visual-studio-code-release-page)
 - [Introductory Guide](#introductory-guide)
 - [DFDL Schema Authoring Using Code Completion](#dfdl-schema-authoring-using-code-completion)
-   * [Set the Editor to "dfdl" mode](#set-the-editor-to-dfdl-mode)
+   * [Automatic DFDL File Detection](#automatic-dfdl-file-detection)
    * [DFDL Schema Authoring Features](#dfdl-schema-authoring-features)
 - [Debugging a DFDL Schema Using the Apache Daffodil™ Extension for Visual Studio Code’s Bundled Daffodil Data Parse Debugger](#debugging-a-dfdl-schema-using-the-apache-daffodil-extension-for-visual-studio-codes-bundled-daffodil-data-parse-debugger)
    * [Debug Configuration](#debug-configuration)
@@ -110,9 +110,9 @@ For beginners that are new to the extension, please read our [introductory guide
 
 # DFDL Schema Authoring Using Code Completion
 
-## Set the Editor to "dfdl" mode
+## Automatic DFDL File Detection
 
-Since DFDL Schema files end with `.xsd` (XML Schema Definition or XSD), the editor needs to be informed specifically that DFDL mode is desired over the more general XML mode.  The mode is selected in the status bar at the bottom of the editor window.
+The extension will automatically detect files with the DFDL Schema extension `dfdl.xsd` and set the editor window to dfdl mode in the bottom right of the status bar. 
 
 ## DFDL Schema Authoring Features
 
