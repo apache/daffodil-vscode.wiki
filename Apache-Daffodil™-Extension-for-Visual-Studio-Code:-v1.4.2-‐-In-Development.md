@@ -258,20 +258,37 @@ To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging 
 <summary>Visual steps to generate a TDML file</summary>
 
 Configure launch.json to generate a TDML file.
+
 ![tdml-json-config](https://github.com/apache/daffodil-vscode/assets/72815523/e81a3b1d-00d2-4c47-95d6-7aa11ba7b340)
 
 Run the debug extension, and choose a dfdl schema and data file. Make sure the language mode is DFDL.
+
 ![tdml-language-mode](https://github.com/apache/daffodil-vscode/assets/72815523/ca016de7-1223-45f9-aefe-82f4bf214741)
 
 Press the continue button to produce the infoset.
+
 ![tdml-produce-infoset](https://github.com/apache/daffodil-vscode/assets/72815523/ac864cd6-0476-4f1e-a1cf-4e819b92e7d5)
 
-When the infoset generates, a temporary TDML schema will generate.
+When the infoset generates, a temporary TDML schema file will generate.
+
 ![tdml-generate-temp](https://github.com/apache/daffodil-vscode/assets/72815523/13d530bb-f630-460b-8050-558d9bb587df)
 
 </details>
 
-Once the Daffodil Parse has finished, an infoset and a TDML file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
+Once the Daffodil Parse has finished, an infoset and a temporary TDML schema file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
+
+<details>
+<summary>Notes regarding the temporary TDML schema file</summary>
+
+The temporary TDML schema will be generated in your operation system's temp directory as `generatedTDML.tdml`. On Windows, `generatedTDML.tdml` will be in `C:\Users\USERNAME\AppData\Local\Temp` folder. 
+
+![image](https://github.com/user-attachments/assets/971ce4c7-ce2e-4be6-8bf6-1f88b82af1af)
+
+For copying the TDML file and appending TDML test case(s) as described below, the extension uses the latest version of `generatedTDML.tdml` for the operations. Regenerating the TDML schema updates the temporary TDML schema. This also means that `generatedTDML.tdml` must already exist in your system's temp directory to work properly. Otherwise, an error message will be displayed. 
+
+![Append TDML error message example](https://github.com/user-attachments/assets/6fa61120-5e97-4d35-8be1-25f8cf1ca11e)
+
+</details>
 
 <details>
 <summary>Visual steps to copy the temporary TDML file to your project.</summary>
