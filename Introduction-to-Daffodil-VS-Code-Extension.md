@@ -163,7 +163,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
-|Introduction to the<br>**Apache Daffodil Extension** <br>for <br>**Visual Studio Code**<br><br>|![](images/new_users/VSCode_Extension0.png)|
+|Introduction to the<br>**Apache Daffodil Extension** <br>for <br>**Visual Studio Code**<br><br>|![](<img width="742" height="385" alt="image" src="https://github.com/user-attachments/assets/7d65f386-4e6d-4530-bf6a-40271204f696" />)|
 
 
 
