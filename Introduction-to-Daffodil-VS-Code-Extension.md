@@ -161,12 +161,10 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |Don't forget to save your configuration settings!<br><br>If you have a problem saving your settings, verify that you have opened a valid working folder.|![](images/new_users/Save.png)|
 |||
 
-|<div style="width:160px"></div>|<div style="width:325px"></div>|
-|:---|:---|
-|***Using Debugger for first time***<br>*Launch Config Wizard*||
-|Click on the run and debug button on the left hand side of VS Code window.<br><br>Then click on the click on the green arrow.|
-![image]("https://github.com/user-attachments/assets/e79e8945-58d6-4fbb-a36c-97097cb80d4d" />)|
-|||
+|<div style="width:200px"></div>|<div style="width:250px"></div>|
+|:---|---|
+|Introduction to the<br>**Apache Daffodil Extension** <br>for <br>**Visual Studio Code**<br><br>|![](images/new_users/VSCode_Extension0.png)|
+
 
 
 
