@@ -164,7 +164,8 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:160px"></div>|<div style="width:325px"></div>|
 |:---|:---|
 |***Using Debugger for first time***<br>*Launch Config Wizard*||
-|Click on the run and debug button on the left hand side of VS Code window.<br><br>Then click on the click on the green arrow.|![](<img width="200" height="385" alt="image" src="https://github.com/user-attachments/assets/e79e8945-58d6-4fbb-a36c-97097cb80d4d" />)|
+|Click on the run and debug button on the left hand side of VS Code window.<br><br>Then click on the click on the green arrow.|
+![image]("https://github.com/user-attachments/assets/e79e8945-58d6-4fbb-a36c-97097cb80d4d" />)|
 |||
 
 
