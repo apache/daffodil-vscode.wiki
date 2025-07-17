@@ -166,7 +166,10 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |Debugging for the first time for Visual Studio Code <br> 1.) Click on the run and debug button on left hand column. <br><br> 2.)Click on green arrow. <br><br>|
 (<img width="742" height="385" alt="image" src="https://github.com/user-attachments/assets/7d65f386-4e6d-4530-bf6a-40271204f696" />)|
 
-
+|<div style="width:200px"></div>|<div style="width:250px"></div>|
+|:---|---|
+|It will prompt a dialog box <br> After the webpack has successfully compiled. Click on Debug Anyway <br><br>|
+(<img width="618" height="192" alt="image" src="https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1" />)|
 
 
 
