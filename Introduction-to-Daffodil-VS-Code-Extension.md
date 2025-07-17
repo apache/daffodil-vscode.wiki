@@ -171,7 +171,10 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |It will prompt a dialog box <br> After the webpack has successfully compiled. Click on Debug Anyway <br><br>|
 (<img width="618" height="192" alt="image" src="https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1" />)|
 
-
+|<div style="width:200px"></div>|<div style="width:250px"></div>|
+|:---|---|
+|Type Ctrl + Shift + P, and type configure launch.json <br> Under main schema file and input data file, click on browse and select the corresponding files. <br><br>|
+(<img width="898" height="352" alt="image" src="https://github.com/user-attachments/assets/e0471063-b37f-4788-9fb2-9a8affa6eaa6" />)|
 
 
 
