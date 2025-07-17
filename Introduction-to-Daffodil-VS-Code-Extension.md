@@ -184,5 +184,5 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
 |This will open up the data editor and the infoset files. <br><br>|
-(<img width="1920" height="677" alt="image" src="https://github.com/user-attachments/assets/40adf752-04be-4437-a7db-b0d502560ee6" />)|
+(<img width="720" height="323" alt="image" src="https://github.com/user-attachments/assets/40adf752-04be-4437-a7db-b0d502560ee6" />)|
 
