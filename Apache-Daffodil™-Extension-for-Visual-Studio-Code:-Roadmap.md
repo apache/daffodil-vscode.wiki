@@ -4,17 +4,51 @@
 
 ***
 
-## The Future of the Apache Daffodil™ Extension for Visual Studio Code
+## Releases 
 
-While the most recent release of the Apache Daffodil™ Extension for Visual Studio Code focused on the schema and the infoset, the theme of the next version will place additional emphasis on the input data.  The input data could be any kind of file, with different byte sizes, byte ordering, and alignments, so having robust hex editing capabilities is important.
+The goal is to have these Apache Daffodil VS Code Extension capabilities incrementally released, and published to the Marketplace every few months.
 
-It is also important to have the ability to set breakpoints not only in the schema, but also *in the data*, and allow for manipulating the data and watch it affect the parse outcome.  In other words, what happens to the parse when the data changes in some way.  While stepping through the debugger, the schema, the infoset, and the data views need to be kept in sync.
+The following table will be updated as new releases are published, or the themes/emphasis of a release change.
 
-***
+However, this is all highly subject to change based on the needs of the user community, and on what community developers choose to work.
 
-## Desired Features of the Input Data Editor
+The semantic versioning release identifications are also subject to change.
 
-For organizational purposes, the desired features for the Apache Daffodil™ Extension for Visual Studio Code are broken down into eight functional areas.
+| Release | Description | Issues |
+| :------ | :---------- | :----- |
+| [1.1.0](https://daffodil.apache.org/vscode/1.1.0/) <br /> 2022-08-22     | UI wireframes showing a vision of the data editor has been posted for discussion and feedback. The main editing viewport now has support for the delete and insert editing primitives in addition to overwrite. Support for multiple viewports, being able to undo and redo changes, cut and paste, and file saving are implemented. | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.1.0+) |
+| [1.2.0](https://daffodil.apache.org/vscode/1.2.0/) <br /> 2022-12-06 | Search and replace is implemented. Full-stack testing is in place. | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.2.0+) |
+| [1.3.0](https://daffodil.apache.org/vscode/1.3.0/) <br /> 2023-07-06  | Improvements to DFDL auto-completion (aka, "Intellisense").  Basic support for TDML. Editing is permitted in any of several viewports. Each viewport can display data in different formats (e.g, binary, hex, ascii, big and little endian integers). | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.3.0+) |
+| [1.3.1](https://daffodil.apache.org/vscode/1.3.1/) <br /> 2023-09-12 | Refinement of DFDL auto-completion (aka, "Intellisense"), Data editor large file support, mode simplification, incremental search and replace, updates to views and selections, multitasking support, data profiler, content discovery and editing additions | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.3.1) |
+| [1.4.0](https://daffodil.apache.org/vscode/1.4.0/) <br /> 2024-11-13  | Unicode detection and profiling, language guessing, adjustable viewports, additional data display features, segment saving to file, streaming transforms MVP, breakpoints can be set at data offsets and debugging can start and stop at specified offsets.  | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.4.0) |
+| [1.4.1](https://daffodil.apache.org/vscode/1.4.1/) <br /> 2025-06-30  | Unicode detection and profiling, language guessing, adjustable viewports, additional data display features, segment saving to file, streaming transforms MVP, breakpoints can be set at data offsets and debugging can start and stop at specified offsets.  | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.4.1) |
+| 1.4.2 <br /> Target: November, 2025 | Enhance DFDL Schema auto-completion tool (Intellisense). Debugger enhancement with Step-in and step-out functionality. Improve tutorials and user documentation. Resolve various issues to improve overall stability and performance. Update codebase to be compatible with Scala 2.13 to support DFDL 3.11 | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.4.2) |
+
+## Release Plan (Suggested)
+
+| Release | Description | 
+| :------ | :---------- | 
+| 1.5.0   |  Last release in Daffodil VS Code Extension 1.x line that supports Daffodil 3.x line <br /> The data editor search/replace without changing the file size. <br />TDML GUI user experience enhancements. <br />Smarter auto-completion. <br /> Ability to validate daffodil parsed files with the schema. | 
+| 2.0.0   |  Major release <br /> Supports Daffodil 4.x.x line | 
+
+## Proposed Future Features:
+
+Support for:
+* Scala 3.x
+* Support Java 11, 17, 21, 25
+* A `Properties View` component.
+* Automated checkpoints.
+* Transformations of a byte range (with checkpoints allowing undo/redo).
+* Encrypt/Decrypt, Compress/Decompress and Encode/Decode data segments in data editor.
+* Additional encodings in the data editor.
+* Data profiler improvements.
+* Implement a transformation dataflow using XSLT and validate transformed data using Schematron.
+
+More to come...
+
+## Features of the Apache Daffodil™ Extension for Visual Studio Code
+
+For organizational purposes, the desired features for the Apache Daffodil™ Extension for Visual Studio Code are broken down into following functional areas.
 
 ### 1. File Type Support (FTS)
 
@@ -162,7 +196,7 @@ Selecting this command will display menus allowing the user to select the follow
 
 This command will start the Daffodil process in run mode.  This command will provide an option to start the Daffodil process in debug mode.  The location of the DFDL Schema is expected to be relative to the location of the TDML File.  It will be the responsibility of the user who created the TDML file to ensure that packaging of their TDML file is correct.
 
-### IntelliSense Auto Completion (INT)
+### 9. IntelliSense Auto Completion (INT)
 
 **9.1 The extension needs to provide context sensitive auto completion suggestion (IntelliSense) based on the DFDL language.**
 
@@ -180,43 +214,12 @@ This command will start the Daffodil process in run mode.  This command will pro
 
 **9.8 IntelliSense suggestions need to work when attributes are split on multiple lines.**
 
-### DFDL Schema Syntax Colorization (SYN)
+### 10. DFDL Schema Syntax Colorization (SYN)
 
 **10.1 Provide DFDL syntax colorization.**
 
 **10.2 Matching tags within the dfdl schema need to be highlighted.**
 
 **10.3 XPath expressions embedded within dfdl schema should be highlighted.**
-
-***
-
-## Release Plan (Proposed)
-
-The goal is to have these Apache Daffodil VS Code Extension capabilities incrementally released, and published to the Marketplace every few months.
-
-The following table will be updated as new releases are published, or the themes/emphasis of a release change.
-
-However, this is all highly subject to change based on the needs of the user community, and on what community developers choose to work.
-
-The semantic versioning release identifications are also subject to change.
-
-| Release | Published to Marketplace? | Description | Issues |
-| :------ | :------------------------ | :---------- | :----- |
-| 1.1.0 <br /> Target: July, 2022     | ✅ Yes | UI wireframes showing a vision of the data editor has been posted for discussion and feedback. The main editing viewport now has support for the delete and insert editing primitives in addition to overwrite. Support for multiple viewports, being able to undo and redo changes, cut and paste, and file saving are implemented. | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.1.0+) |
-| 1.2.0 <br /> Target: December, 2022 | ✅ Yes | Search and replace is implemented. Full-stack testing is in place. | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.2.0+) |
-| 1.3.0 <br /> Target: July, 2023  | ✅ Yes | Improvements to DFDL auto-completion (aka, "Intellisense").  Basic support for TDML. Editing is permitted in any of several viewports. Each viewport can display data in different formats (e.g, binary, hex, ascii, big and little endian integers). | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.3.0+) |
-| 1.3.1 <br /> Target: August, 2023 | ✅ Yes |Refinement of DFDL auto-completion (aka, "Intellisense"), Data editor large file support, mode simplification, incremental search and replace, updates to views and selections, multitasking support, data profiler, content discovery and editing additions | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.3.1) |
-| 1.4.0 <br /> Target: November, 2024  | ✅ Yes | Unicode detection and profiling, language guessing, adjustable viewports, additional data display features, segment saving to file, streaming transforms MVP, breakpoints can be set at data offsets and debugging can start and stop at specified offsets.  | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.4.0) |
-
-## Beyond 1.4.0:
-
-Support for:
-
-* A `Properties View` component.
-* Automated checkpoints.
-* Transformations of a byte range (with checkpoints allowing undo/redo).
-* Additional encodings in the data editor.
-
-More to come...
 
 ---
