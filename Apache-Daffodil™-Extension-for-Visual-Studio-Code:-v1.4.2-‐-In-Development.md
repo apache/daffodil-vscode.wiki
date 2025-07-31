@@ -114,7 +114,7 @@ For beginners that are new to the extension, please read our [introductory guide
 
 The extension will automatically detect files with the DFDL Schema extension `dfdl.xsd` and set the editor window to dfdl mode in the bottom right of the status bar. 
 
-<img width="865" height="490" alt="image" src="https://github.com/user-attachments/assets/b168f835-df3c-4ab2-b7c2-dd5b84a1c9dc" />
+<img width="814" height="452" alt="image" src="https://github.com/user-attachments/assets/0a88da3f-693e-474c-b5ae-806693c44d6f" />
 
 In the event automatic DFDL file detection doesn't work, one can manually select the editor to be in DFDL mode. This can be done by selecting the language mode in the bottom right of the status bar and then configuring file associations. 
 
