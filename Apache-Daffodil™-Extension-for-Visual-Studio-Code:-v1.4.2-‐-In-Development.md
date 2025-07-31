@@ -26,7 +26,6 @@ The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease th
    * [Option 2: Install the Latest .Vsix File From the Apache Daffodil™ Extension for Visual Studio Code Release Page](#option-2-install-the-latest-vsix-file-from-the-apache-daffodil-extension-for-visual-studio-code-release-page)
 - [Introductory Guide](#introductory-guide)
 - [DFDL Schema Authoring Using Code Completion](#dfdl-schema-authoring-using-code-completion)
-   * [Automatic DFDL File Detection](#automatic-dfdl-file-detection)
    * [Set the Editor to "dfdl" mode](#set-the-editor-to-dfdl-mode)
    * [DFDL Schema Authoring Features](#dfdl-schema-authoring-features)
 - [Debugging a DFDL Schema Using the Apache Daffodil™ Extension for Visual Studio Code’s Bundled Daffodil Data Parse Debugger](#debugging-a-dfdl-schema-using-the-apache-daffodil-extension-for-visual-studio-codes-bundled-daffodil-data-parse-debugger)
@@ -111,11 +110,11 @@ For beginners that are new to the extension, please read our [introductory guide
 
 # DFDL Schema Authoring Using Code Completion
 
-## Automatic DFDL File Detection
+## Set the Editor to "dfdl" mode
 
 The extension will automatically detect files with the DFDL Schema extension `dfdl.xsd` and set the editor window to dfdl mode in the bottom right of the status bar. 
 
-## Set the Editor to "dfdl" mode
+<img width="865" height="490" alt="image" src="https://github.com/user-attachments/assets/b168f835-df3c-4ab2-b7c2-dd5b84a1c9dc" />
 
 In the event automatic DFDL file detection doesn't work, one can manually select the editor to be in DFDL mode. This can be done by selecting the language mode in the bottom right of the status bar and then configuring file associations. 
 
