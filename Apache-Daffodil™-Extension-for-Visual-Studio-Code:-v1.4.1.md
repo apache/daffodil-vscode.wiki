@@ -230,11 +230,29 @@ If you want to be able to set breakpoints in the schema file, make sure that the
 
 ![{2559195A-206E-4051-97DD-630850F0A4DC}](https://github.com/user-attachments/assets/6eaeecaa-1f16-4cd8-b6d7-c60cd01a2838)
 
+Note that not all lines in the schema a valid breakpoints. It is suggested that you experiment with setting multiple breakpoints until you become familiar with which points in the schema will actually halt operation of the parser. Getting VSCode to ignore attempts to set breakpoints in invalid locations is targeted as a future enhancement.
+
+## Notes on Debugging Operation
+
+The code being executed within Daffodil is a parser that it constructed based upon the provided schema.
+There is not a one-to-one correspondence between the schema structure and that of the parser. This means that there is not a one-to-one correspondence between the lines in the schema and what Daffodil executes when the user asks the debugger to “step”.
+
+There will be instances where the “step” does not result in movement of the indicator showing current location within the schema or a change of position within the data file being parsed. This is similar to, but more exaggerated than, debugging high-level source code compiled with optimization enabled.  
+The very first step is one which seems to produce no changes. However, if you are looking at the view of the temporary infoset file, you can see that it actually gets populated with some initial data from this step operation.
+
+Additionally, when the parser determines that the current path is incorrect, it will backtrack. In these cases, data may be removed from the infoset file and the positions marked in both the schema and data files may move backwards.
+
 ## Custom DFDL Debugger Views
 
 ### Infoset Tools
 
 Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+
+### DFDL-Variable Display
+
+DFDL Variables defined in the schema can be viewed in the VSCode panel, however, the user must expand the correct view to make them visible. They are located under the title "Schema" and divided by whether or not their name includes a namespace.
+
+<img width="335" height="594" alt="image" src="https://github.com/user-attachments/assets/992db08a-5401-4617-8d45-4e9d436e7539" />
 
 ### Inputstream Hex Viewer
 
