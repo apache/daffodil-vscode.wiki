@@ -242,6 +242,19 @@ The very first step is one which seems to produce no changes. However, if you ar
 
 Additionally, when the parser determines that the current path is incorrect, it will backtrack. In these cases, data may be removed from the infoset file and the positions marked in both the schema and data files may move backwards.
 
+Some smaller schemas or data files may parse very quickly, causing a user to not realize that anything has be processed. The best way to avoid this is to ensure your configuration has "Stop on Entry" set.
+
+Depending on the user's configuration here are some things to look for that indicate file parsing has occurred:
+
+Pop-up window in bottom right corner showing that the infoset file was written.
+
+<img width="552" height="117" alt="image" src="https://github.com/user-attachments/assets/8fda1878-981b-417d-b876-2223327bbb79" />
+
+Tab on right side of window showing temporary infoset file was created  & deleted:
+
+<img width="450" height="44" alt="image" src="https://github.com/user-attachments/assets/66158893-d9c5-444c-8216-2ef7ea4d00e5" />
+
+
 ## Custom DFDL Debugger Views
 
 ### Infoset Tools
