@@ -192,3 +192,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |This will open up the data editor and the infoset files. <br><br>|
 (<img width="720" height="323" alt="image" src="https://github.com/user-attachments/assets/40adf752-04be-4437-a7db-b0d502560ee6" />)|
 
+|<div style="width:200px"></div>|<div style="width:205px"></div>|
+|:---|:---|
+|***Configure launch.json to generate a TDML file.***<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/e81a3b1d-00d2-4c47-95d6-7aa11ba7b340)|
+
