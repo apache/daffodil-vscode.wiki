@@ -196,3 +196,6 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |:---|:---|
 |***Configure launch.json to generate a TDML file.***<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/e81a3b1d-00d2-4c47-95d6-7aa11ba7b340)|
 
+|<div style="width:200px"></div>|<div style="width:205px"></div>|
+|:---|:---|
+|Run the debug extension, and choose a dfdl schema and data file. Make sure the language mode is DFDL.<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/ca016de7-1223-45f9-aefe-82f4bf214741)|
