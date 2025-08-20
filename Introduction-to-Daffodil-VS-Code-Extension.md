@@ -164,7 +164,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Debugging for the first time for Visual Studio Code***||
-|Click on the run and debug button on left hand column<br><br>Click on green arrow|![commandpalletedaff](https://github.com/user-attachments/assets/816587d8-d2f9-47a5-be4d-8189791162d8)|
+|Click on the run and debug button on left hand column<br><br>Click on green arrow|![commandpalletedaff](https://github.com/user-attachments/assets/23ab36b5-e835-410b-8cf5-3239e060f795)|
 
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
