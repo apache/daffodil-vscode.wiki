@@ -166,32 +166,20 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |***Debugging for the first time for Visual Studio Code***<br><ul><li>Click on the run and debug button on left hand column<ul><li>***Click on green arrow***|![commandpalletedaff](https://github.com/user-attachments/assets/816587d8-d2f9-47a5-be4d-8189791162d8)|
 
 
-|<div style="width:200px"></div>|<div style="width:205px"></div>|
-|:---|:---|
-|***Debugging for the first time for Visual Studio Code***||
-|Click on the run and debug button on left hand column<br><br>***Click on green arrow***</li><br><br><br><br></ol>|![](<img width="825" height="466" alt="{FBF498F1-4172-49FA-99D8-1DD1095B3334}" src="https://github.com/user-attachments/assets/015357ec-ba32-4901-9cf8-30ad014abe57" />)|
-
-
-|<div style="width:200px"></div>|<div style="width:250px"></div>|
-|:---|---|
-|***Debugging for the first time for Visual Studio Code*** <br><br> 1.) Click on the run and debug button on left hand column. <br><br> 2.)Click on green arrow. <br><br>|
-(</li></ul>|![commandpalletedaff](https://github.com/user-attachments/assets/a9ad737b-2feb-4c77-a7af-b2191f5b59fd)|
-|<ul><li>|
-
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
 |It will prompt a dialog box <br> After the webpack has successfully compiled. Click on Debug Anyway <br><br>|
-(<img width="618" height="192" alt="image" src="https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1" />)|
+(https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
 |Type Ctrl + Shift + P, and type configure launch.json <br> Under main schema file and input data file, click on browse and select the corresponding files. Example Schema files: https://github.com/DFDLSchemas/PNG/tree/master/src/main/resources/com/mitre/png/xsd <br><br>|
-(<img width="898" height="352" alt="image" src="https://github.com/user-attachments/assets/e0471063-b37f-4788-9fb2-9a8affa6eaa6" />)|
+(https://github.com/user-attachments/assets/e0471063-b37f-4788-9fb2-9a8affa6eaa6)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
 |After selecting the files, click on the green arrow to start debugging. <br><br>|
-(<img width="720" height="323" alt="image" src="https://github.com/user-attachments/assets/e235cd1d-3be5-4452-b054-ef0b6b26de29" />)|
+(https://github.com/user-attachments/assets/e235cd1d-3be5-4452-b054-ef0b6b26de29)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
