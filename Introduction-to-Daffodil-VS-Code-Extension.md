@@ -180,11 +180,13 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
+|***Debugging for the first time for Visual Studio Code***||
 |After selecting the files, click on the green arrow to start debugging.|
 ![commandpalletedaff](https://github.com/user-attachments/assets/e235cd1d-3be5-4452-b054-ef0b6b26de29)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
+|***Debugging for the first time for Visual Studio Code***||
 |This will open up the data editor and the infoset files.|
 ![commandpalletedaff](https://github.com/user-attachments/assets/40adf752-04be-4437-a7db-b0d502560ee6)|
 
