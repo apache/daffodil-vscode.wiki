@@ -175,8 +175,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
 |***Debugging for the first time for Visual Studio Code***||
-|Type Ctrl + Shift + P, and type configure launch.json <br> Under main schema file and input data file, click on browse and select the corresponding files. <br> Example Schema files: https://github.com/DFDLSchemas/|
-![commandpalletedaff](https://github.com/user-attachments/assets/e0471063-b37f-4788-9fb2-9a8affa6eaa6)|
+|Type Ctrl + Shift + P, and type configure launch.json <br> Under main schema file and input data file <br> click on browse and select the corresponding files. <br> Example Schema files: https://github.com/DFDLSchemas/|![commandpalletedaff](https://github.com/user-attachments/assets/e0471063-b37f-4788-9fb2-9a8affa6eaa6)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
