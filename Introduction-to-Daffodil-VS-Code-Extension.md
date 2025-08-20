@@ -169,17 +169,17 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
 |It will prompt a dialog box <br> After the webpack has successfully compiled. Click on Debug Anyway <br><br>|
-(https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1)|
+![commandpalletedaff](https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
 |Type Ctrl + Shift + P, and type configure launch.json <br> Under main schema file and input data file, click on browse and select the corresponding files. Example Schema files: https://github.com/DFDLSchemas/PNG/tree/master/src/main/resources/com/mitre/png/xsd <br><br>|
-(https://github.com/user-attachments/assets/e0471063-b37f-4788-9fb2-9a8affa6eaa6)|
+![commandpalletedaff](https://github.com/user-attachments/assets/e0471063-b37f-4788-9fb2-9a8affa6eaa6)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
 |After selecting the files, click on the green arrow to start debugging. <br><br>|
-(https://github.com/user-attachments/assets/e235cd1d-3be5-4452-b054-ef0b6b26de29)|
+![commandpalletedaff](https://github.com/user-attachments/assets/e235cd1d-3be5-4452-b054-ef0b6b26de29)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
