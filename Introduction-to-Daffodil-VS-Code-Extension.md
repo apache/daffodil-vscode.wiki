@@ -167,17 +167,6 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |In the DFDL Command Panel, all of the debugging related commands are grouped in one place<br><br>Click on play button to execute the command|![commandpalletedaff](https://github.com/user-attachments/assets/23ab36b5-e835-410b-8cf5-3239e060f795)|
 
 
-|<div style="width:200px"></div>|<div style="width:250px"></div>|
-|:---|---|
-|***Debugging for the first time for Visual Studio Code***||
-|It will prompt a dialog box <br><br> After the webpack has successfully compiled. Click on Debug Anyway|![commandpalletedaff](https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1)|
-
-
-|<div style="width:200px"></div>|<div style="width:250px"></div>|
-|:---|---|
-|***Debugging for the first time for Visual Studio Code***||
-|This will open up the data editor and the infoset files.|![commandpalletedaff](https://github.com/user-attachments/assets/40adf752-04be-4437-a7db-b0d502560ee6)|
-
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Generate TDML Temporary File***||
