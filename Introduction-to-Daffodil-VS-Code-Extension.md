@@ -190,44 +190,55 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Generate TDML Temporary File***||
 |***Configure launch.json to generate a TDML file.***<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/e81a3b1d-00d2-4c47-95d6-7aa11ba7b340)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Generate TDML Temporary File***||
 |Run the debug extension, and choose a dfdl schema and data file. Make sure the language mode is DFDL.<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/ca016de7-1223-45f9-aefe-82f4bf214741)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Generate Temporary TDML File***||
 |Press the continue button to produce the infoset.<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/ac864cd6-0476-4f1e-a1cf-4e819b92e7d5)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Generate Temporary TDML File***||
 |When the infoset generates, a temporary TDML schema will generate.<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/13d530bb-f630-460b-8050-558d9bb587df)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Copy TDML File***||
 |Close all windows except the DFDL schema window.  Click “Copy TDML File” in the dropdown.<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/60d2f50e-763e-474d-b231-1e1a4fd75eee)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Copy TDML File***||
 |Enter a name for the TDML file, click “Save TDML File. <br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/89408741-e28e-459c-bf98-a9ca373230cf)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Copy TDML File***||
 |Close the DFDL schema in the editor window.  Click the explore tab to verify file is in project folder. <br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/850b7203-8ef6-465e-80a3-f79ea518f263)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Execute TDML File***||
 |Click on the explore tab to display the file view. Select a TDML file.  <br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/652a3e45-fcf8-4dca-b206-32cd8d40b40e)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Execute TDML File***||
 |After the TDML file opens, select the “Execute TDML” option from the dropdown.  <br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/b1b82a81-6866-44c4-b89b-4d1c235c87a5)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Execute TDML File***||
 |Quickly select a test case and description.  <br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/2418ce3e-d5ed-4168-8551-c5295e717928)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
+|***Execute TDML File***||
 |The DFDL schema and a new infoset will utilize the values from the TDML file.   <br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/a85b2ce5-5e27-42aa-ad23-0c35f1356759)|
