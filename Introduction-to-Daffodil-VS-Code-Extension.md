@@ -161,6 +161,10 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |Don't forget to save your configuration settings!<br><br>If you have a problem saving your settings, verify that you have opened a valid working folder.|![](images/new_users/Save.png)|
 |||
 
+|<div style="width:200px"></div>|<div style="width:205px"></div>|
+|:---|:---|
+|***Debugging for the first time for Visual Studio Code***<br><ul><li>Click on the run and debug button on left hand column<ul><li>***Click on green arrow***</li><li>When the list shows `Daffdodil Debug: Configure launch.json`, select it</li></ul>|![commandpalletedaff](https://github.com/user-attachments/assets/a9ad737b-2feb-4c77-a7af-b2191f5b59fd)|
+
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
