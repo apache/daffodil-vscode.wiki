@@ -172,15 +172,6 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |***Debugging for the first time for Visual Studio Code***||
 |It will prompt a dialog box <br><br> After the webpack has successfully compiled. Click on Debug Anyway|![commandpalletedaff](https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1)|
 
-|<div style="width:200px"></div>|<div style="width:250px"></div>|
-|:---|---|
-|***Debugging for the first time for Visual Studio Code***||
-|Type Ctrl + Shift + P, and type configure launch.json <br><br> Under main schema file and input data file <br><br> click on browse and select the corresponding files. <br><br> Example Schema files: https://github.com/DFDLSchemas/|![commandpalletedaff](https://github.com/user-attachments/assets/e0471063-b37f-4788-9fb2-9a8affa6eaa6)|
-
-|<div style="width:200px"></div>|<div style="width:250px"></div>|
-|:---|---|
-|***Debugging for the first time for Visual Studio Code***||
-|After selecting the files, click on the green arrow to start debugging.|![commandpalletedaff](https://github.com/user-attachments/assets/e235cd1d-3be5-4452-b054-ef0b6b26de29)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
