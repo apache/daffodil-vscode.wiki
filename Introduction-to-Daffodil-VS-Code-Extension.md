@@ -164,13 +164,13 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Debugging for the first time for Visual Studio Code***||
-|Click on the run and debug button on left hand column<br><br>***Click on green arrow***|![commandpalletedaff](https://github.com/user-attachments/assets/816587d8-d2f9-47a5-be4d-8189791162d8)|
+|Click on the run and debug button on left hand column<br><br>Click on green arrow|![commandpalletedaff](https://github.com/user-attachments/assets/816587d8-d2f9-47a5-be4d-8189791162d8)|
 
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
-|It will prompt a dialog box <br> After the webpack has successfully compiled. Click on Debug Anyway <br><br>|
-![commandpalletedaff](https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1)|
+|***Debugging for the first time for Visual Studio Code***||
+|It will prompt a dialog box <br><br> After the webpack has successfully compiled. Click on Debug Anyway|![commandpalletedaff](https://github.com/user-attachments/assets/816fee83-7e23-42e2-beab-9b68639899e1)|
 
 |<div style="width:200px"></div>|<div style="width:250px"></div>|
 |:---|---|
