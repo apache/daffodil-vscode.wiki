@@ -164,7 +164,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Debugging for the first time for Visual Studio Code***||
-|In the DFDL Command Panel, all of the debugging related commands are grouped in one place<br><br>Click on play button to execute the command|![commandpalletedaff](https://github.com/user-attachments/assets/23ab36b5-e835-410b-8cf5-3239e060f795)|
+|After configuring the launch.json, click on the run and debug section. <br><br>Click on play button to execute the command|![commandpalletedaff](https://github.com/user-attachments/assets/21f39fea-355d-4f98-86ae-7a3989d9ea43)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
