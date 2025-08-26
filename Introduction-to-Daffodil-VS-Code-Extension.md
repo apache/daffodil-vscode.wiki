@@ -169,7 +169,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Debugging for the first time for Visual Studio Code***||
-|Select the data editor command<br><br>Click on play button to execute the command<br><br>It should open up an empty data editor<br><br>Then it will prompt you to select an input file|![commandpalletedaff](https://github.com/user-attachments/assets/b9447e06-899f-4a38-92be-4b7b1ccea574)|
+|You will see the data editor pop up!|![commandpalletedaff](https://github.com/user-attachments/assets/56ac7f2d-6889-4a93-8bbe-052b20129e91)|
 
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
