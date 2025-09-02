@@ -225,7 +225,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Execute TDML File***||
-|Quickly select a test case.  <br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/2418ce3e-d5ed-4168-8551-c5295e717928)|
+|Type the name of the test case. <br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/2418ce3e-d5ed-4168-8551-c5295e717928)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
