@@ -180,7 +180,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Generate TDML Temporary File***||
-|In launch config wizrd, set TDML action to generate, and save.<br><br>|![]((images/new_users/TDML_Action.png))|
+|In launch config wizard, set TDML action to generate, and save.|![]((images/new_users/TDML_Action.png))|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
