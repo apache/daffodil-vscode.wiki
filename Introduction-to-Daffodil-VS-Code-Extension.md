@@ -180,7 +180,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Generate TDML Temporary File***||
-|Configure launch.json to generate a TDML file.<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/e81a3b1d-00d2-4c47-95d6-7aa11ba7b340)|
+|In launch config wizrd, set TDML action to generate, and save.<br><br>|![]((images/new_users/TDML_Action.png))|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
