@@ -164,7 +164,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Debugging for the first time for Visual Studio Code***||
-|After configuring the launch.json, click on the run and debug section. <br><br>Click on play button to execute the command|![commandpalletedaff](https://github.com/user-attachments/assets/21f39fea-355d-4f98-86ae-7a3989d9ea43)|
+|Click on play button to start a DFDL schema debugging session|![commandpalletedaff](https://github.com/user-attachments/assets/21f39fea-355d-4f98-86ae-7a3989d9ea43)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
@@ -180,7 +180,7 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
 |***Generate TDML Temporary File***||
-|Run the corresponding debug extension from prior step.<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/ca016de7-1223-45f9-aefe-82f4bf214741)|
+|Run the corresponding DFDL debug extension from prior step.<br><br>|![](https://github.com/apache/daffodil-vscode/assets/72815523/ca016de7-1223-45f9-aefe-82f4bf214741)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
