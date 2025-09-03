@@ -143,6 +143,10 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |***Configuring for First Use***<br>*Launch Config Wizard*||
 |<ul><li>Open Data Editor - Display contents of file being parsed. Defaults to Hex, but many configurable settings. Tracks position in file and allows modification of data.</li><li>Open Infoset Diff View - Can show the difference between output results of the current and previous parse.</li><li>Open Infoset View - Displays the partial resulting output of the file parsing. Note that parser often backtracks when portions of the parse are determined to be incorrect.</li></ul>|![](images/new_users/Open_Options.png)|
 
+|<div style="width:200px"></div>|<div style="width:205px"></div>|
+|:---|:---|
+|***Debugging for the first time for Visual Studio Code***||
+|Make sure you have open data editor on debug start checked in launch config wizard|![commandpalletedaff](https://github.com/user-attachments/assets/7fa26b7f-0e79-40e8-9927-03444dfc1acc)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
@@ -161,10 +165,6 @@ Leave the `${command:AskForSchemaName}`/`${command:AskForDataName}` values and y
 |Don't forget to save your configuration settings!<br><br>If you have a problem saving your settings, verify that you have opened a valid working folder.|![](images/new_users/Save.png)|
 |||
 
-|<div style="width:200px"></div>|<div style="width:205px"></div>|
-|:---|:---|
-|***Debugging for the first time for Visual Studio Code***||
-|Make sure you have open data editor on debug start checked in launch config wizard|![commandpalletedaff](https://github.com/user-attachments/assets/7fa26b7f-0e79-40e8-9927-03444dfc1acc)|
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
