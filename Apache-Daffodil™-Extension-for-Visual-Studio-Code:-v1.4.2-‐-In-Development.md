@@ -265,13 +265,13 @@ To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging 
 <details>
 <summary>Visual steps to generate a TDML file</summary>
 
-Configure launch.json to generate a TDML file.
+Set the TDML Action to generate and give a TDML Test Case Name.
 
-![tdml-json-config](https://github.com/apache/daffodil-vscode/assets/72815523/e81a3b1d-00d2-4c47-95d6-7aa11ba7b340)
+<img width="393" height="174" alt="image" src="https://github.com/user-attachments/assets/0ea0ba72-5193-45a7-8ab6-2a533d2cff70" />
 
-Run the debug extension, and choose a dfdl schema and data file. Make sure the language mode is DFDL.
+Run the debug extension and choose a DFDL schema and data file. Make sure the language mode is DFDL.
 
-![tdml-language-mode](https://github.com/apache/daffodil-vscode/assets/72815523/ca016de7-1223-45f9-aefe-82f4bf214741)
+<img width="263" height="41" alt="image" src="https://github.com/user-attachments/assets/e82c52a4-908e-4d49-a83a-e1d6ba2fb5ad" />
 
 Press the continue button to produce the infoset.
 
