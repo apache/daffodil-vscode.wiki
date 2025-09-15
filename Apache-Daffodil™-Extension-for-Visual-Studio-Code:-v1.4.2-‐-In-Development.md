@@ -349,6 +349,8 @@ To Execute a test case from a TDML file, use the following steps:
 <details>
 <summary>Visual steps to execute a TDML file</summary>
 
+<details>
+<summary>Method 1: Inside a TDML file</summary>
 Click on the explore tab to display the file view. Select a TDML file. 
 ![tdml-explore-view](https://github.com/apache/daffodil-vscode/assets/72815523/652a3e45-fcf8-4dca-b206-32cd8d40b40e)
 
@@ -360,6 +362,33 @@ Quickly select a test case and description.
 
 The DFDL schema and a new infoset will utilize the values from the TDML file. 
 ![tdml-execute-results](https://github.com/apache/daffodil-vscode/assets/72815523/a85b2ce5-5e27-42aa-ad23-0c35f1356759)
+</details>
+
+<details>
+<summary>Method 2: launch.json Configuration</summary>
+
+Open the `launch.json` configuration wizard
+
+<img width="606" height="63" alt="image" src="https://github.com/user-attachments/assets/e30452e6-dfd0-43a0-b980-87c4e0208c76" />
+
+In your config, set the TDML action to `execute`, specify the TDML test case name and file path, and then save the config. Note: The TDML file path defaults to `${AskForValidatedTDMLPath}` which indicates that a file dialog will prompt you for the TDML file to perform execute on, but you can set it to a file path directly pointing to a specific TDML file.
+
+<img width="380" height="230" alt="image" src="https://github.com/user-attachments/assets/178c9c9c-5851-45da-bfac-5e5354cbfa7a" />
+
+Execute the configuration you created
+
+<img width="456" height="68" alt="image" src="https://github.com/user-attachments/assets/254b0768-779c-4c1c-8c3b-a41c01e1bf2a" />
+
+If you have `${AskForValidatedTDMLPath}` for the TDML file path, pick the TDML file you want to execute in the file prompt
+
+<img width="935" height="688" alt="image" src="https://github.com/user-attachments/assets/e987c918-8a5d-406d-833c-b14447058435" />
+
+Your TDML file and TDML test case should be executing
+
+<img width="1096" height="714" alt="image" src="https://github.com/user-attachments/assets/9aa6c088-e171-4ac4-88fd-6d20a9ef9aeb" />
+
+</details>
+
 </details>
 
 A Daffodil Parse will then be launched. The DFDL Schema file and input data file to be used are determined by the selected test case in the TDML file. Optionally, the infoset generated from this parse can be compared to an infoset included in the zip archive containing the TDML file.
