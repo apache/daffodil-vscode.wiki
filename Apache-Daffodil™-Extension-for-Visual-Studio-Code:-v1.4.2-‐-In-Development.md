@@ -253,9 +253,11 @@ Enhanced Debugging in Visual Studio Code (VS Code) by developing a dedicated com
 
 ![{D03B1D68-20CC-4F42-901F-0728C8137038}](https://github.com/user-attachments/assets/52165b90-3dd5-495b-8b86-bd15b4f960a1)
 
-Commands will only appear on this panel if they are valid in the current context. Below is a table showing when these commands are enabled. The bottom section describes the keywords used by the extension to dynamically figure out whether to enable a command.
+Commands will only appear on this panel if they are valid in the current context. Below is a table showing when these commands are enabled. The bottom section in the first screenshot describes the keywords used by the extension to dynamically figure out whether to enable a command. Splitting them into two screenshots to prevent distortion.
 
-<img width="1716" height="253" alt="image" src="https://github.com/user-attachments/assets/bf3775bb-cd72-4405-ac1f-51aaf5d90571" />
+<img width="1065" height="253" alt="image" src="https://github.com/user-attachments/assets/cd7855db-fbfe-4302-8647-dc66539e0266" />
+
+<img width="652" height="97" alt="image" src="https://github.com/user-attachments/assets/9d2e7b55-d9c8-44b8-9017-d6652f5c3562" />
 
 
 # TDML Support
