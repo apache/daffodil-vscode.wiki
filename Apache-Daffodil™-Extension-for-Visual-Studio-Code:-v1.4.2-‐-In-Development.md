@@ -255,7 +255,7 @@ Enhanced Debugging in Visual Studio Code (VS Code) by developing a dedicated com
 
 Commands will only appear on this panel if they are valid in the current context. Below is a table showing when these commands are enabled. The bottom section in the first screenshot describes the keywords used by the extension to dynamically figure out whether to enable a command. Splitting them into two screenshots to prevent distortion.
 
-<img width="1065" height="253" alt="image" src="https://github.com/user-attachments/assets/cd7855db-fbfe-4302-8647-dc66539e0266" />
+<img width="1058" height="256" alt="image" src="https://github.com/user-attachments/assets/6fffdff1-fa93-44cd-bd50-178abb79023d" />
 
 <img width="652" height="97" alt="image" src="https://github.com/user-attachments/assets/9d2e7b55-d9c8-44b8-9017-d6652f5c3562" />
 
