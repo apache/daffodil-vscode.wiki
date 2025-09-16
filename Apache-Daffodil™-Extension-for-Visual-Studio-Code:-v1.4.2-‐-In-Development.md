@@ -253,6 +253,11 @@ Enhanced Debugging in Visual Studio Code (VS Code) by developing a dedicated com
 
 ![{D03B1D68-20CC-4F42-901F-0728C8137038}](https://github.com/user-attachments/assets/52165b90-3dd5-495b-8b86-bd15b4f960a1)
 
+Commands will only appear on this panel if they are valid in the current context. Below is a table showing when these commands are enabled. The bottom section describes the keywords used by the extension to dynamically figure out whether to enable a command.
+
+<img width="1716" height="253" alt="image" src="https://github.com/user-attachments/assets/bf3775bb-cd72-4405-ac1f-51aaf5d90571" />
+
+
 # TDML Support
 When uploading files to the mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases.
 
