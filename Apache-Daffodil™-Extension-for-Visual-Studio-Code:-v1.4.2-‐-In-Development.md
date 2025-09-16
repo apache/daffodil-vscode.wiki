@@ -288,7 +288,7 @@ Once the Daffodil Parse has finished, an infoset and a temporary TDML schema fil
 <details>
 <summary>Notes regarding the temporary TDML schema file</summary>
 
-The temporary TDML schema will be generated in your operation system's temp directory as `generatedTDML.tdml`. On Windows, `generatedTDML.tdml` will be in `C:\Users\USERNAME\AppData\Local\Temp` folder. 
+The temporary TDML schema will be generated in your operation system's temp directory as `generatedTDML.tdml`. On Windows, `generatedTDML.tdml` will be in `C:\Users\USERNAME\AppData\Local\Temp` folder. Note that this value will be hardcoded for the immediate future because of how Append/Create interact with the generated TDML file.
 
 ![image](https://github.com/user-attachments/assets/971ce4c7-ce2e-4be6-8bf6-1f88b82af1af)
 
