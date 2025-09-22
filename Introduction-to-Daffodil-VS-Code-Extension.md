@@ -93,6 +93,7 @@
 
 Note that if you wind up working on multiple DFDL projects in different folders, you will need to configure **each folder** with its own launch.json file
 
+Another important issue to note when choosing working directories is that VSCode, like many IDEs, seems to not like projects that are on paths reachable via symlinks. Using symlinks in paths is highly likely to cause problems and thus should be avoided.
 
 |<div style="width:200px"></div>|<div style="width:205px"></div>|
 |:---|:---|
