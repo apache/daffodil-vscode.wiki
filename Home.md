@@ -35,7 +35,7 @@ If additional help or guidance on using Apache Daffodil™, Apache Daffodil™ E
 
 # Community Feedback
 
-[<img width="200" src="images/asf_logo_url.svg"/>](https://www.apache.org)
+[<img width="200" src="https://apache.org/foundation/press/kit/asf_logo_wide.svg"/>](https://www.apache.org)
 
 Apache Daffodil™ and the Apache Daffodil™ Extension for Visual Studio Code are Apache Software Foundation (ASF) projects, are free open-source software, and under active development. Feedback and contributions are welcome.
 
@@ -47,7 +47,7 @@ Apache Daffodil™ and the Apache Daffodil™ Extension for Visual Studio Code a
 
 # Legal
 
-Apache, Apache Feather Logo, Apache Daffodil, Daffodil, and the Apache Daffodil logo are trademarks of The Apache Software Foundation.  Visual Studio Code, and VS Code are trademarks of Microsoft® Corporation. All rights reserved.
+Apache, Apache Oak Leaf Logo, Apache Daffodil, Daffodil, and the Apache Daffodil logo are trademarks of The Apache Software Foundation.  Visual Studio Code, and VS Code are trademarks of Microsoft® Corporation. All rights reserved.
 
 #### Footnotes
 
