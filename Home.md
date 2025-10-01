@@ -1,4 +1,4 @@
-!//(images/asf-daffodil-logo.svg)
+![](images/asf-daffodil-logo.svg)
 
 # Apache Daffodil™ Extension for Visual Studio Code: Brief
 
