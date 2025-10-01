@@ -47,7 +47,7 @@ Apache Daffodil™ and the Apache Daffodil™ Extension for Visual Studio Code a
 
 # Legal
 
-Apache, Apache Oak Leaf Logo, Apache Daffodil, Daffodil, and the Apache Daffodil logo are trademarks of The Apache Software Foundation.  Visual Studio Code, and VS Code are trademarks of Microsoft® Corporation. All rights reserved.
+Apache, the Apache logo, Apache Daffodil, Daffodil, and the Apache Daffodil logo are trademarks of The Apache Software Foundation.  Visual Studio Code, and VS Code are trademarks of Microsoft® Corporation. All rights reserved.
 
 #### Footnotes
 
