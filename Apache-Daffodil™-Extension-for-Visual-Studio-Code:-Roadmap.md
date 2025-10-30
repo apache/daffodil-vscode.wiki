@@ -22,14 +22,15 @@ The semantic versioning release identifications are also subject to change.
 | [1.3.1](https://daffodil.apache.org/vscode/1.3.1/) <br /> 2023-09-12 | Refinement of DFDL auto-completion (aka, "Intellisense"), Data editor large file support, mode simplification, incremental search and replace, updates to views and selections, multitasking support, data profiler, content discovery and editing additions | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.3.1) |
 | [1.4.0](https://daffodil.apache.org/vscode/1.4.0/) <br /> 2024-11-13  | Unicode detection and profiling, language guessing, adjustable viewports, additional data display features, segment saving to file, streaming transforms MVP, breakpoints can be set at data offsets and debugging can start and stop at specified offsets.  | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.4.0) |
 | [1.4.1](https://daffodil.apache.org/vscode/1.4.1/) <br /> 2025-06-30  | Unicode detection and profiling, language guessing, adjustable viewports, additional data display features, segment saving to file, streaming transforms MVP, breakpoints can be set at data offsets and debugging can start and stop at specified offsets.  | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.4.1) |
-| 1.4.2 <br /> Target: November, 2025 | Enhance DFDL Schema auto-completion tool (Intellisense). Debugger enhancement with Step-in and step-out functionality. Improve tutorials and user documentation. Resolve various issues to improve overall stability and performance. Update codebase to be compatible with Scala 2.13 to support DFDL 3.11 | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.4.2) |
+| 1.5.0 <br /> Target: November, 2025 | Add support for multiple versions of the daffodil debugger. Enhance DFDL Schema auto-completion tool (Intellisense). Improve tutorials and user documentation. Several bug fixes related to TDML. Resolve various issues to improve overall stability and performance. | [Issues](https://github.com/apache/daffodil-vscode/issues?q=+is%3Aissue+milestone%3A1.4.2) |
 
 ## Release Plan (Suggested)
 
 | Release | Description | 
 | :------ | :---------- | 
-| 1.5.0   |  Last release in Daffodil VS Code Extension 1.x line that supports Daffodil 3.x line <br /> The data editor search/replace without changing the file size. <br />TDML GUI user experience enhancements. <br />Smarter auto-completion. <br /> Ability to validate daffodil parsed files with the schema. | 
-| 2.0.0   |  Major release <br /> Supports Daffodil 4.x.x line | 
+| 1.6.0   |  Debugger enhancement with Step-in and step-out functionality <br />The data editor search/replace without changing the file size. <br />TDML GUI user experience enhancements. <br />Smarter auto-completion. <br /> Ability to validate daffodil parsed files with the schema. <br /> Improve user documentation workflow. | 
+| 1.7.0   |  Major release <br /> Supports Daffodil 4.x.x line | 
+
 
 ## Proposed Future Features:
 
