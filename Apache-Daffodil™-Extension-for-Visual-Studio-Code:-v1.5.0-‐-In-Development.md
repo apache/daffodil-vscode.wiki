@@ -418,7 +418,7 @@ For copying the TDML file and appending TDML test case(s) as described below, th
 <details>
 <summary>Visual steps to copy the temporary TDML file to your project.</summary>
 
-Close all windows except the DFDL schema window.  Click “Copy TDML File” in the dropdown.  
+Open the command view panel, and select "Create TDML File".  
 ![tdml-copy](https://github.com/user-attachments/assets/d162d2e7-c224-443b-a510-ade746a6b6ae)
 
 Enter a name for the TDML file, click “Save TDML File.  
