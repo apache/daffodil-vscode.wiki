@@ -422,10 +422,10 @@ Close all windows except the DFDL schema window.  Click “Copy TDML File” in 
 ![tdml-copy](https://github.com/user-attachments/assets/d162d2e7-c224-443b-a510-ade746a6b6ae)
 
 Enter a name for the TDML file, click “Save TDML File.  
-![tdml-save](https://github.com/apache/daffodil-vscode/assets/72815523/89408741-e28e-459c-bf98-a9ca373230cf)
+![tdml-save](https://github.com/user-attachments/assets/6ba048e1-f34f-43ad-b63e-892cd13fa9cf)
 
 Close the DFDL schema in the editor window.  Click the explore tab to verify file is in project folder.  
-![tdml-explore-view](https://github.com/apache/daffodil-vscode/assets/72815523/850b7203-8ef6-465e-80a3-f79ea518f263)
+![tdml-explore-view](https://github.com/user-attachments/assets/02d421a0-9837-4e17-b023-e6ef539136ec)
 </details>
 
 To Append a new test case to an existing TDML file, use similar steps for Generating a TDML file:
