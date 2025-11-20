@@ -419,7 +419,7 @@ For copying the TDML file and appending TDML test case(s) as described below, th
 <summary>Visual steps to copy the temporary TDML file to your project.</summary>
 
 Close all windows except the DFDL schema window.  Click “Copy TDML File” in the dropdown.  
-![tdml-copy](https://github.com/apache/daffodil-vscode/assets/72815523/60d2f50e-763e-474d-b231-1e1a4fd75eee)
+![tdml-copy](https://github.com/user-attachments/assets/410eaca3-7ed5-4cc1-a1e0-2feb6146ab36)
 
 Enter a name for the TDML file, click “Save TDML File.  
 ![tdml-save](https://github.com/apache/daffodil-vscode/assets/72815523/89408741-e28e-459c-bf98-a9ca373230cf)
