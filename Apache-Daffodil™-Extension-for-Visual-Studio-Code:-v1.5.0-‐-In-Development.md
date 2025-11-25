@@ -433,10 +433,10 @@ When uploading files to the mailing list, it may be easier to upload a zip file 
 <details>
 <summary>Generate a TDML file</summary>
 
-1.) Open the launch.config file
-2.) Scroll down to TDML Action section
-3.) Select generate
-4.) Run a debug session
+1.) Open the launch.config file.
+2.) Scroll down to TDML Action section.
+3.) Select generate.
+4.) Run a debug session.
 5.) After running a session, when the infoset generates, a temporary TDML schema file will generate.
 
 
