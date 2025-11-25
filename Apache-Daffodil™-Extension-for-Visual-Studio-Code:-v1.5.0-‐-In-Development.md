@@ -172,11 +172,24 @@ Press ctrl+space to get a list of element type choices available within the sche
 
 ![image](https://user-images.githubusercontent.com/72815523/233677182-d04a34aa-d767-4f5e-8aac-e9dac8bcafc3.png)
 
+Scroll or arrow down to see and select an option.
+
+<img width="1101" height="836" alt="schemaSuggestions" src="https://github.com/user-attachments/assets/3d57ee6d-3e04-4dea-9007-fb2d2e23a4a4" />
+
+Or type the first character of item to see only the items beginning with that character.
+
+<img width="1101" height="837" alt="SchemaSuggestionsTypeChar" src="https://github.com/user-attachments/assets/3bef13d7-aec9-4c0b-9e98-71f644507c50" />
+
+Press the Enter/Return key to insert the selected choice.
+
+<img width="1827" height="1377" alt="insertSequence" src="https://github.com/user-attachments/assets/15739737-f7ac-4eb4-913b-bb97893aeada" />
+
 Attributes can be supplied in the sequence open tag. To get a list of attribute choices press space at the cursor position. Intellisense will open a menu that allows a selection of an attribute. If the attribute has predetermined choices a list of those will appear after the attribute is selected.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677268-9a3cdd48-f34c-4f9c-9398-a19ae58e610f.png)
 
-The separator attribute doesn’t have a specific list of choices. The comma was manually entered to provide a value to the field. Press tab to exit the double quotes. The cursor will be positioned immediately after the ending double quote.
+
+If the attribute has predetermined choices a list of those will appear after the attribute is selected. The separator attribute doesn’t have a specific list of choices. The comma was manually entered to provide a value to the field. Press tab to exit the double quotes. The cursor will be positioned immediately after the ending double quote.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677348-25dd34e1-5dad-4598-ac64-be2a00ece488.png)
 
@@ -184,21 +197,25 @@ Type space again to choose another attribute, or type / to create a self-closing
 
 ![image](https://user-images.githubusercontent.com/72815523/233677447-16fdd7c2-e219-4e4f-b2f4-1d73c93f2a5b.png)
 
+Note: If you type the slash after a space, a list of suggested elements will appear after the closing tag. Press escape to close the suggestion list. Typing enter will select the item currently highlighted in the list.
+
+<img width="1097" height="830" alt="typingReturnAfterSpace" src="https://github.com/user-attachments/assets/dc89aa10-912c-438b-96ea-2a05b1fc4a51" />
+
 Press ctrtl+space to get a list of element choices.
 
-![image](https://user-images.githubusercontent.com/72815523/233677530-0dcb823e-00e5-4faa-b46e-d3aecd63daf0.png)
+<img width="1096" height="831" alt="sequenceTagElementChoices" src="https://github.com/user-attachments/assets/146daa5a-66d6-486e-b9fc-bdb80f0e53f9" />
 
 A tag can also be closed by typing ‘>’ at the cursor position after the tag.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677621-7165170c-b519-4c5d-a863-4c46311a9b14.png)
 
-Closing a tag with a ‘>’ will normally result in a closing tag on a new line and the cursor positioned between the two tags. (If an open tag is split over multiple lines, the closing tag is not moved to the next line. This behavior can be changed based on community input).
+Closing a tag with a ‘>’ will normally result in a closing tag on a new line and the cursor positioned between the two tags. (If an open tag is split over multiple lines, the closing tag is not moved to the next line. This behavior can be changed based on community input). Select xs:element name from the suggestions list.
 
 ![image](https://user-images.githubusercontent.com/72815523/233677700-6a991a1c-cdcc-4e49-b858-fd4050b8d6e1.png)
 
 Press ctrl+space on the empty line to get a list of element choices available between tags.
 
-![image](https://user-images.githubusercontent.com/72815523/233677788-b2b4a70a-9a21-4325-ab54-d3d03d7bcbec.png)
+<img width="1107" height="833" alt="sequenceSuggestionItems" src="https://github.com/user-attachments/assets/7738cb77-336c-4b3f-933d-63ad95031eb5" />
 
 Select a choice by pressing enter. In this example the element tag with the attribute name was selected and a value for name entered. Press tab to exit the double quotes after entering a name value. The name attribute doesn’t have a specific list of choices.
 
@@ -206,45 +223,89 @@ Select a choice by pressing enter. In this example the element tag with the attr
 
 Type ctrl+space to get a list of attribute choices for the element tag.
 
-![image](https://user-images.githubusercontent.com/72815523/233677953-c18457ca-fabd-4db5-9a3f-7939dcb20fc6.png)
+<img width="1100" height="837" alt="elementAttributeSugestions" src="https://github.com/user-attachments/assets/2b778ca4-ff6d-4f9d-bc7d-301ba559aa4f" />
 
 Selecting an attribute that has predetermined choices will supply a list of those choice. Select an item from the list and press enter. End the tag with ‘>’ to get a closing tag on a new line with the cursor positioned between the tags.
 
 ![image](https://user-images.githubusercontent.com/72815523/233678044-36d10937-190c-4a18-89b6-e3f324478ba0.png)
 
-On the new line press ctrl+space to get a list of element choices for the element tag. 
+Some attributes in the suggestion list will have predefined values others like "length" require the user to enter a value between the quotes.
+
+<img width="1106" height="835" alt="selectLength" src="https://github.com/user-attachments/assets/73fb53b2-f597-4856-97f4-0ee9fd63457a" />
+
+Press tab after entering value for length to place the cursor outside of the quotes. Press ctrl+space to add another attribute from the list.
+<img width="1100" height="837" alt="elementAttributeSugestions" src="https://github.com/user-attachments/assets/b42ca747-f5e5-49f9-9984-65d3c4656333" />
 
 ![image](https://user-images.githubusercontent.com/72815523/233678136-d666f8f1-1144-4bfa-ae1d-f66cc364a5c9.png)
 
-Select a choice and press ctrl+space to get list of choices for the selected annotation tag set.
+Hovering over a highlighted attribute in the suggestion list will show an arrow on the right. Click the arrow to see a description of the attribute if  the description is not already visible.
+
+<img width="1097" height="832" alt="lengthKindDescription" src="https://github.com/user-attachments/assets/0111861c-dbc5-4e99-ad81-8137b80e92ed" />
+
+Selecting an attribute that has predetermined choices will supply a list of those choice. Select an lengthKind from the list and press enter.
+
+<img width="1099" height="835" alt="selectLengthKind" src="https://github.com/user-attachments/assets/77b095f5-65ca-45aa-8111-1227007abe25" />
+
+Select one of the predefined values for lengthKind from the list of values.
+
+<img width="1097" height="826" alt="lengthKindValues" src="https://github.com/user-attachments/assets/86fe6c98-8364-40b0-accc-f256160c5e70" />
+
+End the tag with ‘>’ to get a closing tag on a new line with the cursor positioned between the tags.
+On the new line press ctrl+space to get a list of element choices for the element tag.
+
+<img width="975" height="678" src="https://github.com/user-attachments/assets/5e096ac7-b0b1-4789-bba7-cd72faacaa5f" />
+
+Select annotation from the list of choices for element
+
+<img width="975" height="678"  src="https://github.com/user-attachments/assets/17f52b0f-376f-4161-bb7c-6f7e8e0108d6" />
+
+Type ctrl+space to get the list of choices for the annotation tag.
 
 ![image](https://user-images.githubusercontent.com/72815523/233678219-84bfd78f-807e-42d4-8c18-e7a38437f86d.png)
 
 Select a choice and press ctrl+space to supply a list of choices available in the appinfo tag set.
 
-![image](https://user-images.githubusercontent.com/72815523/233678327-a3187b07-40cc-4d5d-97ec-3d467595f611.png)
+Select the only choice, appinfo then press ctrl+space to supply a list of choices available in the appinfo tag.
 
-Select a choice by pressing enter.
+<img width="1101" height="832" alt="appinfoSuggestions" src="https://github.com/user-attachments/assets/6c64c8d7-e51e-46f1-a7f1-84a5d465d0ab" />
+
+From the new list of choices select discriminator and press enter
+
+<img width="1096" height="836" alt="selectDiscriminator" src="https://github.com/user-attachments/assets/cba849e6-838e-4450-9928-9bd4b48c62cd" />
 
 ![image](https://user-images.githubusercontent.com/72815523/233678437-c70f43d6-3c6b-49d1-a42f-a3571353555a.png)
 
-The discriminator test dfdl attribute doesn’t have a specific list of choices. Press tab to exit the double quotes. The cursor will be positioned immediately after the ending double quote.
+Type ctrl+space to add an attribute to the discriminator tag.
 
-![image](https://user-images.githubusercontent.com/72815523/233679069-cc5973d3-06cd-4a41-994a-2c8ccb3a7a3f.png)
+<img width="1102" height="833" alt="discriminatorAttributeList" src="https://github.com/user-attachments/assets/393f9d34-8f2e-4a38-a718-2022354d28d5" />
+
+Select test from the list of attributes.
+
+<img width="1102" height="833" alt="discriminatorAttributeList" src="https://github.com/user-attachments/assets/796f0d7e-02ae-45b3-9369-999f8b97f9be" />
+
+The discriminator test dfdl attribute doesn’t have a specific list of choices. Enter a test value like ".ne. '12345'".
+
+<img width="1098" height="835" alt="testValueCompletion" src="https://github.com/user-attachments/assets/a170b232-7911-4b96-a350-38a59934a313" />
+
+Press tab to exit the double quotes. The cursor will be positioned immediately after the ending double quote. Type "/" to add the end tag.  Press escape to remove the suggestion list.
+
+<img width="1104" height="834" alt="discriminatorEndTag" src="https://github.com/user-attachments/assets/121b2c0c-d15a-4879-a8b6-9a7291d277e7" />
 
 To add additional attributes to an existing element tag, position the cursor within the opening tag, press ctrl+space, or space to get a list of attribute choices for that tag.
 
-![image](https://user-images.githubusercontent.com/72815523/233679162-37b78d10-10dc-4316-86d1-1460d760e58d.png)
+<img width="1110" height="841" alt="AddMoreAttributes" src="https://github.com/user-attachments/assets/58f5e99b-c8a6-49c5-ab6d-7d306912d2c9" />
 
 Adding a new line anywhere in the schema and pressing ctrl+space will provide a list of choices available between the tags at the current position.
 
 ![image](https://user-images.githubusercontent.com/72815523/233679238-443cc4d2-c0a6-45df-87b3-8ed5db3b185a.png)
+<img width="1102" height="830" alt="newLineSuggestions" src="https://github.com/user-attachments/assets/4e9fc1e7-30dd-4019-813c-a405fe23b12e" />
 
 If a closing tag is deleted or missing, type ‘>’ to re-add the closing tag at the cursor position.
-
-![image](https://user-images.githubusercontent.com/72815523/233679358-b873ebde-b8f4-4715-a259-481dbbeea175.png)
+<img width="1099" height="835" alt="missingElementClosingTag" src="https://github.com/user-attachments/assets/a575c95d-f83b-4e13-b009-7e04ab789189" />
 
 The closing tag will be re-added and cursor will be placed at the end of the line.
+
+<img width="1101" height="830" alt="insertElementClosingTag" src="https://github.com/user-attachments/assets/66207392-13c6-40cc-bea0-09afc8310b5a" />
 
 XPath expressions can be code-completed.
 
