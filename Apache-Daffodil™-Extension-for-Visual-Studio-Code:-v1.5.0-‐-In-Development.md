@@ -164,7 +164,7 @@ At the end of the schema tag block, you can type ‘>’ to auto-end the schema 
 
 ![image](https://user-images.githubusercontent.com/72815523/233676809-d4ca872e-ab47-4279-b90d-080d84f19493.png)
 
-Press ctrl+space to get a list of element type choices available within the schema tags. Select a choice and press enter.
+Press ctrl+space to get a list of element type choices available within the schema tags.
 
 ![image](https://user-images.githubusercontent.com/72815523/233676930-901b8369-5b06-42e3-a163-b409b43371c3.png)
 
