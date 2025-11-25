@@ -43,9 +43,8 @@ The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease th
 - [Data Editor](#data-editor-1)
    * [Navigation](#navigation)
    * [Keyboard Shortcuts](#keyboard-shortcuts)
-- [Known Issues in v1.4.1](#known-issues-in-v141)
+- [Known Issues in v1.5.0](#known-issues-in-v150)
    * [General Issues](#general-issues)
-   * [Debugger Issues Originating from 1.4.0](#debugger-issues-originating-from-140)
 - [Reporting Problems and Requesting New Features](#reporting-problems-and-requesting-new-features)
 - [Getting Help](#getting-help)
 - [Contributing](#contributing)
@@ -664,15 +663,15 @@ When using `Single Byte Editing Mode`, `CTRL-ENTER` will insert a byte to the le
 
 When browsing the data in the `Physical` or `Logical` viewports, `Home` will take you to the top of the edited file, `End` will take you to the end of the edited file, `Page-Up` will give you the previous page of the edited file, `Page-Down` will give you the next page of the edited file, `Arrow-Up` will give you the previous line of the edited file, and `Arrow-Down` will give you the next line of the edited file. 
 
-# Known Issues in v1.4.1
+# Known Issues in v1.5.0
 
 ## General Issues
+
+* At this time the debugger “Step in" action is temporarily replicated for the "Step over" and "Step out" actions. Support for “Step over” and “Step out” will be added in a future release. This problem occurs in all Operating Systems. This is [noted as a GitHub Issue](https://github.com/apache/daffodil-vscode/issues/5).
 * Some nightly tests are still failing intermittently due to GitHub runners. 
-* TDML Copy, Execute, and Append Functionality is currently not working on the MacOS Platform 
-
-## Debugger Issues Originating from 1.4.0
-
-* At this time the debugger step into and step out actions have no code behind them, using either button results in an unrecoverable error. We have not found a way to disable the step into and step out buttons. This problem occurs in all Operating Systems. This is [noted as a GitHub Issue](https://github.com/apache/daffodil-vscode/issues/5).
+* Byte highlighting doesn't always work when scrolling through the results in the Data Editor
+* If debug session is active with the data editor open, another instance of the data editor cannot be opened.
+* Sometimes in Windows 10, data editor processes may persist even after debug session is closed or ended.
 
 # Reporting Problems and Requesting New Features
 
