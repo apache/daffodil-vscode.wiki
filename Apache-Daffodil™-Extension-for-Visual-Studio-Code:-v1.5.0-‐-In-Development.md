@@ -524,10 +524,10 @@ Inside the TDML file, select the “Execute TDML” option from the dropdown.
 <img width="1144" height="417" alt="image" src="https://github.com/user-attachments/assets/4f91a079-a8ca-40d6-8e1d-d794a448bb1c" />
 
 Quickly select a test case and description.
-![TDML-select-test](https://github.com/apache/daffodil-vscode/assets/72815523/2418ce3e-d5ed-4168-8551-c5295e717928)
+<img width="1893" height="662" alt="{91604609-172E-4003-9745-AD881637700E}" src="https://github.com/user-attachments/assets/a76ff077-823c-46e8-a2a4-df92815bd232" />
 
 The DFDL schema and a new infoset will utilize the values from the TDML file. 
-![tdml-execute-results](https://github.com/apache/daffodil-vscode/assets/72815523/a85b2ce5-5e27-42aa-ad23-0c35f1356759)
+<img width="1913" height="1009" alt="{1CD73865-9CA3-4B63-910C-1FAB144D4B3F}" src="https://github.com/user-attachments/assets/58c990a4-1dea-4b14-a265-04a89881b7a4" />
 </details>
 
 
