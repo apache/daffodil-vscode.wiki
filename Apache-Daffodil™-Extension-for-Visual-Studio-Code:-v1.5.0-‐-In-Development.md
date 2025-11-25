@@ -561,7 +561,7 @@ Your TDML file and TDML test case should be executing
 <summary>Method 3: Command Palette</summary>
 From inside the TDML file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 Then select the `Daffodil Debug: Execute TDML` command
-![tdml-execute](https://github.com/user-attachments/assets/4ce9f7f1-72e5-4d87-8f46-01fa28c2c779)
+<img width="1140" height="353" alt="image" src="https://github.com/user-attachments/assets/810a1171-c92d-410e-b04d-595b8231e917" />
 </details>
 
 </details>
