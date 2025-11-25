@@ -521,7 +521,7 @@ To Execute a test case from a TDML file, use the following steps:
 <details>
 <summary>Method 1: Dropdown menu</summary>
 Inside the TDML file, select the “Execute TDML” option from the dropdown.
-![tdml-execute](https://github.com/apache/daffodil-vscode/assets/72815523/b1b82a81-6866-44c4-b89b-4d1c235c87a5)
+<img width="1144" height="417" alt="image" src="https://github.com/user-attachments/assets/4f91a079-a8ca-40d6-8e1d-d794a448bb1c" />
 
 Quickly select a test case and description.
 ![TDML-select-test](https://github.com/apache/daffodil-vscode/assets/72815523/2418ce3e-d5ed-4168-8551-c5295e717928)
