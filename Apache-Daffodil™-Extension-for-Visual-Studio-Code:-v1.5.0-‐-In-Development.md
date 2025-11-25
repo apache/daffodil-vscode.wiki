@@ -172,7 +172,7 @@ Scroll or arrow down to see and select an option.
 
 <img width="1101" height="836" alt="schemaSuggestions" src="https://github.com/user-attachments/assets/3d57ee6d-3e04-4dea-9007-fb2d2e23a4a4" />
 
-Or type the first character of item to see only the items beginning with that character.
+Or type the first character of an item to see only the items beginning with that character.
 
 <img width="1101" height="837" alt="SchemaSuggestionsTypeChar" src="https://github.com/user-attachments/assets/3bef13d7-aec9-4c0b-9e98-71f644507c50" />
 
