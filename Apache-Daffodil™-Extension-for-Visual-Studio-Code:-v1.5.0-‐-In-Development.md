@@ -524,10 +524,10 @@ Inside the TDML file, select the “Execute TDML” option from the dropdown.
 <img width="1144" height="417" alt="image" src="https://github.com/user-attachments/assets/4f91a079-a8ca-40d6-8e1d-d794a448bb1c" />
 
 Quickly select a test case and description.
-<img width="1893" height="662" alt="{91604609-172E-4003-9745-AD881637700E}" src="https://github.com/user-attachments/assets/a76ff077-823c-46e8-a2a4-df92815bd232" />
+<img width="1906" height="594" alt="{0450C5AF-1A48-4FD7-9C98-FF0E886A78E3}" src="https://github.com/user-attachments/assets/9028bbe3-3114-4472-b9ea-f61d4db5be6d" />
 
 The DFDL schema and a new infoset will utilize the values from the TDML file. 
-<img width="1913" height="1009" alt="{1CD73865-9CA3-4B63-910C-1FAB144D4B3F}" src="https://github.com/user-attachments/assets/58c990a4-1dea-4b14-a265-04a89881b7a4" />
+<img width="1919" height="1009" alt="{1CD20544-915E-4870-BB18-82AF04A6D893}" src="https://github.com/user-attachments/assets/fb91f6c8-c265-4f8e-89d1-f944312de488" />
 </details>
 
 
