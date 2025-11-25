@@ -431,14 +431,8 @@ Commands will only appear on this panel if they are valid in the current context
 # TDML Support
 When uploading files to the mailing list, it may be easier to upload a zip file containing a TDML file, the DFDL Schema file, the input data file, and, optionally, the infoset file. Sending this file to the mailing list will allow other users to unpack your zip file and run your test case. It becomes even easier if you have multiple test cases.
 
-To Generate a TDML file, use similar steps for Launching a DFDL Parse Debugging Session:
-* Open the DFDL Schema file
-* From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
-* Once the Command Palette is opened, select the `Daffodil Debug: Generate TDML` command
-* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the location/name for the TDML file.
-
 <details>
-<summary>Visual steps to generate a TDML file</summary>
+<summary>Generate a TDML file</summary>
 
 Set the TDML Action to generate and give a TDML Test Case Name.
 
