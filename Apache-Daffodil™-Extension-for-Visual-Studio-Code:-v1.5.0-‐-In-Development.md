@@ -4,7 +4,7 @@
 
 The Apache Daffodil™ Extension for Visual Studio Code is an extension to the Microsoft® Visual Studio Code (VS Code) editor which enables [Data Format Description Language (DFDL)](https://daffodil.apache.org/docs/dfdl/) syntax highlighting, code completion, and the interactive debugging of DFDL Schema parsing operations using [Apache Daffodil™](https://daffodil.apache.org/).
 
-DFDL is a data modeling language used to describe file formats.  The DFDL language is a subset of eXtensible Markup Language (XML) Schema Definition (XSD). File formats are rich and complex-- it requires a modeling language to describe them. Developing DFDL Schemas can be challenging, requiring a lot of iterative development, and testing.
+DFDL is a data modeling language used to describe file formats. The DFDL language is a subset of extensible Markup Language (XML) Schema Definition (XSD). File formats are rich and complex-- it requires a modeling language to describe them. Developing DFDL Schemas can be challenging, requiring a lot of iterative development, and testing.
 
 The purpose of Apache Daffodil™ Extension for Visual Studio Code is to ease the burden on DFDL Schema developers, enabling them to develop high-quality, DFDL Schemas, in less time.  VS Code is free, open source, cross-platform, well-maintained, extensible, and ubiquitous in the developer community. These attributes align well with the Apache Daffodil™ project and the Apache Daffodil™ Extension for Visual Studio Code.
 
@@ -517,6 +517,9 @@ To Execute a test case from a TDML file, use the following steps:
 * From there, you will be asked to select TDML test case name through dropdown menu
 <details>
 <summary>Visual steps to execute a TDML file</summary>
+
+New Dropdown Functionality for Execute TDML, if you have multiple test cases and run Execute TDML, it will show a dropdown and ask you to specify the test case. In the picture below, it has two test cases: Example Test Case, Default Test Case
+<img width="1919" height="300" alt="{E5226635-A694-4F15-822F-E6315CB63E53}" src="https://github.com/user-attachments/assets/2bf352d7-dabd-40f7-8cce-a32b4f60e8a2" />
 
 <details>
 <summary>Method 1: Dropdown menu</summary>
