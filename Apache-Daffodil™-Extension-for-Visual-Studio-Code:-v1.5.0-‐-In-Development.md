@@ -515,11 +515,12 @@ To Execute a test case from a TDML file, use the following steps:
 * Third way is through the Command Palette, from inside the TDML file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 * Once the Command Palette is opened, select the `Daffodil Debug: Execute TDML` command
 * From there, you will be asked to select TDML test case name through dropdown menu
-<details>
-<summary>Visual steps to execute a TDML file</summary>
 
 New Dropdown Functionality for Execute TDML, if you have multiple test cases and run Execute TDML, it will show a dropdown and ask you to specify the test case. In the picture below, it has two test cases: Example Test Case, Default Test Case
 <img width="1919" height="300" alt="{E5226635-A694-4F15-822F-E6315CB63E53}" src="https://github.com/user-attachments/assets/2bf352d7-dabd-40f7-8cce-a32b4f60e8a2" />
+
+<details>
+<summary>Visual steps to execute a TDML file</summary>
 
 <details>
 <summary>Method 1: Dropdown menu</summary>
