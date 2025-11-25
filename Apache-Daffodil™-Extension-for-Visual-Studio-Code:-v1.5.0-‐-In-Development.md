@@ -527,7 +527,7 @@ Quickly select a test case and description.
 <img width="1919" height="441" alt="{E5226635-A694-4F15-822F-E6315CB63E53}" src="https://github.com/user-attachments/assets/2bf352d7-dabd-40f7-8cce-a32b4f60e8a2" />
 
 The DFDL schema and a new infoset will utilize the values from the TDML file. 
-<img width="1919" height="1009" alt="{1CD20544-915E-4870-BB18-82AF04A6D893}" src="https://github.com/user-attachments/assets/fb91f6c8-c265-4f8e-89d1-f944312de488" />
+<img width="1919" height="500" alt="{1CD20544-915E-4870-BB18-82AF04A6D893}" src="https://github.com/user-attachments/assets/fb91f6c8-c265-4f8e-89d1-f944312de488" />
 </details>
 
 
