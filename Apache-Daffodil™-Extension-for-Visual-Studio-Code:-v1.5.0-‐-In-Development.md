@@ -520,7 +520,7 @@ To Execute a test case from a TDML file, use the following steps:
 
 <details>
 <summary>Method 1: Dropdown menu</summary>
-Inside the TDML file opens, select the “Execute TDML” option from the dropdown.
+Inside the TDML file, select the “Execute TDML” option from the dropdown.
 ![tdml-execute](https://github.com/apache/daffodil-vscode/assets/72815523/b1b82a81-6866-44c4-b89b-4d1c235c87a5)
 
 Quickly select a test case and description.
@@ -529,6 +529,8 @@ Quickly select a test case and description.
 The DFDL schema and a new infoset will utilize the values from the TDML file. 
 ![tdml-execute-results](https://github.com/apache/daffodil-vscode/assets/72815523/a85b2ce5-5e27-42aa-ad23-0c35f1356759)
 </details>
+
+
 
 <details>
 <summary>Method 2: launch.json Configuration</summary>
@@ -553,6 +555,13 @@ Your TDML file and TDML test case should be executing
 
 <img width="1096" height="714" alt="image" src="https://github.com/user-attachments/assets/9aa6c088-e171-4ac4-88fd-6d20a9ef9aeb" />
 
+</details>
+
+<details>
+<summary>Method 3: Command Palette</summary>
+From inside the TDML file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
+Then select the `Daffodil Debug: Execute TDML` command
+![tdml-execute](https://github.com/user-attachments/assets/4ce9f7f1-72e5-4d87-8f46-01fa28c2c779)
 </details>
 
 </details>
