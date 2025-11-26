@@ -458,7 +458,7 @@ When the infoset generates, a temporary TDML schema file will generate.
 
 </details>
 
-Once the Daffodil Parse has finished, an infoset and a temporary TDML schema file will be created. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
+Once the Daffodil Parse has finished, an infoset and a temporary TDML schema file will be created. Any breakpoints set during the Daffodil Parse will be included in the test case and will carryover when the test case is executed. The TDML file contains relative paths to the DFDL Schema file, input data file, and infoset file. When creating an archive for these files, preserve the directory structure in the archive.
 
 <details>
 <summary>Notes regarding the temporary TDML schema file</summary>
@@ -491,7 +491,7 @@ To Append a new test case to an existing TDML file, use similar steps for Genera
 * From inside the file, open the Command Palette (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 * Once the Command Palette is opened, select the `Daffodil Debug: Append TDML` command
 * Or select the Append TDML option at the top right of window
-* From there, you will be asked to provide the input data file, the TDML test case name, the TDML test case description, and the TDML file
+* From there, you will be asked to provide the input data file, the TDML test case name, and the TDML file
 * The Append option will append the TDML from the temp directory to the currently open TDML if the two files are different
 
 <details>
@@ -511,7 +511,7 @@ The original default test case from the temp directory will be appended to the s
 
 </details>
 
-Once the Daffodil Parse has finished, an infoset will be created, and a test case will be added to the existing TDML file. The TDML test case name OR description can be shared between test cases, but no two test cases should share TDML test case names and descriptions. To create an archive for a TDML file with multiple test cases, the same guidelines for creating an archive from a TDML file created from a 'Generate TDML' operation should be followed. All DFDL schema files, input data files, the TDML file, and, optionally, the infosets should be added to the archive. Additionally, any directory structure should be preserved in the archive to allow for the relative paths in the TDML file to be resolved.
+Once the Daffodil Parse has finished, an infoset will be created, and a test case will be added to the existing TDML file. The TDML test case name cannot be the same as another TDML test case in the same TDML file. To create an archive for a TDML file with multiple test cases, the same guidelines for creating an archive from a TDML file created from a 'Generate TDML' operation should be followed. All DFDL schema files, input data files, the TDML file, and, optionally, the infosets should be added to the archive. Additionally, any directory structure should be preserved in the archive to allow for the relative paths in the TDML file to be resolved.
 
 When running a zip archive created by another user, extract the archive into your workspace folder. If there is an infoset in the zip archive that you wish to compare with your infoset, make sure that the infoset from the zip archive is not located at the same place as the default infoset for the Daffodil Parse that will be run when executing a test case from the TDML file. This is because the Daffodil Parse run by executing the TDML test case uses the default location for its infoset and will overwrite anything that already exists there.
 
@@ -534,7 +534,7 @@ New Dropdown Functionality for Execute TDML, if you have multiple test cases and
 Inside the TDML file, select the “Execute TDML” option from the dropdown.
 <img width="1144" height="417" alt="image" src="https://github.com/user-attachments/assets/4f91a079-a8ca-40d6-8e1d-d794a448bb1c" />
 
-Quickly select a test case and description.
+Quickly select a test case.
 <img width="1919" height="300" alt="{E5226635-A694-4F15-822F-E6315CB63E53}" src="https://github.com/user-attachments/assets/2bf352d7-dabd-40f7-8cce-a32b4f60e8a2" />
 
 The DFDL schema and a new infoset will utilize the values from the TDML file. 
