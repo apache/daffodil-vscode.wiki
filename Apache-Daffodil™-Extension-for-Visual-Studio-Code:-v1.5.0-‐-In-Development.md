@@ -689,7 +689,7 @@ When browsing the data in the `Physical` or `Logical` viewports, `Home` will tak
 * Some nightly tests are still failing intermittently due to GitHub runners. 
 * Byte highlighting doesn't always work when scrolling through the results in the Data Editor
 * If debug session is active with the data editor open, another instance of the data editor cannot be opened.
-* Sometimes in Windows 10, data editor processes may persist even after debug session is closed or ended.
+* VS Code application may leave a background process running if the application is closed while the data editor window is open. This can prevent the data editor from opening properly afterward. To restore functionality, either stop the lingering process from task manager or reboot the system.
 
 # Reporting Problems and Requesting New Features
 
