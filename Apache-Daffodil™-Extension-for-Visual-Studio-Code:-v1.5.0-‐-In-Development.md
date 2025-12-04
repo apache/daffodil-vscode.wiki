@@ -498,16 +498,16 @@ To Append a new test case to an existing TDML file, use similar steps for Genera
 <summary>Visual steps to append to a TDML file</summary>
 
 To append to the existing TDML file, open the TDML file and click the button in the upper right corner to open in a text editor.  
-![TDML-open-text](https://github.com/apache/daffodil-vscode/assets/72815523/1da7930e-7967-41c9-a5c4-7b79f004f7c4)
+![TDML-open-text](https://github.com/user-attachments/assets/19fd6a1e-9600-4ba6-b48c-1d203adb9004)
 
-Change the test case name and save the file.
-![TDML-change-case-name](https://github.com/apache/daffodil-vscode/assets/72815523/dbf12109-c0e3-43c8-80e4-7ac235d3f9c3)
+If the tdml file is different from the tdml file in the temp directory, it will append the tdml test case from the temp directory.
+![TDML-change-case-name](https://github.com/user-attachments/assets/971ce4c7-ce2e-4be6-8bf6-1f88b82af1af)
 
 Select append from the TDML dropdown menu at the upper right.
-![TDML-append](https://github.com/apache/daffodil-vscode/assets/72815523/03554254-6d83-4974-ae4f-5f1844a73dfe)
+![TDML-append](https://github.com/user-attachments/assets/3d613215-6b27-4848-af31-87dad813c84e)
 
 The original default test case from the temp directory will be appended to the saved TDML file with the renamed new test case.
-![TDML-appended](https://github.com/apache/daffodil-vscode/assets/72815523/ab3b4983-cc0d-46a4-b2cd-dc1c50afaa00)
+![TDML-appended](https://github.com/user-attachments/assets/35d4ab52-d72e-4fa8-ae7b-c40a40a2566c)
 
 </details>
 
