@@ -135,6 +135,8 @@ Code completion supports creating self-defined `dfdl:complextypes` and `dfdl:sim
 
 The `tab` key completes an auto-complete item within an XML tag. After auto-complete is triggered, typing the initial character or characters will limit the suggestion results. Inside an XML tag a `space` or `carriage return` will trigger a list of context-sensitive attribute suggestions.
 
+<details>
+<summary>Step-by-step IntelliSense demo</summary>
 
 ![image](https://user-images.githubusercontent.com/72815523/233675278-db394389-30b3-4925-aa70-3167fdcb6826.png)
 
@@ -154,7 +156,7 @@ Press ctrl+space again and the schema choice will show. Press enter to accept th
 
 ![image](https://user-images.githubusercontent.com/72815523/233676482-7fc8bb0d-b214-4697-910a-a67143c602d8.png)
 
-Select nul, or one of the other choices in the choice list. If you select nul for no namespace, you will need to backspace over the null character to remove it. If you want to type in a different namespace choice, remove null and type in your namespace choice followed by a colon ‘:’. 
+Select null, or one of the other choices in the choice list. If you select null for no namespace, you will need to backspace over the null character to remove it. If you want to type in a different namespace choice, remove null and type in your namespace choice followed by a colon ‘:’. 
 If you select a namespace option here, it will be used throughout the schema as a namespace prefix to standard XML elements. The dfdl namespace prefix will automatically be added to dfdl elements.  After selecting or writing in a namespace option, press the tab key to move to the end of the schema tag block.
 
 ![image](https://user-images.githubusercontent.com/72815523/233676701-aec092f3-34ed-42c9-bb4b-38f336d2f87e.png)
@@ -304,6 +306,8 @@ The closing tag will be re-added and cursor will be placed at the end of the lin
 <img width="1000" src="https://github.com/user-attachments/assets/66207392-13c6-40cc-bea0-09afc8310b5a" />
 
 XPath expressions can be code-completed.
+
+</details>
 
 # Debugging a DFDL Schema Using the Apache Daffodil™ Extension for Visual Studio Code’s Bundled Daffodil Data Parse Debugger
 
