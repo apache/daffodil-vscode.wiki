@@ -360,6 +360,16 @@ This default configuration will prompt the user to select the DFDL Schema and da
   "debugServer": 4711
 }
 ```
+## Daffodil Version
+The VSCode extension for Daffodil supports multiple versions of Daffodil. The latest Daffodil version is built into the extension package, but two older versions are typically supported as well. By entering the desired version in the launch configuration, the requested Daffodil version will be downloaded when you start the debugger.
+
+<img width="471" height="75" alt="image" src="https://github.com/user-attachments/assets/539eb27b-e47b-4a56-8671-35d9c530f055" />
+
+## Timeout
+This setting allows the user to control how long the extension will wait for confirmation of connection to the Daffodil server before declaring an error. It is required that this setting end with a single character indicating the units: seconds(s), minutes(m), or hours(h).
+
+<img width="471" height="77" alt="image" src="https://github.com/user-attachments/assets/dbebd353-02da-4559-962f-3c5204f7f73a" />
+
 
 ## Dropdown for Log Level
 A dropdown list has been added in the launch config wizard under Log Level settings. There are four different options to select including DEBUG, INFO, WARNING, ERROR, and CRITICAL.
