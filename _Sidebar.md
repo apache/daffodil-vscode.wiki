@@ -14,4 +14,3 @@ User Documentation
 
 Development Information 
 * [Development](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-Development)
-* [Intellisense Code Structure](https://github.com/apache/daffodil-vscode/wiki/Intellisense-Code-Structure)
