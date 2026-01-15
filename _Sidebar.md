@@ -14,4 +14,4 @@ User Documentation
 
 Development Information 
 * [Development](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-Development)
-* [1.6.0 - in development](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.6.0-%E2%80%90-In-Development)
+* [1.6.0 - in development](https://github.com/apache/daffodil-vscode/wiki/Apache-Daffodil%E2%84%A2-Extension-for-Visual-Studio-Code:-v1.6.0)
